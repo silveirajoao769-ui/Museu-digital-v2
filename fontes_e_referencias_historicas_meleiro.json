@@ -1,0 +1,1443 @@
+{
+  "titulo": "Fontes e Referências Históricas",
+  "projeto": "Museu Digital Memórias de Meleiro",
+  "municipio": "Meleiro",
+  "uf": "SC",
+  "data_compilacao": "2026-11-27",
+  "total_registros": 79,
+  "descricao_escopo": "Catálogo dos materiais citados no histórico do Museu Digital Memórias de Meleiro. Identifica os 50 itens da lista de 15/11/2026 e inclui referências relacionadas recuperadas nas conversas sobre o museu e no plano de trabalho. Os dois atos eleitorais de 1959 estão na mesma edição do Diário da Justiça. Versões do mesmo documento aparecem como links alternativos.",
+  "criterios_de_catalogacao": "As datas correspondem à publicação quando foi possível identificá-la. Anos de produção, edição, evento ou vigência sem data de publicação confirmada aparecem nas notas. Os títulos das notícias antigas podem ser descrições temáticas. Um erro na consulta não confirma que o endereço saiu do ar.",
+  "legenda_status": {
+    "fonte_conferida": "Fonte conferida",
+    "vinculo_nao_confirmado": "Vínculo com Meleiro não confirmado",
+    "link_original_incompleto": "Endereço original incompleto",
+    "mencionado_sem_link": "Mencionado sem endereço recuperado",
+    "link_pendente": "Acesso ou conteúdo pendente",
+    "documento_do_projeto": "Documento do projeto sem endereço público verificado",
+    "pdf_excede_limite_de_consulta": "PDF acima do limite de leitura da consulta",
+    "falha_de_acesso_na_consulta": "Falha de acesso na consulta",
+    "conteudo_pendente": "Trecho temático ainda não conferido"
+  },
+  "categorias": [
+    {
+      "numero": 1,
+      "nome": "História e emancipação",
+      "registros": [
+        {
+          "id": "1-01",
+          "titulo": "Lei Promulgada nº 348/1958",
+          "link_original": "https://leis.alesc.sc.gov.br/ato-normativo/2247",
+          "categoria": "História e emancipação",
+          "descricao": "Altera a divisão territorial catarinense e inclui Meleiro entre os municípios desmembrados.",
+          "autor": null,
+          "instituicao": "Assembleia Legislativa de Santa Catarina (ALESC)",
+          "data_publicacao": "1958-07-07",
+          "relevancia": "Registra o antecedente territorial de 1958 à criação definitiva descrita pelo IBGE.",
+          "status": "fonte_conferida",
+          "observacoes": "Data da publicação indicada no Diário da Assembleia. A lei é de 21/06/1958.",
+          "origem": "histórico recuperado ou resposta anterior",
+          "itens_lista_original": [
+            1
+          ],
+          "links_alternativos": []
+        },
+        {
+          "id": "1-02",
+          "titulo": "Lei Promulgada nº 773/1961 — criação de Meleiro",
+          "link_original": "https://leis.alesc.sc.gov.br/ato-normativo/3731",
+          "categoria": "História e emancipação",
+          "descricao": "Texto da lei de criação do município, com sede no antigo distrito e desmembramento de Turvo.",
+          "autor": null,
+          "instituicao": "Assembleia Legislativa de Santa Catarina (ALESC)",
+          "data_publicacao": "1961-12-15",
+          "relevancia": "Fonte primária para a emancipação.",
+          "status": "fonte_conferida",
+          "observacoes": "Data da publicação digitalizada no Diário da Assembleia. O cabeçalho da ALESC traz 27/12/1961, o fecho traz 27/11/1961 e o IBGE e a Lei Orgânica citam 27/11/1961. A digitalização está no link alternativo. O Diário digitalizado contém o mesmo ato e foi agrupado nesta ficha.",
+          "origem": "histórico recuperado ou resposta anterior",
+          "itens_lista_original": [
+            2
+          ],
+          "links_alternativos": [
+            {
+              "rotulo": "Diário da Assembleia digitalizado — APESC",
+              "url": "https://acervo.arquivopublico.sc.gov.br/uploads/r/arquivo-publico-do-estado-de-santa-catarina-apesc/a/b/a/aba649faa78d5343420205227859479ac8ec729c1c794b25c6b9219fdfcbcd53/1c341258-c228-4430-87d8-fcec30b73b03-33465-DOE_6948_15_12_1961_12F_DJ_1428_04F.pdf"
+            }
+          ]
+        },
+        {
+          "id": "1-03",
+          "titulo": "Lei nº 8.559/1992 — criação de Morro Grande",
+          "link_original": "https://leis.alesc.sc.gov.br/ato-normativo/9867",
+          "categoria": "História e emancipação",
+          "descricao": "Cria Morro Grande por desmembramento de Meleiro.",
+          "autor": null,
+          "instituicao": "Assembleia Legislativa de Santa Catarina (ALESC)",
+          "data_publicacao": "1992-04-01",
+          "relevancia": "Documenta a redefinição do território municipal.",
+          "status": "fonte_conferida",
+          "observacoes": null,
+          "origem": "histórico recuperado ou resposta anterior",
+          "itens_lista_original": [
+            8
+          ],
+          "links_alternativos": []
+        },
+        {
+          "id": "1-04",
+          "titulo": "Meleiro (SC) — histórico e formação administrativa",
+          "link_original": "https://biblioteca.ibge.gov.br/visualizacao/dtb/santacatarina/meleiro.pdf",
+          "categoria": "História e emancipação",
+          "descricao": "Síntese do povoamento, da origem do nome e das mudanças administrativas do município.",
+          "autor": null,
+          "instituicao": "Instituto Brasileiro de Geografia e Estatística (IBGE)",
+          "data_publicacao": null,
+          "relevancia": "Referência para cronologia, famílias pioneiras e formação dos distritos.",
+          "status": "fonte_conferida",
+          "observacoes": null,
+          "origem": "histórico recuperado, resposta anterior ou fonte citada no plano de trabalho",
+          "itens_lista_original": [
+            46
+          ],
+          "links_alternativos": []
+        },
+        {
+          "id": "1-05",
+          "titulo": "Diário Oficial de 19/12/1961 — data de instalação de Meleiro",
+          "link_original": "https://acervo.arquivopublico.sc.gov.br/uploads/r/arquivo-publico-do-estado-de-santa-catarina-apesc/5/e/2/5e2762629043af000f5cdec81c825e940a00d97c8f1efe8b1741454dbe58fbf5/623c2358-1b05-4217-b883-0557b7dafeda-33468-DOE_6950_19_12_1961_14F_DJ_1430_02F.pdf",
+          "categoria": "História e emancipação",
+          "descricao": "Decreto publicado na página impressa 12 fixa a instalação do município para 20/12/1961.",
+          "autor": null,
+          "instituicao": "Governo do Estado de Santa Catarina",
+          "data_publicacao": "1961-12-19",
+          "relevancia": "Distingue a instalação administrativa da criação legal do município.",
+          "status": "fonte_conferida",
+          "observacoes": null,
+          "origem": "verificação dos links da conversa anterior",
+          "itens_lista_original": [],
+          "links_alternativos": []
+        },
+        {
+          "id": "1-06",
+          "titulo": "Lei nº 962/1964 — criação do distrito de Sapiranga",
+          "link_original": "https://acervo.arquivopublico.sc.gov.br/uploads/r/arquivo-publico-do-estado-de-santa-catarina-apesc/1/8/e/18e72e4fc28fdee592ed843f9863bff70e56982dc5eb9e6c3054091ad3da14b7/991aa017-4f18-4941-a919-5f209d31a7b7-32650-DOE_7556_23_05_1964_10F_AL_810_04F_DJ_1552_02F.pdf",
+          "categoria": "História e emancipação",
+          "descricao": "Lei de 15/05/1964 que homologa a criação do distrito de Sapiranga pela Resolução nº 2/63 da Câmara Municipal de Meleiro.",
+          "autor": null,
+          "instituicao": "Assembleia Legislativa de Santa Catarina (ALESC)",
+          "data_publicacao": "1964-05-23",
+          "relevancia": "Documenta a formação administrativa de Sapiranga.",
+          "status": "fonte_conferida",
+          "observacoes": "DOC-03. Foi recuperado o PDF oficial que contém a lei.",
+          "origem": "histórico recuperado, resposta anterior ou fonte citada no plano de trabalho",
+          "itens_lista_original": [
+            3
+          ],
+          "links_alternativos": []
+        },
+        {
+          "id": "1-07",
+          "titulo": "Resoluções TRE-SC nº 5.516 e nº 5.519/1959 — eleições municipais",
+          "link_original": "https://acervo.arquivopublico.sc.gov.br/uploads/r/arquivo-publico-do-estado-de-santa-catarina-apesc/f/b/0/fb02b5d77b075c36916b78a97cffc4702dcf68e216294f66f059d5458865c7c9/932eae48-a1e5-43b0-ad11-9fad39d0bce5-34028-DOE_6391_27_08_1959_20F_AL_527_02F_DJ_876_02F.pdf",
+          "categoria": "História e emancipação",
+          "descricao": "A primeira resolução adia eleições em Turvo e Sombrio. A segunda fixa nova data. Ambas tratam dos efeitos de decisões do STF sobre a criação de Meleiro e São João do Sul.",
+          "autor": null,
+          "instituicao": "Tribunal Regional Eleitoral de Santa Catarina",
+          "data_publicacao": "1959-08-27",
+          "relevancia": "Documenta o efeito eleitoral da contestação à criação de Meleiro em 1958.",
+          "status": "fonte_conferida",
+          "observacoes": "DOC-13 e DOC-14. As duas resoluções estão na mesma edição do Diário da Justiça, p. 14. O PDF foi localizado pelo número dos atos.",
+          "origem": "lista histórica recuperada",
+          "itens_lista_original": [
+            13,
+            14
+          ],
+          "links_alternativos": []
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "nome": "Cultura e tradições",
+      "registros": [
+        {
+          "id": "2-01",
+          "titulo": "Hino e histórico do município de Meleiro",
+          "link_original": "https://meleiro.sc.gov.br/uploads/sites/378/2023/08/747453_HINO_MUNICIPIO_MELEIRO.pdf",
+          "categoria": "Cultura e tradições",
+          "descricao": "PDF municipal com o hino e texto de história local.",
+          "autor": null,
+          "instituicao": "Prefeitura Municipal de Meleiro",
+          "data_publicacao": null,
+          "relevancia": "Registra um símbolo cívico e a narrativa histórica apresentada pela Prefeitura.",
+          "status": "fonte_conferida",
+          "observacoes": "DOC-50. Endereço oficial localizado a partir do título, pois o original apareceu truncado.",
+          "origem": "histórico recuperado, resposta anterior ou fonte citada no plano de trabalho",
+          "itens_lista_original": [
+            50
+          ],
+          "links_alternativos": []
+        },
+        {
+          "id": "2-02",
+          "titulo": "Homenagem do Avaí Futebol Clube a Meleiro",
+          "link_original": "https://avai.com.br/homenagem-a-meleiro/",
+          "categoria": "Cultura e tradições",
+          "descricao": "O Avaí anunciou que seu goleiro usaria a camisa alusiva a Meleiro contra o Goiás, em 17/06/2016, no Serra Dourada.",
+          "autor": "André Palma Ribeiro",
+          "instituicao": "Avaí Futebol Clube",
+          "data_publicacao": "2016-06-15",
+          "relevancia": "Registra a relação entre a memória esportiva catarinense e o aniversário do município.",
+          "status": "fonte_conferida",
+          "observacoes": "O anúncio confirma a programação da homenagem aos 55 anos. A utilização efetiva da camisa em campo não foi conferida.",
+          "origem": "histórico recuperado, resposta anterior ou fonte citada no plano de trabalho",
+          "itens_lista_original": [],
+          "links_alternativos": []
+        },
+        {
+          "id": "2-03",
+          "titulo": "Assembleia de Deus em Meleiro",
+          "link_original": null,
+          "categoria": "Cultura e tradições",
+          "descricao": "Referência à fundação da igreja no município, mencionada como março de 1993.",
+          "autor": null,
+          "instituicao": null,
+          "data_publicacao": null,
+          "relevancia": "Pauta para a memória religiosa e comunitária.",
+          "status": "link_original_incompleto",
+          "observacoes": "Data e fonte primária a confirmar. Link citado de forma truncada.",
+          "origem": "histórico recuperado, resposta anterior ou fonte citada no plano de trabalho",
+          "itens_lista_original": [],
+          "links_alternativos": []
+        },
+        {
+          "id": "2-04",
+          "titulo": "Meleiro Esporte Clube — fundação e imagem histórica",
+          "link_original": null,
+          "categoria": "Cultura e tradições",
+          "descricao": "Pesquisa citada sobre a fundação do clube e a busca de uma imagem para o museu.",
+          "autor": null,
+          "instituicao": null,
+          "data_publicacao": null,
+          "relevancia": "Pauta para a memória esportiva local.",
+          "status": "link_original_incompleto",
+          "observacoes": "Data de fundação e identificação do item no APESC a confirmar.",
+          "origem": "histórico recuperado, resposta anterior ou fonte citada no plano de trabalho",
+          "itens_lista_original": [],
+          "links_alternativos": []
+        },
+        {
+          "id": "2-05",
+          "titulo": "Semana Cultural de Meleiro (2017)",
+          "link_original": null,
+          "categoria": "Cultura e tradições",
+          "descricao": "O plano registra atividades da Semana Cultural e participação na comunicação e execução.",
+          "autor": null,
+          "instituicao": "Prefeitura de Meleiro e Biblioteca Pública Municipal, conforme o plano de trabalho",
+          "data_publicacao": null,
+          "relevancia": "Referência à promoção da cultura e ao trabalho de pesquisa local.",
+          "status": "mencionado_sem_link",
+          "observacoes": "2017 é o ano do evento.",
+          "origem": "histórico recuperado, resposta anterior ou fonte citada no plano de trabalho",
+          "itens_lista_original": [],
+          "links_alternativos": []
+        },
+        {
+          "id": "2-06",
+          "titulo": "V Agrimeleiro (2018)",
+          "link_original": null,
+          "categoria": "Cultura e tradições",
+          "descricao": "Evento citado no plano de trabalho, com participação da proponente na coordenação e na comunicação.",
+          "autor": null,
+          "instituicao": null,
+          "data_publicacao": null,
+          "relevancia": "Registro da vida cultural e econômica do município.",
+          "status": "mencionado_sem_link",
+          "observacoes": "2018 é o ano do evento.",
+          "origem": "histórico recuperado, resposta anterior ou fonte citada no plano de trabalho",
+          "itens_lista_original": [],
+          "links_alternativos": []
+        },
+        {
+          "id": "2-07",
+          "titulo": "Mural dos Fazedores de Cultura de Meleiro",
+          "link_original": null,
+          "categoria": "Cultura e tradições",
+          "descricao": "Mural da praça central citado no plano de trabalho por reunir nomes e fotografias de pessoas ligadas à cultura.",
+          "autor": null,
+          "instituicao": null,
+          "data_publicacao": null,
+          "relevancia": "Referência à memória pública dos agentes culturais do município.",
+          "status": "mencionado_sem_link",
+          "observacoes": null,
+          "origem": "histórico recuperado, resposta anterior ou fonte citada no plano de trabalho",
+          "itens_lista_original": [],
+          "links_alternativos": []
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "nome": "Fotografias e documentos históricos",
+      "registros": [
+        {
+          "id": "3-01",
+          "titulo": "Lei nº 2.239/1959 — terreno para escola em Alto Rio Jundiaí",
+          "link_original": "https://leis.alesc.sc.gov.br/ato-normativo/2836",
+          "categoria": "Fotografias e documentos históricos",
+          "descricao": "Autoriza a aquisição por doação de terreno destinado à construção de prédio escolar no então distrito de Meleiro, em Turvo.",
+          "autor": null,
+          "instituicao": "Assembleia Legislativa de Santa Catarina (ALESC)",
+          "data_publicacao": "1960-01-08",
+          "relevancia": "Fonte para a história da educação rural.",
+          "status": "fonte_conferida",
+          "observacoes": null,
+          "origem": "histórico recuperado ou resposta anterior",
+          "itens_lista_original": [
+            5
+          ],
+          "links_alternativos": []
+        },
+        {
+          "id": "3-02",
+          "titulo": "Meleiro — índice geográfico dos processos de terras (APESC_IP 055-01)",
+          "link_original": "https://acervo.arquivopublico.sc.gov.br/index.php/meleiro",
+          "categoria": "Fotografias e documentos históricos",
+          "descricao": "Ficha arquivística com objeto digital do índice de processos de terras da COLECATE.",
+          "autor": null,
+          "instituicao": "Arquivo Público do Estado de Santa Catarina (APESC)",
+          "data_publicacao": null,
+          "relevancia": "Ponto de partida para pesquisas sobre ocupação territorial e documentação fundiária.",
+          "status": "fonte_conferida",
+          "observacoes": "A ficha informa carga digital em 28/05/2021, sem data original do item.",
+          "origem": "verificação anterior",
+          "itens_lista_original": [],
+          "links_alternativos": [
+            {
+              "rotulo": "Endereço da imagem indicado na ficha do APESC",
+              "url": "http://acervo.arquivopublico.sc.gov.br/uploads/r/arquivo-publico-do-estado-de-santa-catarina-apesc/a/b/5/ab538d2c007cf2edb6b5e8f60a578accb79a7f09b1bd433a0069d5d621da0c5f/MELEIRO_141.jpg"
+            }
+          ]
+        },
+        {
+          "id": "3-03",
+          "titulo": "Mapa urbano estatístico de Meleiro — acervo de 2007",
+          "link_original": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/contagem_da_populacao_e_censo_agropecuario_2007/mapas_urbanos_estatisticos_e_mapas_de_setores_censitarios_urbanos/sc/mapas_urbanos_estatisticos/meleiro/f4210803150101.pdf",
+          "categoria": "Fotografias e documentos históricos",
+          "descricao": "Folha cartográfica urbana do acervo de 2007.",
+          "autor": null,
+          "instituicao": "Instituto Brasileiro de Geografia e Estatística (IBGE)",
+          "data_publicacao": null,
+          "relevancia": "Permite estudar a configuração urbana e comparar mudanças com mapas posteriores.",
+          "status": "fonte_conferida",
+          "observacoes": "DOC-47. A URL do PDF oficial foi recuperada pelo título.",
+          "origem": "histórico recuperado, resposta anterior ou fonte citada no plano de trabalho",
+          "itens_lista_original": [
+            47
+          ],
+          "links_alternativos": []
+        },
+        {
+          "id": "3-04",
+          "titulo": "Mapa municipal de Meleiro — coleção de 2020",
+          "link_original": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_municipais/colecao_de_mapas_municipais/2020/SC/meleiro/4210803_MM.pdf",
+          "categoria": "Fotografias e documentos históricos",
+          "descricao": "Mapa com localidades, limites, vias e drenagem. A folha indica malha territorial de abril de 2021.",
+          "autor": null,
+          "instituicao": "Instituto Brasileiro de Geografia e Estatística (IBGE)",
+          "data_publicacao": null,
+          "relevancia": "Referência territorial para localizar documentos e comunidades.",
+          "status": "fonte_conferida",
+          "observacoes": "DOC-48. 2020 identifica a coleção. O link oficial foi recuperado pelo título.",
+          "origem": "histórico recuperado, resposta anterior ou fonte citada no plano de trabalho",
+          "itens_lista_original": [
+            48
+          ],
+          "links_alternativos": []
+        },
+        {
+          "id": "3-05",
+          "titulo": "Mapa municipal de Meleiro — edição de 2022",
+          "link_original": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_municipais/colecao_de_mapas_municipais/2022/SC/meleiro/A0_4210803_MM.pdf",
+          "categoria": "Fotografias e documentos históricos",
+          "descricao": "Mapa municipal com limites, hidrografia, vias e localidades.",
+          "autor": null,
+          "instituicao": "Instituto Brasileiro de Geografia e Estatística (IBGE)",
+          "data_publicacao": null,
+          "relevancia": "Base cartográfica para localizar lugares citados no acervo.",
+          "status": "fonte_conferida",
+          "observacoes": "2022 identifica a edição.",
+          "origem": "resposta anterior",
+          "itens_lista_original": [],
+          "links_alternativos": []
+        },
+        {
+          "id": "3-06",
+          "titulo": "Recortes e imagens com trechos sobre Meleiro destacados",
+          "link_original": null,
+          "categoria": "Fotografias e documentos históricos",
+          "descricao": "Imagens de trabalho com trechos destacados em amarelo no preparo do museu.",
+          "autor": null,
+          "instituicao": null,
+          "data_publicacao": null,
+          "relevancia": "Ajudam a encontrar passagens relevantes nos documentos de origem.",
+          "status": "mencionado_sem_link",
+          "observacoes": "Autoria, data, título e página de cada fonte original ainda precisam ser associados. Imagens de trabalho não substituem a referência ao documento.",
+          "origem": "histórico recuperado, resposta anterior ou fonte citada no plano de trabalho",
+          "itens_lista_original": [],
+          "links_alternativos": []
+        },
+        {
+          "id": "3-07",
+          "titulo": "Fotografias de famílias antigas de Meleiro",
+          "link_original": null,
+          "categoria": "Fotografias e documentos históricos",
+          "descricao": "Pista citada para o conjunto de fotografias sobre famílias e povoamento.",
+          "autor": null,
+          "instituicao": null,
+          "data_publicacao": null,
+          "relevancia": "Pode documentar a memória familiar e a formação comunitária.",
+          "status": "mencionado_sem_link",
+          "observacoes": "Fotografias, pessoas retratadas, datas e créditos a identificar.",
+          "origem": "histórico recuperado, resposta anterior ou fonte citada no plano de trabalho",
+          "itens_lista_original": [],
+          "links_alternativos": []
+        },
+        {
+          "id": "3-08",
+          "titulo": "Lei nº 2.208/1959 — retificação sobre terreno escolar em Sanga das Pedras",
+          "link_original": "https://acervo.arquivopublico.sc.gov.br/uploads/r/arquivo-publico-do-estado-de-santa-catarina-apesc/2/9/b/29b866492c34dc2d2f022377766a96f6cc4640b65222f5931044b04c6c1a5c89/213259e7-17e1-4e98-81b1-b3eb8188f3ee-35872-DOE_6478_11_01_1960_14F_DJ_963_02F.pdf",
+          "categoria": "Fotografias e documentos históricos",
+          "descricao": "Retificação no Diário Oficial corrige o topônimo de Santa das Pedras para Sanga das Pedras em artigo sobre doação de terreno para escola.",
+          "autor": null,
+          "instituicao": "Governo do Estado de Santa Catarina",
+          "data_publicacao": "1960-01-11",
+          "relevancia": "Fonte para a história escolar e os nomes das localidades.",
+          "status": "fonte_conferida",
+          "observacoes": "DOC-15. A publicação original da lei é de 28/12/1959, segundo a retificação aqui catalogada.",
+          "origem": "lista histórica recuperada",
+          "itens_lista_original": [
+            15
+          ],
+          "links_alternativos": []
+        },
+        {
+          "id": "3-09",
+          "titulo": "Construção da escola de Santa Luzia",
+          "link_original": null,
+          "categoria": "Fotografias e documentos históricos",
+          "descricao": "Documento de 1987 citado na lista sobre a construção da escola.",
+          "autor": null,
+          "instituicao": null,
+          "data_publicacao": null,
+          "relevancia": "Pista para a história da educação local.",
+          "status": "link_original_incompleto",
+          "observacoes": "DOC-16. Endereço do APESC truncado. A edição e o ato precisam de confirmação.",
+          "origem": "lista histórica recuperada",
+          "itens_lista_original": [
+            16
+          ],
+          "links_alternativos": []
+        },
+        {
+          "id": "3-10",
+          "titulo": "Estatuto da APP da Escola Reunida Alexandre Rocha — Boca do Pique",
+          "link_original": null,
+          "categoria": "Fotografias e documentos históricos",
+          "descricao": "Estatuto da associação escolar citado na lista como documento de 1979.",
+          "autor": null,
+          "instituicao": null,
+          "data_publicacao": null,
+          "relevancia": "Pista para a organização das famílias e da escola em Boca do Pique.",
+          "status": "link_original_incompleto",
+          "observacoes": "DOC-17. O endereço do estatuto está truncado. O ato de 1988 no link alternativo identifica a escola, sem substituir o estatuto.",
+          "origem": "lista histórica recuperada",
+          "itens_lista_original": [
+            17
+          ],
+          "links_alternativos": [
+            {
+              "rotulo": "Diário Oficial de 05/04/1988 — autorização de séries na escola, p. 40",
+              "url": "https://acervo.arquivopublico.sc.gov.br/uploads/r/arquivo-publico-do-estado-de-santa-catarina-apesc/3/f/b/3fb1ab0305b2ad184cd6533b2f584ade2aa82118a35a2040cb32e96e3a4fda60/3b61cd30-efb9-410d-8356-629577cb3317-23629-DOE_13426_05_04_1988_64F.pdf"
+            }
+          ]
+        },
+        {
+          "id": "3-11",
+          "titulo": "Relatório estadual de 1926",
+          "link_original": null,
+          "categoria": "Fotografias e documentos históricos",
+          "descricao": "Relatório citado na lista de documentos, com endereço parcial da Hemeroteca.",
+          "autor": null,
+          "instituicao": "Governo do Estado de Santa Catarina",
+          "data_publicacao": null,
+          "relevancia": "Pista documental do período em que se formava o distrito.",
+          "status": "link_original_incompleto",
+          "observacoes": "DOC-18. O trecho relativo a Meleiro e o endereço completo precisam de identificação.",
+          "origem": "lista histórica recuperada",
+          "itens_lista_original": [
+            18
+          ],
+          "links_alternativos": []
+        },
+        {
+          "id": "3-12",
+          "titulo": "Relatório estadual de 1954 — Escola Isolada de Meleiro",
+          "link_original": "https://hemeroteca.ciasc.sc.gov.br/revistas/relatorios%20govenos%20sc/1954.pdf",
+          "categoria": "Fotografias e documentos históricos",
+          "descricao": "Relatório de 1954 indicado para a Escola Isolada de Meleiro.",
+          "autor": null,
+          "instituicao": "Governo do Estado de Santa Catarina",
+          "data_publicacao": null,
+          "relevancia": "Pista para a história escolar.",
+          "status": "pdf_excede_limite_de_consulta",
+          "observacoes": "DOC-19. Página, passagem e data exata de publicação ainda precisam de verificação.",
+          "origem": "lista histórica recuperada",
+          "itens_lista_original": [
+            19
+          ],
+          "links_alternativos": []
+        },
+        {
+          "id": "3-13",
+          "titulo": "Relatório de atividades de 1966 — II Plano de Metas do Governo de Santa Catarina",
+          "link_original": "https://hemeroteca.ciasc.sc.gov.br/revistas/relatorios%20govenos%20sc/1966.pdf",
+          "categoria": "Fotografias e documentos históricos",
+          "descricao": "Cita a Cooperativa Agropecuária de Meleiro e obras ou trechos rodoviários em Meleiro, Sapiranga e Boca do Pique.",
+          "autor": null,
+          "instituicao": "Gabinete de Planejamento do Governo de Santa Catarina",
+          "data_publicacao": null,
+          "relevancia": "Registra ações de infraestrutura e cooperativismo na década de 1960.",
+          "status": "fonte_conferida",
+          "observacoes": "DOC-20. O PDF menciona o ano de atividades de 1966. A cooperativa aparece na 84ª página do PDF.",
+          "origem": "lista histórica recuperada",
+          "itens_lista_original": [
+            20
+          ],
+          "links_alternativos": []
+        },
+        {
+          "id": "3-14",
+          "titulo": "Relatório de 1966–1968 — armazenagem agrícola",
+          "link_original": null,
+          "categoria": "Fotografias e documentos históricos",
+          "descricao": "Referência a relatório estadual sobre armazenagem agrícola citada na lista.",
+          "autor": null,
+          "instituicao": "Governo do Estado de Santa Catarina",
+          "data_publicacao": null,
+          "relevancia": "Pista para a história da produção agrícola e de seu armazenamento.",
+          "status": "link_original_incompleto",
+          "observacoes": "DOC-21. O intervalo é o informado no histórico. O endereço da Hemeroteca e a passagem específica ficaram pendentes.",
+          "origem": "lista histórica recuperada",
+          "itens_lista_original": [
+            21
+          ],
+          "links_alternativos": []
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "nome": "Notícias e reportagens",
+      "registros": [
+        {
+          "id": "4-01",
+          "titulo": "Festival Herança Viva — primeira edição",
+          "link_original": null,
+          "categoria": "Notícias e reportagens",
+          "descricao": "Cobertura citada da primeira edição do festival, com Isa Costa e organização de Endrios Rodrigues.",
+          "autor": null,
+          "instituicao": "Portal Meleiro (cobertura mencionada)",
+          "data_publicacao": null,
+          "relevancia": "Registro contemporâneo da programação cultural local.",
+          "status": "mencionado_sem_link",
+          "observacoes": "Publicação e URL da matéria não recuperadas.",
+          "origem": "histórico recuperado, resposta anterior ou fonte citada no plano de trabalho",
+          "itens_lista_original": [],
+          "links_alternativos": []
+        },
+        {
+          "id": "4-02",
+          "titulo": "JERVA — resultados de Meleiro em 2026",
+          "link_original": null,
+          "categoria": "Notícias e reportagens",
+          "descricao": "Cobertura citada sobre o vice-campeonato feminino e o título masculino invicto.",
+          "autor": null,
+          "instituicao": "Portal Meleiro (cobertura mencionada)",
+          "data_publicacao": null,
+          "relevancia": "Registro da memória esportiva local.",
+          "status": "mencionado_sem_link",
+          "observacoes": "URL da matéria não recuperada.",
+          "origem": "histórico recuperado, resposta anterior ou fonte citada no plano de trabalho",
+          "itens_lista_original": [],
+          "links_alternativos": []
+        },
+        {
+          "id": "4-03",
+          "titulo": "APAV Meleiro sub-13 — bronze estadual em 2026",
+          "link_original": null,
+          "categoria": "Notícias e reportagens",
+          "descricao": "Cobertura citada sobre o bronze estadual da equipe sub-13.",
+          "autor": null,
+          "instituicao": "Portal Meleiro (cobertura mencionada)",
+          "data_publicacao": null,
+          "relevancia": "Registro do esporte de base em Meleiro.",
+          "status": "mencionado_sem_link",
+          "observacoes": "URL da matéria não recuperada.",
+          "origem": "histórico recuperado, resposta anterior ou fonte citada no plano de trabalho",
+          "itens_lista_original": [],
+          "links_alternativos": []
+        },
+        {
+          "id": "4-04",
+          "titulo": "Jornal impresso local — projeto de 2018 e 2019",
+          "link_original": null,
+          "categoria": "Notícias e reportagens",
+          "descricao": "Projeto de jornal local com entrevistas e notícias da comunidade, citado no plano de trabalho.",
+          "autor": null,
+          "instituicao": "Karine Medeiros Pedro",
+          "data_publicacao": null,
+          "relevancia": "Pista para localizar edições impressas e registros da vida comunitária.",
+          "status": "mencionado_sem_link",
+          "observacoes": "Nome do jornal e edições não identificados.",
+          "origem": "histórico recuperado, resposta anterior ou fonte citada no plano de trabalho",
+          "itens_lista_original": [],
+          "links_alternativos": []
+        },
+        {
+          "id": "4-05",
+          "titulo": "Professora da escola de Meleiro",
+          "link_original": "https://hemeroteca.ciasc.sc.gov.br/republica/1932/REP1932496a.pdf",
+          "categoria": "Notícias e reportagens",
+          "descricao": "Registro sobre uma professora da escola de Meleiro no expediente do Governo do Estado.",
+          "autor": null,
+          "instituicao": "Jornal República / acervo da Hemeroteca Digital Catarinense",
+          "data_publicacao": "1932-06-12",
+          "relevancia": "Fonte para a história da educação local.",
+          "status": "fonte_conferida",
+          "observacoes": "Edição de 1932 (REP1932496a). DOC-22 da lista de 15/11/2026. Menção localizada na 6ª página do PDF.",
+          "origem": "lista histórica recuperada ou conversa sobre o museu",
+          "itens_lista_original": [
+            22
+          ],
+          "links_alternativos": []
+        },
+        {
+          "id": "4-06",
+          "titulo": "Estrada de Meleiro",
+          "link_original": "https://hemeroteca.ciasc.sc.gov.br/oestadofpolis/1948/EST194810404.pdf",
+          "categoria": "Notícias e reportagens",
+          "descricao": "Discurso sobre as condições e os custos da estrada de Meleiro, quando a localidade pertencia a Araranguá.",
+          "autor": null,
+          "instituicao": "Jornal O Estado / acervo da Hemeroteca Digital Catarinense",
+          "data_publicacao": "1948-12-01",
+          "relevancia": "Mostra como a imprensa registrou a abertura e conservação das vias.",
+          "status": "fonte_conferida",
+          "observacoes": "Edição de 1948 (EST194810404). DOC-24 da lista de 15/11/2026. Trecho localizado na 1ª página do PDF.",
+          "origem": "lista histórica recuperada ou conversa sobre o museu",
+          "itens_lista_original": [
+            24
+          ],
+          "links_alternativos": []
+        },
+        {
+          "id": "4-07",
+          "titulo": "Reivindicações de estradas",
+          "link_original": "https://hemeroteca.ciasc.sc.gov.br/oestadofpolis/1959/EST195913772.pdf",
+          "categoria": "Notícias e reportagens",
+          "descricao": "Edição digitalizada indicada no histórico para o tema “Reivindicações de estradas”.",
+          "autor": null,
+          "instituicao": "Jornal O Estado / acervo da Hemeroteca Digital Catarinense",
+          "data_publicacao": null,
+          "relevancia": "Pista para a história dos acessos e das reivindicações locais.",
+          "status": "pdf_excede_limite_de_consulta",
+          "observacoes": "Edição de 1959 (EST195913772). DOC-25 da lista de 15/11/2026. Tema atribuído no histórico. Título jornalístico original e trecho específico ainda precisam de conferência. O servidor indicou um PDF acima do limite de leitura desta consulta.",
+          "origem": "lista histórica recuperada ou conversa sobre o museu",
+          "itens_lista_original": [
+            25
+          ],
+          "links_alternativos": []
+        },
+        {
+          "id": "4-08",
+          "titulo": "Anulação da primeira emancipação",
+          "link_original": "https://hemeroteca.ciasc.sc.gov.br/oestadofpolis/1959/EST195913677.pdf",
+          "categoria": "Notícias e reportagens",
+          "descricao": "Edição digitalizada indicada no histórico para o tema “Anulação da primeira emancipação”.",
+          "autor": null,
+          "instituicao": "Jornal O Estado / acervo da Hemeroteca Digital Catarinense",
+          "data_publicacao": null,
+          "relevancia": "Pista sobre o processo entre a lei de 1958 e a criação definitiva em 1961.",
+          "status": "conteudo_pendente",
+          "observacoes": "Edição de 1959 (EST195913677). DOC-26 da lista de 15/11/2026. O PDF abriu, mas a busca no texto digitalizado não localizou Meleiro. Tema atribuído no histórico. Título jornalístico original e trecho específico ainda precisam de conferência.",
+          "origem": "lista histórica recuperada ou conversa sobre o museu",
+          "itens_lista_original": [
+            26
+          ],
+          "links_alternativos": []
+        },
+        {
+          "id": "4-09",
+          "titulo": "Disputa pela Prefeitura",
+          "link_original": "https://hemeroteca.ciasc.sc.gov.br/oestadofpolis/1972/EST197217011.pdf",
+          "categoria": "Notícias e reportagens",
+          "descricao": "Edição digitalizada indicada no histórico para o tema “Disputa pela Prefeitura”.",
+          "autor": null,
+          "instituicao": "Jornal O Estado / acervo da Hemeroteca Digital Catarinense",
+          "data_publicacao": null,
+          "relevancia": "Pista para a memória eleitoral do município.",
+          "status": "pdf_excede_limite_de_consulta",
+          "observacoes": "Edição de 1972 (EST197217011). DOC-27 da lista de 15/11/2026. Tema atribuído no histórico. Título jornalístico original e trecho específico ainda precisam de conferência. O servidor indicou um PDF acima do limite de leitura desta consulta.",
+          "origem": "lista histórica recuperada ou conversa sobre o museu",
+          "itens_lista_original": [
+            27
+          ],
+          "links_alternativos": []
+        },
+        {
+          "id": "4-10",
+          "titulo": "Prefeito e vice",
+          "link_original": "https://hemeroteca.ciasc.sc.gov.br/oestadofpolis/1972/EST197217042.pdf",
+          "categoria": "Notícias e reportagens",
+          "descricao": "Edição digitalizada indicada no histórico para o tema “Prefeito e vice”.",
+          "autor": null,
+          "instituicao": "Jornal O Estado / acervo da Hemeroteca Digital Catarinense",
+          "data_publicacao": null,
+          "relevancia": "Pista para a história da administração municipal.",
+          "status": "pdf_excede_limite_de_consulta",
+          "observacoes": "Edição de 1972 (EST197217042). DOC-28 da lista de 15/11/2026. Tema atribuído no histórico. Título jornalístico original e trecho específico ainda precisam de conferência. O servidor indicou um PDF acima do limite de leitura desta consulta.",
+          "origem": "lista histórica recuperada ou conversa sobre o museu",
+          "itens_lista_original": [
+            28
+          ],
+          "links_alternativos": []
+        },
+        {
+          "id": "4-11",
+          "titulo": "Cooperativa Agropecuária",
+          "link_original": "https://hemeroteca.ciasc.sc.gov.br/oestadofpolis/1973/EST197317197.pdf",
+          "categoria": "Notícias e reportagens",
+          "descricao": "Edição digitalizada indicada no histórico para o tema “Cooperativa Agropecuária”.",
+          "autor": null,
+          "instituicao": "Jornal O Estado / acervo da Hemeroteca Digital Catarinense",
+          "data_publicacao": null,
+          "relevancia": "Pista para a história do cooperativismo local.",
+          "status": "pdf_excede_limite_de_consulta",
+          "observacoes": "Edição de 1973 (EST197317197). DOC-23 da lista de 15/11/2026. Tema atribuído no histórico. Título jornalístico original e trecho específico ainda precisam de conferência. O servidor indicou um PDF acima do limite de leitura desta consulta.",
+          "origem": "lista histórica recuperada ou conversa sobre o museu",
+          "itens_lista_original": [
+            23
+          ],
+          "links_alternativos": []
+        },
+        {
+          "id": "4-12",
+          "titulo": "Salas de aula na Escola Sérgio L. Falcão",
+          "link_original": "https://hemeroteca.ciasc.sc.gov.br/oestadofpolis/1973/EST197317381.pdf",
+          "categoria": "Notícias e reportagens",
+          "descricao": "Edição digitalizada indicada no histórico para o tema “Salas de aula na Escola Sérgio L. Falcão”.",
+          "autor": null,
+          "instituicao": "Jornal O Estado / acervo da Hemeroteca Digital Catarinense",
+          "data_publicacao": null,
+          "relevancia": "Pista para a história da infraestrutura escolar.",
+          "status": "falha_de_acesso_na_consulta",
+          "observacoes": "Edição de 1973 (EST197317381). DOC-29 da lista de 15/11/2026. Tema atribuído no histórico. Título jornalístico original e trecho específico ainda precisam de conferência. A tentativa de abrir a URL retornou erro 502. A indisponibilidade permanente não foi confirmada.",
+          "origem": "lista histórica recuperada ou conversa sobre o museu",
+          "itens_lista_original": [
+            29
+          ],
+          "links_alternativos": []
+        },
+        {
+          "id": "4-13",
+          "titulo": "Enchente de 1974",
+          "link_original": "https://hemeroteca.ciasc.sc.gov.br/oestadofpolis/1974/EST197417522.pdf",
+          "categoria": "Notícias e reportagens",
+          "descricao": "Edição digitalizada indicada no histórico para o tema “Enchente de 1974”.",
+          "autor": null,
+          "instituicao": "Jornal O Estado / acervo da Hemeroteca Digital Catarinense",
+          "data_publicacao": null,
+          "relevancia": "Pista para a memória das cheias e seus impactos no município.",
+          "status": "pdf_excede_limite_de_consulta",
+          "observacoes": "Edição de 1974 (EST197417522). Tema atribuído no histórico. Título jornalístico original e trecho específico ainda precisam de conferência. O servidor indicou um PDF acima do limite de leitura desta consulta.",
+          "origem": "lista histórica recuperada ou conversa sobre o museu",
+          "itens_lista_original": [],
+          "links_alternativos": []
+        },
+        {
+          "id": "4-14",
+          "titulo": "Telefonia em Meleiro",
+          "link_original": "https://hemeroteca.ciasc.sc.gov.br/oestadofpolis/1976/EST197618267.pdf",
+          "categoria": "Notícias e reportagens",
+          "descricao": "Edição digitalizada indicada no histórico para o tema “Telefonia em Meleiro”.",
+          "autor": null,
+          "instituicao": "Jornal O Estado / acervo da Hemeroteca Digital Catarinense",
+          "data_publicacao": null,
+          "relevancia": "Pista para a implantação dos serviços de comunicação.",
+          "status": "pdf_excede_limite_de_consulta",
+          "observacoes": "Edição de 1976 (EST197618267). DOC-30 da lista de 15/11/2026. Tema atribuído no histórico. Título jornalístico original e trecho específico ainda precisam de conferência. O servidor indicou um PDF acima do limite de leitura desta consulta.",
+          "origem": "lista histórica recuperada ou conversa sobre o museu",
+          "itens_lista_original": [
+            30
+          ],
+          "links_alternativos": []
+        },
+        {
+          "id": "4-15",
+          "titulo": "Fumicultores e sindicato rural",
+          "link_original": "https://hemeroteca.ciasc.sc.gov.br/oestadofpolis/1976/EST197618340.pdf",
+          "categoria": "Notícias e reportagens",
+          "descricao": "Edição digitalizada indicada no histórico para o tema “Fumicultores e sindicato rural”.",
+          "autor": null,
+          "instituicao": "Jornal O Estado / acervo da Hemeroteca Digital Catarinense",
+          "data_publicacao": null,
+          "relevancia": "Pista para a história do trabalho rural e da organização sindical.",
+          "status": "pdf_excede_limite_de_consulta",
+          "observacoes": "Edição de 1976 (EST197618340). DOC-31 da lista de 15/11/2026. Tema atribuído no histórico. Título jornalístico original e trecho específico ainda precisam de conferência. O servidor indicou um PDF acima do limite de leitura desta consulta.",
+          "origem": "lista histórica recuperada ou conversa sobre o museu",
+          "itens_lista_original": [
+            31
+          ],
+          "links_alternativos": []
+        },
+        {
+          "id": "4-16",
+          "titulo": "Acordo eleitoral",
+          "link_original": "https://hemeroteca.ciasc.sc.gov.br/oestadofpolis/1976/EST197618467.pdf",
+          "categoria": "Notícias e reportagens",
+          "descricao": "Edição digitalizada indicada no histórico para o tema “Acordo eleitoral”.",
+          "autor": null,
+          "instituicao": "Jornal O Estado / acervo da Hemeroteca Digital Catarinense",
+          "data_publicacao": null,
+          "relevancia": "Pista para a história política local.",
+          "status": "pdf_excede_limite_de_consulta",
+          "observacoes": "Edição de 1976 (EST197618467). DOC-32 da lista de 15/11/2026. Tema atribuído no histórico. Título jornalístico original e trecho específico ainda precisam de conferência. O servidor indicou um PDF acima do limite de leitura desta consulta.",
+          "origem": "lista histórica recuperada ou conversa sobre o museu",
+          "itens_lista_original": [
+            32
+          ],
+          "links_alternativos": []
+        },
+        {
+          "id": "4-17",
+          "titulo": "Agência do Banco do Brasil",
+          "link_original": "https://hemeroteca.ciasc.sc.gov.br/oestadofpolis/1977/EST197718655.pdf",
+          "categoria": "Notícias e reportagens",
+          "descricao": "Edição digitalizada indicada no histórico para o tema “Agência do Banco do Brasil”.",
+          "autor": null,
+          "instituicao": "Jornal O Estado / acervo da Hemeroteca Digital Catarinense",
+          "data_publicacao": null,
+          "relevancia": "Pista para a expansão dos serviços bancários locais.",
+          "status": "falha_de_acesso_na_consulta",
+          "observacoes": "Edição de 1977 (EST197718655). DOC-33 da lista de 15/11/2026. Tema atribuído no histórico. Título jornalístico original e trecho específico ainda precisam de conferência. A tentativa de abrir a URL retornou erro 502. A indisponibilidade permanente não foi confirmada.",
+          "origem": "lista histórica recuperada ou conversa sobre o museu",
+          "itens_lista_original": [
+            33
+          ],
+          "links_alternativos": []
+        },
+        {
+          "id": "4-18",
+          "titulo": "Preparativos para agência do Besc",
+          "link_original": "https://hemeroteca.ciasc.sc.gov.br/oestadofpolis/1977/EST197718768.pdf",
+          "categoria": "Notícias e reportagens",
+          "descricao": "Edição digitalizada indicada no histórico para o tema “Preparativos para agência do Besc”.",
+          "autor": null,
+          "instituicao": "Jornal O Estado / acervo da Hemeroteca Digital Catarinense",
+          "data_publicacao": null,
+          "relevancia": "Pista para a expansão dos serviços bancários locais.",
+          "status": "pdf_excede_limite_de_consulta",
+          "observacoes": "Edição de 1977 (EST197718768). DOC-34 da lista de 15/11/2026. Tema atribuído no histórico. Título jornalístico original e trecho específico ainda precisam de conferência. O servidor indicou um PDF acima do limite de leitura desta consulta.",
+          "origem": "lista histórica recuperada ou conversa sobre o museu",
+          "itens_lista_original": [
+            34
+          ],
+          "links_alternativos": []
+        },
+        {
+          "id": "4-19",
+          "titulo": "Eletrificação de Novo Paraíso",
+          "link_original": "https://hemeroteca.ciasc.sc.gov.br/oestadofpolis/1977/EST197718773.pdf",
+          "categoria": "Notícias e reportagens",
+          "descricao": "Edição digitalizada indicada no histórico para o tema “Eletrificação de Novo Paraíso”.",
+          "autor": null,
+          "instituicao": "Jornal O Estado / acervo da Hemeroteca Digital Catarinense",
+          "data_publicacao": null,
+          "relevancia": "Pista para a chegada de infraestrutura elétrica à comunidade.",
+          "status": "pdf_excede_limite_de_consulta",
+          "observacoes": "Edição de 1977 (EST197718773). DOC-35 da lista de 15/11/2026. Tema atribuído no histórico. Título jornalístico original e trecho específico ainda precisam de conferência. O servidor indicou um PDF acima do limite de leitura desta consulta.",
+          "origem": "lista histórica recuperada ou conversa sobre o museu",
+          "itens_lista_original": [
+            35
+          ],
+          "links_alternativos": []
+        },
+        {
+          "id": "4-20",
+          "titulo": "Anúncio de inauguração do Besc",
+          "link_original": "https://hemeroteca.ciasc.sc.gov.br/oestadofpolis/1977/EST197718805.pdf",
+          "categoria": "Notícias e reportagens",
+          "descricao": "Edição digitalizada indicada no histórico para o tema “Anúncio de inauguração do Besc”.",
+          "autor": null,
+          "instituicao": "Jornal O Estado / acervo da Hemeroteca Digital Catarinense",
+          "data_publicacao": null,
+          "relevancia": "Pista para a cronologia dos serviços bancários locais.",
+          "status": "pdf_excede_limite_de_consulta",
+          "observacoes": "Edição de 1977 (EST197718805). DOC-36 da lista de 15/11/2026. Tema atribuído no histórico. Título jornalístico original e trecho específico ainda precisam de conferência. O servidor indicou um PDF acima do limite de leitura desta consulta.",
+          "origem": "lista histórica recuperada ou conversa sobre o museu",
+          "itens_lista_original": [
+            36
+          ],
+          "links_alternativos": []
+        },
+        {
+          "id": "4-21",
+          "titulo": "Acaresc e rizicultores",
+          "link_original": "https://hemeroteca.ciasc.sc.gov.br/oestadofpolis/1977/EST197718857.pdf",
+          "categoria": "Notícias e reportagens",
+          "descricao": "Edição digitalizada indicada no histórico para o tema “Acaresc e rizicultores”.",
+          "autor": null,
+          "instituicao": "Jornal O Estado / acervo da Hemeroteca Digital Catarinense",
+          "data_publicacao": null,
+          "relevancia": "Pista para a história da assistência rural e do cultivo de arroz.",
+          "status": "pdf_excede_limite_de_consulta",
+          "observacoes": "Edição de 1977 (EST197718857). DOC-37 da lista de 15/11/2026. Tema atribuído no histórico. Título jornalístico original e trecho específico ainda precisam de conferência. O servidor indicou um PDF acima do limite de leitura desta consulta.",
+          "origem": "lista histórica recuperada ou conversa sobre o museu",
+          "itens_lista_original": [
+            37
+          ],
+          "links_alternativos": []
+        },
+        {
+          "id": "4-22",
+          "titulo": "Lions Clube de Meleiro",
+          "link_original": "https://hemeroteca.ciasc.sc.gov.br/oestadofpolis/1977/EST197718868.pdf",
+          "categoria": "Notícias e reportagens",
+          "descricao": "Edição digitalizada indicada no histórico para o tema “Lions Clube de Meleiro”.",
+          "autor": null,
+          "instituicao": "Jornal O Estado / acervo da Hemeroteca Digital Catarinense",
+          "data_publicacao": null,
+          "relevancia": "Pista para a história do associativismo local.",
+          "status": "pdf_excede_limite_de_consulta",
+          "observacoes": "Edição de 1977 (EST197718868). DOC-38 da lista de 15/11/2026. Tema atribuído no histórico. Título jornalístico original e trecho específico ainda precisam de conferência. O servidor indicou um PDF acima do limite de leitura desta consulta.",
+          "origem": "lista histórica recuperada ou conversa sobre o museu",
+          "itens_lista_original": [
+            38
+          ],
+          "links_alternativos": []
+        },
+        {
+          "id": "4-23",
+          "titulo": "Devoção a Nossa Senhora de Lourdes",
+          "link_original": "https://hemeroteca.ciasc.sc.gov.br/oestadofpolis/1978/EST197818969.pdf",
+          "categoria": "Notícias e reportagens",
+          "descricao": "Edição digitalizada indicada no histórico para o tema “Devoção a Nossa Senhora de Lourdes”.",
+          "autor": null,
+          "instituicao": "Jornal O Estado / acervo da Hemeroteca Digital Catarinense",
+          "data_publicacao": null,
+          "relevancia": "Pista para a memória religiosa local.",
+          "status": "falha_de_acesso_na_consulta",
+          "observacoes": "Edição de 1978 (EST197818969). DOC-39 da lista de 15/11/2026. Tema atribuído no histórico. Título jornalístico original e trecho específico ainda precisam de conferência. A tentativa de abrir a URL retornou erro 502. A indisponibilidade permanente não foi confirmada.",
+          "origem": "lista histórica recuperada ou conversa sobre o museu",
+          "itens_lista_original": [
+            39
+          ],
+          "links_alternativos": []
+        },
+        {
+          "id": "4-24",
+          "titulo": "Reconhecimento ao prefeito",
+          "link_original": "https://hemeroteca.ciasc.sc.gov.br/correiodopovo/1978/CDP19782983.pdf",
+          "categoria": "Notícias e reportagens",
+          "descricao": "A edição inclui Anedir Manfredini, de Meleiro, em lista de prefeitos reconhecidos.",
+          "autor": null,
+          "instituicao": "Jornal Correio do Povo / acervo da Hemeroteca Digital Catarinense",
+          "data_publicacao": "1978-04-22",
+          "relevancia": "Pista para a memória político-administrativa local.",
+          "status": "fonte_conferida",
+          "observacoes": "DOC-40. Menção localizada na 1ª página do PDF.",
+          "origem": "lista histórica recuperada ou conversa sobre o museu",
+          "itens_lista_original": [
+            40
+          ],
+          "links_alternativos": []
+        },
+        {
+          "id": "4-25",
+          "titulo": "Criação da microrregião do Extremo Sul",
+          "link_original": "https://hemeroteca.ciasc.sc.gov.br/oestadofpolis/1978/EST197819168.pdf",
+          "categoria": "Notícias e reportagens",
+          "descricao": "Edição digitalizada indicada no histórico para o tema “Criação da microrregião do Extremo Sul”.",
+          "autor": null,
+          "instituicao": "Jornal O Estado / acervo da Hemeroteca Digital Catarinense",
+          "data_publicacao": null,
+          "relevancia": "Pista sobre a articulação regional de Meleiro.",
+          "status": "pdf_excede_limite_de_consulta",
+          "observacoes": "Edição de 1978 (EST197819168). DOC-41 da lista de 15/11/2026. Tema atribuído no histórico. Título jornalístico original e trecho específico ainda precisam de conferência. O servidor indicou um PDF acima do limite de leitura desta consulta.",
+          "origem": "lista histórica recuperada ou conversa sobre o museu",
+          "itens_lista_original": [
+            41
+          ],
+          "links_alternativos": []
+        },
+        {
+          "id": "4-26",
+          "titulo": "Cooperativismo e BRDE",
+          "link_original": "https://hemeroteca.ciasc.sc.gov.br/oestadofpolis/1979/EST197919326.pdf",
+          "categoria": "Notícias e reportagens",
+          "descricao": "Edição digitalizada indicada no histórico para o tema “Cooperativismo e BRDE”.",
+          "autor": null,
+          "instituicao": "Jornal O Estado / acervo da Hemeroteca Digital Catarinense",
+          "data_publicacao": null,
+          "relevancia": "Pista para a história do crédito e da organização econômica regional.",
+          "status": "pdf_excede_limite_de_consulta",
+          "observacoes": "Edição de 1979 (EST197919326). DOC-42 da lista de 15/11/2026. Tema atribuído no histórico. Título jornalístico original e trecho específico ainda precisam de conferência. O servidor indicou um PDF acima do limite de leitura desta consulta.",
+          "origem": "lista histórica recuperada ou conversa sobre o museu",
+          "itens_lista_original": [
+            42
+          ],
+          "links_alternativos": []
+        },
+        {
+          "id": "4-27",
+          "titulo": "Pavimentação Forquilhinha–Meleiro",
+          "link_original": "https://hemeroteca.ciasc.sc.gov.br/correiodopovo/2005/CDP20055211A.pdf",
+          "categoria": "Notícias e reportagens",
+          "descricao": "Edição digitalizada indicada no histórico para o tema “Pavimentação Forquilhinha–Meleiro”.",
+          "autor": null,
+          "instituicao": "Jornal Correio do Povo / acervo da Hemeroteca Digital Catarinense",
+          "data_publicacao": null,
+          "relevancia": "Pista para a história das ligações rodoviárias regionais.",
+          "status": "falha_de_acesso_na_consulta",
+          "observacoes": "Edição de 2005 (CDP20055211A). DOC-43 da lista de 15/11/2026. Tema atribuído no histórico. Título jornalístico original e trecho específico ainda precisam de conferência. A tentativa de abrir a URL retornou erro 502. A indisponibilidade permanente não foi confirmada.",
+          "origem": "lista histórica recuperada ou conversa sobre o museu",
+          "itens_lista_original": [
+            43
+          ],
+          "links_alternativos": []
+        },
+        {
+          "id": "4-28",
+          "titulo": "4ª Trilha Fora do Carreiro",
+          "link_original": "https://hemeroteca.ciasc.sc.gov.br/correiodopovo/2006/CDP20065339.pdf",
+          "categoria": "Notícias e reportagens",
+          "descricao": "Edição digitalizada indicada no histórico para o tema “4ª Trilha Fora do Carreiro”.",
+          "autor": null,
+          "instituicao": "Jornal Correio do Povo / acervo da Hemeroteca Digital Catarinense",
+          "data_publicacao": null,
+          "relevancia": "Pista para a história dos eventos locais.",
+          "status": "pdf_excede_limite_de_consulta",
+          "observacoes": "Edição de 2006 (CDP20065339). DOC-44 da lista de 15/11/2026. Tema atribuído no histórico. Título jornalístico original e trecho específico ainda precisam de conferência. O servidor indicou um PDF acima do limite de leitura desta consulta.",
+          "origem": "lista histórica recuperada ou conversa sobre o museu",
+          "itens_lista_original": [
+            44
+          ],
+          "links_alternativos": []
+        },
+        {
+          "id": "4-29",
+          "titulo": "Casas populares em Meleiro",
+          "link_original": "https://hemeroteca.ciasc.sc.gov.br/correiodopovo/2007/CDP20075672.pdf",
+          "categoria": "Notícias e reportagens",
+          "descricao": "Nota que cita a entrega de casas populares em Meleiro pelo Governo do Estado.",
+          "autor": null,
+          "instituicao": "Jornal Correio do Povo / acervo da Hemeroteca Digital Catarinense",
+          "data_publicacao": "2007-06-15",
+          "relevancia": "Registro da política de moradia no município.",
+          "status": "fonte_conferida",
+          "observacoes": "Edição de 2007 (CDP20075672). DOC-45 da lista de 15/11/2026. Menção localizada na 10ª página do PDF.",
+          "origem": "lista histórica recuperada ou conversa sobre o museu",
+          "itens_lista_original": [
+            45
+          ],
+          "links_alternativos": []
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "nome": "Vídeos e registros audiovisuais",
+      "registros": [
+        {
+          "id": "5-01",
+          "titulo": "Praça da Igreja Matriz e estátuas de Meleiro",
+          "link_original": null,
+          "categoria": "Vídeos e registros audiovisuais",
+          "descricao": "Vídeo mencionado sobre a praça e as estátuas que contam a história da cidade.",
+          "autor": null,
+          "instituicao": "Karine Medeiros",
+          "data_publicacao": null,
+          "relevancia": "Registro audiovisual de patrimônio e memória urbana.",
+          "status": "mencionado_sem_link",
+          "observacoes": "URL e data de publicação do vídeo não recuperadas.",
+          "origem": "histórico recuperado, resposta anterior ou fonte citada no plano de trabalho",
+          "itens_lista_original": [],
+          "links_alternativos": []
+        },
+        {
+          "id": "5-02",
+          "titulo": "Sapiranga — vídeo citado na pesquisa",
+          "link_original": "https://youtube.com/watch?v=Jn53_IU_kL0",
+          "categoria": "Vídeos e registros audiovisuais",
+          "descricao": "Endereço associado a Sapiranga na conversa de pesquisa.",
+          "autor": null,
+          "instituicao": null,
+          "data_publicacao": null,
+          "relevancia": "Pista de registro audiovisual sobre o distrito.",
+          "status": "link_pendente",
+          "observacoes": "Título original, canal, data e conteúdo precisam de confirmação.",
+          "origem": "histórico recuperado, resposta anterior ou fonte citada no plano de trabalho",
+          "itens_lista_original": [],
+          "links_alternativos": []
+        },
+        {
+          "id": "5-03",
+          "titulo": "História da Colonização de Meleiro — documentário",
+          "link_original": "https://www.facebook.com/share/v/18WnMgPHXQ/?mibextid=wwXIfr",
+          "categoria": "Vídeos e registros audiovisuais",
+          "descricao": "Documentário produzido em 2019, conforme o plano de trabalho.",
+          "autor": null,
+          "instituicao": "Karine Medeiros Pedro",
+          "data_publicacao": null,
+          "relevancia": "Registro audiovisual centrado no povoamento do município.",
+          "status": "link_pendente",
+          "observacoes": "O plano de trabalho identifica o vídeo publicado e registra 2019 como ano de produção. O acesso e a data exata da postagem não puderam ser verificados.",
+          "origem": "histórico recuperado, resposta anterior ou fonte citada no plano de trabalho",
+          "itens_lista_original": [],
+          "links_alternativos": []
+        },
+        {
+          "id": "5-04",
+          "titulo": "Homenagem a Meleiro no Carnaval de Arroio do Silva — cobertura audiovisual",
+          "link_original": "https://www.facebook.com/share/v/1BsRfLnrkt/?mibextid=wwXIfr",
+          "categoria": "Vídeos e registros audiovisuais",
+          "descricao": "Cobertura de 2019 em que Meleiro foi tema de uma apresentação, segundo o plano de trabalho.",
+          "autor": null,
+          "instituicao": "Karine Medeiros Pedro",
+          "data_publicacao": null,
+          "relevancia": "Registra a presença da memória de Meleiro em manifestação cultural regional.",
+          "status": "link_pendente",
+          "observacoes": "O plano de trabalho identifica o vídeo publicado e registra 2019 como ano da cobertura. O acesso e a data exata da postagem não puderam ser verificados.",
+          "origem": "histórico recuperado, resposta anterior ou fonte citada no plano de trabalho",
+          "itens_lista_original": [],
+          "links_alternativos": []
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "nome": "Fontes oficiais e institucionais",
+      "registros": [
+        {
+          "id": "6-01",
+          "titulo": "Lei nº 1.948/1958 — comarcas e ofícios",
+          "link_original": "https://leis.alesc.sc.gov.br/ato-normativo/2374",
+          "categoria": "Fontes oficiais e institucionais",
+          "descricao": "Prevê a passagem de Meleiro da comarca de Turvo para a de Araranguá e trata da vinculação do registro de imóveis.",
+          "autor": null,
+          "instituicao": "Assembleia Legislativa de Santa Catarina (ALESC)",
+          "data_publicacao": "1958-12-31",
+          "relevancia": "Documenta a organização judiciária da época.",
+          "status": "fonte_conferida",
+          "observacoes": null,
+          "origem": "histórico recuperado ou resposta anterior",
+          "itens_lista_original": [
+            4
+          ],
+          "links_alternativos": []
+        },
+        {
+          "id": "6-02",
+          "titulo": "Lei Promulgada nº 1.001/1964 — divisas de Nova Veneza e Criciúma",
+          "link_original": "https://leis.alesc.sc.gov.br/ato-normativo/4626",
+          "categoria": "Fontes oficiais e institucionais",
+          "descricao": "Homologa a alteração de divisas e menciona Meleiro na confrontação com Criciúma.",
+          "autor": null,
+          "instituicao": "Assembleia Legislativa de Santa Catarina (ALESC)",
+          "data_publicacao": "1964-12-19",
+          "relevancia": "Serve de referência para os limites históricos regionais.",
+          "status": "fonte_conferida",
+          "observacoes": null,
+          "origem": "histórico recuperado ou resposta anterior",
+          "itens_lista_original": [
+            6
+          ],
+          "links_alternativos": []
+        },
+        {
+          "id": "6-03",
+          "titulo": "Lei nº 3.787/1965 — organização judiciária estadual",
+          "link_original": "https://leis.alesc.sc.gov.br/ato-normativo/4884",
+          "categoria": "Fontes oficiais e institucionais",
+          "descricao": "Lista Meleiro no quadro da comarca de Turvo.",
+          "autor": null,
+          "instituicao": "Assembleia Legislativa de Santa Catarina (ALESC)",
+          "data_publicacao": "1965-12-30",
+          "relevancia": "Documenta a vinculação judiciária na divisão de 1965.",
+          "status": "fonte_conferida",
+          "observacoes": "A ALESC registra republicação em 18/02/1966.",
+          "origem": "histórico recuperado ou resposta anterior",
+          "itens_lista_original": [
+            7
+          ],
+          "links_alternativos": []
+        },
+        {
+          "id": "6-04",
+          "titulo": "Lei nº 11.151/1999 — trecho rodoviário Angelo Dal Pont",
+          "link_original": "https://leis.alesc.sc.gov.br/ato-normativo/12709",
+          "categoria": "Fontes oficiais e institucionais",
+          "descricao": "Denomina o trecho da SC-483 entre Meleiro e Morro Grande.",
+          "autor": null,
+          "instituicao": "Assembleia Legislativa de Santa Catarina (ALESC)",
+          "data_publicacao": "1999-07-19",
+          "relevancia": "Documenta a memória viária e toponímica local.",
+          "status": "fonte_conferida",
+          "observacoes": "Lei revogada, conforme a ALESC.",
+          "origem": "histórico recuperado ou resposta anterior",
+          "itens_lista_original": [
+            11
+          ],
+          "links_alternativos": []
+        },
+        {
+          "id": "6-05",
+          "titulo": "Lei nº 11.551/2000 — Clube de Mães Alegria do Saber",
+          "link_original": "https://leis.alesc.sc.gov.br/ato-normativo/13138",
+          "categoria": "Fontes oficiais e institucionais",
+          "descricao": "Declara de utilidade pública a entidade da comunidade de Novo Paraíso.",
+          "autor": null,
+          "instituicao": "Assembleia Legislativa de Santa Catarina (ALESC)",
+          "data_publicacao": "2000-09-20",
+          "relevancia": "Registra a organização comunitária feminina.",
+          "status": "fonte_conferida",
+          "observacoes": "Lei revogada, conforme a ALESC.",
+          "origem": "histórico recuperado ou resposta anterior",
+          "itens_lista_original": [
+            9
+          ],
+          "links_alternativos": []
+        },
+        {
+          "id": "6-06",
+          "titulo": "Lei nº 15.483/2011 — Associação Beneficente Monte Sinai",
+          "link_original": "https://leis.alesc.sc.gov.br/ato-normativo/17562",
+          "categoria": "Fontes oficiais e institucionais",
+          "descricao": "Declara de utilidade pública a entidade sediada em Meleiro.",
+          "autor": null,
+          "instituicao": "Assembleia Legislativa de Santa Catarina (ALESC)",
+          "data_publicacao": "2011-06-01",
+          "relevancia": "Documenta o associativismo beneficente local.",
+          "status": "fonte_conferida",
+          "observacoes": "Lei revogada por consolidação, conforme a ALESC.",
+          "origem": "histórico recuperado ou resposta anterior",
+          "itens_lista_original": [
+            10
+          ],
+          "links_alternativos": []
+        },
+        {
+          "id": "6-07",
+          "titulo": "Lei nº 16.100/2013 — imóveis escolares",
+          "link_original": "https://leis.alesc.sc.gov.br/ato-normativo/18285",
+          "categoria": "Fontes oficiais e institucionais",
+          "descricao": "Autoriza doações de imóveis a municípios e lista unidades escolares de Meleiro no anexo.",
+          "autor": null,
+          "instituicao": "Assembleia Legislativa de Santa Catarina (ALESC)",
+          "data_publicacao": "2013-09-02",
+          "relevancia": "Identifica escolas e localidades para a história da educação municipal.",
+          "status": "fonte_conferida",
+          "observacoes": null,
+          "origem": "histórico recuperado ou resposta anterior",
+          "itens_lista_original": [
+            12
+          ],
+          "links_alternativos": []
+        },
+        {
+          "id": "6-08",
+          "titulo": "Lei Orgânica do Município de Meleiro",
+          "link_original": "https://meleiro.sc.gov.br/uploads/sites/378/2023/07/941215_LEI_ORGANICA.pdf",
+          "categoria": "Fontes oficiais e institucionais",
+          "descricao": "Texto municipal consolidado. O art. 1º cita a criação do município e o distrito de Sapiranga.",
+          "autor": null,
+          "instituicao": "Câmara Municipal de Meleiro",
+          "data_publicacao": null,
+          "relevancia": "Referência para a organização institucional e territorial do município.",
+          "status": "fonte_conferida",
+          "observacoes": "DOC-49. O documento cita 30/04/1990 como data da Lei Orgânica. A data de publicação do PDF não foi confirmada.",
+          "origem": "histórico recuperado, resposta anterior ou fonte citada no plano de trabalho",
+          "itens_lista_original": [
+            49
+          ],
+          "links_alternativos": []
+        },
+        {
+          "id": "6-09",
+          "titulo": "Hemeroteca Digital Catarinense João Chrysóstomo Paiva",
+          "link_original": "https://hemeroteca.ciasc.sc.gov.br/",
+          "categoria": "Fontes oficiais e institucionais",
+          "descricao": "Portal de consulta a periódicos históricos digitalizados.",
+          "autor": null,
+          "instituicao": "Hemeroteca Digital Catarinense / CIASC",
+          "data_publicacao": null,
+          "relevancia": "Permite localizar notícias de época e rastrear as edições originais.",
+          "status": "fonte_conferida",
+          "observacoes": null,
+          "origem": "histórico recuperado, resposta anterior ou fonte citada no plano de trabalho",
+          "itens_lista_original": [],
+          "links_alternativos": []
+        },
+        {
+          "id": "6-10",
+          "titulo": "Relação dos municípios e distritos catarinenses — leis de criação e instalação",
+          "link_original": "https://acervo.arquivopublico.sc.gov.br/uploads/r/arquivo-publico-do-estado-de-santa-catarina/6/f/6/6f67e2ff37793bf5773888c8c504b1959356782357fb3c76623367219884fc52/LEI_DE_CRIACAO_MUNICIPIOS_E_DISTRITOS_CATARINENSES.pdf",
+          "categoria": "Fontes oficiais e institucionais",
+          "descricao": "Compilação com entradas de Meleiro, Sapiranga e Morro Grande na p. 56 indicada no índice.",
+          "autor": null,
+          "instituicao": "Arquivo Público do Estado de Santa Catarina (APESC)",
+          "data_publicacao": null,
+          "relevancia": "Complementa a pesquisa sobre a origem e as mudanças dos distritos.",
+          "status": "fonte_conferida",
+          "observacoes": "A compilação cita o ato de 1958 para Meleiro. O IBGE distingue a criação definitiva em 1961.",
+          "origem": "verificação anterior",
+          "itens_lista_original": [],
+          "links_alternativos": []
+        },
+        {
+          "id": "6-11",
+          "titulo": "Casa da Cultura de Meleiro",
+          "link_original": null,
+          "categoria": "Fontes oficiais e institucionais",
+          "descricao": "Espaço cultural citado como ponto de trabalho e de referência local para o projeto.",
+          "autor": null,
+          "instituicao": "Prefeitura Municipal de Meleiro",
+          "data_publicacao": null,
+          "relevancia": "Pista institucional para pesquisa de acervos e atividades culturais.",
+          "status": "mencionado_sem_link",
+          "observacoes": "Página específica e identificação dos documentos consultados não recuperadas.",
+          "origem": "histórico recuperado, resposta anterior ou fonte citada no plano de trabalho",
+          "itens_lista_original": [],
+          "links_alternativos": []
+        },
+        {
+          "id": "6-12",
+          "titulo": "Biblioteca Pública Municipal de Meleiro",
+          "link_original": null,
+          "categoria": "Fontes oficiais e institucionais",
+          "descricao": "Instituição citada no plano de trabalho como base de uma pesquisa realizada em 2017 em jornais da Hemeroteca.",
+          "autor": null,
+          "instituicao": "Prefeitura Municipal de Meleiro",
+          "data_publicacao": null,
+          "relevancia": "Ponto de referência para localizar levantamentos históricos anteriores.",
+          "status": "mencionado_sem_link",
+          "observacoes": "Página específica não recuperada.",
+          "origem": "histórico recuperado, resposta anterior ou fonte citada no plano de trabalho",
+          "itens_lista_original": [],
+          "links_alternativos": []
+        },
+        {
+          "id": "6-13",
+          "titulo": "República — coleção de 1932",
+          "link_original": "https://hemeroteca.ciasc.sc.gov.br/republica/1932/",
+          "categoria": "Fontes oficiais e institucionais",
+          "descricao": "Endereço de coleção citado na pesquisa, distinto do PDF da edição nº 496.",
+          "autor": null,
+          "instituicao": "Hemeroteca Digital Catarinense",
+          "data_publicacao": null,
+          "relevancia": "Pista para localizar outros registros de época.",
+          "status": "falha_de_acesso_na_consulta",
+          "observacoes": "O diretório não abriu na consulta. A edição de 12/06/1932 tem endereço próprio e abriu.",
+          "origem": "lista histórica recuperada",
+          "itens_lista_original": [],
+          "links_alternativos": []
+        },
+        {
+          "id": "6-14",
+          "titulo": "Mapas municipais estatísticos do Censo 2022 — diretório de Meleiro",
+          "link_original": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_municipais_estatisticos/SC/meleiro_4210803/",
+          "categoria": "Fontes oficiais e institucionais",
+          "descricao": "Diretório oficial dos mapas estatísticos de Meleiro para o Censo de 2022.",
+          "autor": null,
+          "instituicao": "Instituto Brasileiro de Geografia e Estatística (IBGE)",
+          "data_publicacao": null,
+          "relevancia": "Referência cartográfica complementar para o patrimônio e as localidades.",
+          "status": "fonte_conferida",
+          "observacoes": "Coleção do Censo 2022. O ano identifica o levantamento.",
+          "origem": "verificação de links cartográficos no histórico",
+          "itens_lista_original": [],
+          "links_alternativos": []
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "nome": "Outras referências relevantes",
+      "registros": [
+        {
+          "id": "7-01",
+          "titulo": "Lei nº 123/1948 — autorização para aquisição de terras",
+          "link_original": "https://leis.alesc.sc.gov.br/ato-normativo/127",
+          "categoria": "Outras referências relevantes",
+          "descricao": "Ato estadual sobre aquisição de terras. O texto consultado não menciona Meleiro.",
+          "autor": null,
+          "instituicao": "Assembleia Legislativa de Santa Catarina (ALESC)",
+          "data_publicacao": "1948-09-23",
+          "relevancia": "Vínculo com Meleiro não confirmado.",
+          "status": "vinculo_nao_confirmado",
+          "observacoes": "O endereço apareceu no primeiro resgate, que estava truncado. A recuperação posterior trouxe o endereço distinto terminado em 12709. Mantido para rastreabilidade.",
+          "origem": "histórico recuperado ou resposta anterior",
+          "itens_lista_original": [],
+          "links_alternativos": []
+        },
+        {
+          "id": "7-02",
+          "titulo": "Ponte da Saudade",
+          "link_original": null,
+          "categoria": "Outras referências relevantes",
+          "descricao": "Referência citada como tema de um texto sobre a história de Meleiro.",
+          "autor": null,
+          "instituicao": null,
+          "data_publicacao": null,
+          "relevancia": "Pauta para documentar a memória da infraestrutura e do lugar.",
+          "status": "mencionado_sem_link",
+          "observacoes": "Fonte original, localização exata, datas e autoria não recuperadas.",
+          "origem": "histórico recuperado, resposta anterior ou fonte citada no plano de trabalho",
+          "itens_lista_original": [],
+          "links_alternativos": []
+        },
+        {
+          "id": "7-03",
+          "titulo": "Livro utilizado na pesquisa do museu",
+          "link_original": null,
+          "categoria": "Outras referências relevantes",
+          "descricao": "A conversa menciona trechos consultados em livro, sem identificação bibliográfica.",
+          "autor": null,
+          "instituicao": null,
+          "data_publicacao": null,
+          "relevancia": "Pode ser fonte das transcrições e imagens de trabalho.",
+          "status": "mencionado_sem_link",
+          "observacoes": "Título, autoria, editora, edição e páginas a identificar.",
+          "origem": "histórico recuperado, resposta anterior ou fonte citada no plano de trabalho",
+          "itens_lista_original": [],
+          "links_alternativos": []
+        },
+        {
+          "id": "7-04",
+          "titulo": "Anexo III — Plano de Trabalho do Museu Digital Memórias de Meleiro",
+          "link_original": null,
+          "categoria": "Outras referências relevantes",
+          "descricao": "Documento do projeto consultado para identificar pesquisas, eventos e produções culturais citadas na trajetória da proponente.",
+          "autor": null,
+          "instituicao": "Karine Medeiros Pedro",
+          "data_publicacao": null,
+          "relevancia": "Registra a origem e o objetivo do acervo, além de apontar fontes e produções ainda a localizar.",
+          "status": "documento_do_projeto",
+          "observacoes": "Documento do projeto sem URL pública verificada.",
+          "origem": "plano de trabalho citado no histórico",
+          "itens_lista_original": [],
+          "links_alternativos": []
+        }
+      ]
+    }
+  ]
+}
