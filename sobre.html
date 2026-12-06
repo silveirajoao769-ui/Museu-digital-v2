@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0d2b46">
+<meta name="description" content="Conheça o Museu Digital Memórias de Meleiro: missão, visão, valores e como participar da construção coletiva do acervo.">
+<title>Sobre nós | Museu Digital Memórias de Meleiro</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f3f7fb;--ink:#132c45;--muted:#50677a;--blue:#17629c;--blue-d:#0d4776;--line:#c7d8e5;--panel:#e4edf4;--navy:#0d2b46;--green:#16845c;--gold:#e2bc4b;--gold-d:#b8860b}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"DM Sans",system-ui,sans-serif;line-height:1.7}
+a{color:inherit;text-decoration:none}
+a:focus-visible,button:focus-visible{outline:3px solid var(--blue);outline-offset:4px}
+h1,h2,h3{font-family:"Playfair Display",Georgia,serif;font-weight:400;margin:0}
+.ouro{color:var(--gold-d)}
+.dark .ouro,.band .ouro{color:var(--gold)}
+.kicker{font-size:11px;text-transform:uppercase;letter-spacing:.24em;font-weight:700;color:var(--blue)}
+.dark .kicker,.band .kicker{color:#8ab0c7}
+
+header{position:sticky;top:0;z-index:30;background:#f3f7fbf2;border-bottom:1px solid var(--line);backdrop-filter:blur(15px)}
+.top{max-width:1440px;margin:auto;display:flex;align-items:center;justify-content:space-between;padding:14px 4%;gap:20px}
+.brand{display:flex;align-items:center;gap:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;font-size:12px}
+.brand img{width:56px;height:56px;border-radius:50%;object-fit:contain}
+.brand small{display:block;color:var(--blue);font-size:10px;letter-spacing:.2em;margin-top:4px}
+nav{display:flex;gap:26px;font-size:12px;text-transform:uppercase;letter-spacing:.09em;flex-wrap:wrap}
+nav a{padding:6px 0;border-bottom:2px solid transparent}
+nav a:hover,nav a[aria-current]{color:var(--blue);border-color:var(--gold)}
+
+.hero{max-width:1440px;margin:auto;display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(24px,5vw,80px);padding:clamp(48px,8vw,120px) 5% 70px;align-items:end}
+.hero h1{font-size:clamp(64px,10vw,168px);line-height:.92;letter-spacing:-.065em;margin:22px 0 0}
+.lead{font-family:"Playfair Display",Georgia,serif;font-size:clamp(26px,3.2vw,46px);line-height:1.22;letter-spacing:-.025em;margin:0}
+.hero-side{display:grid;gap:26px}
+figure{margin:0;position:relative}
+figure img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;filter:saturate(.92)}
+figure:before{content:"";position:absolute;inset:-12px 12px 12px -12px;border:1px solid var(--gold-d);z-index:-1}
+figcaption{font-size:12px;color:var(--muted);margin-top:14px;max-width:46ch}
+
+.intro{max-width:1440px;margin:auto;display:grid;grid-template-columns:1fr 1.4fr;gap:clamp(24px,6vw,100px);padding:40px 5% 110px;border-top:1px solid var(--line)}
+.intro .kicker{padding-top:10px}
+.intro p{font-size:clamp(17px,1.5vw,21px);color:#2d4a63;margin:0 0 22px;max-width:62ch}
+.intro p:first-child strong{color:var(--blue);font-weight:600}
+.pull{font-family:"Playfair Display",Georgia,serif;font-style:italic;font-size:clamp(24px,2.6vw,36px);line-height:1.3;color:var(--blue);border-left:3px solid var(--gold);padding-left:24px;margin:38px 0 0!important;max-width:30ch!important}
+
+.dark{background:var(--navy);color:#f4f8fc}
+.mv{max-width:1440px;margin:auto;display:grid;grid-template-columns:1fr 1fr;gap:0}
+.mv article{padding:clamp(48px,7vw,110px) 7%;position:relative;border-right:1px solid #ffffff22}
+.mv article:last-child{border-right:0;background:#0a2339}
+.mv .num{font-family:"Playfair Display",Georgia,serif;font-size:clamp(90px,12vw,190px);line-height:.8;color:var(--gold);opacity:.9;letter-spacing:-.05em}
+.mv h2{font-size:clamp(34px,4vw,60px);letter-spacing:-.04em;margin:26px 0 16px}
+.mv p{color:#d3e3ee;font-size:clamp(16px,1.4vw,19px);max-width:44ch;margin:0}
+
+.valores{max-width:1440px;margin:auto;padding:clamp(70px,9vw,130px) 5%}
+.valores h2{font-size:clamp(42px,6vw,92px);line-height:1.02;letter-spacing:-.05em;margin:16px 0 50px}
+.vlist{list-style:none;margin:0;padding:0;counter-reset:v;border-top:1px solid var(--line)}
+.vlist li{counter-increment:v;display:grid;grid-template-columns:90px 1fr;gap:20px;align-items:baseline;padding:26px 0;border-bottom:1px solid var(--line);font-family:"Playfair Display",Georgia,serif;font-size:clamp(22px,2.6vw,38px);letter-spacing:-.02em;line-height:1.2;transition:padding-left .35s,color .35s}
+.vlist li:before{content:"0" counter(v);font-family:"DM Sans",sans-serif;font-size:12px;font-weight:700;letter-spacing:.2em;color:var(--green)}
+.vlist li:hover{padding-left:18px;color:var(--blue)}
+.vlist li:nth-child(even){margin-left:clamp(0px,8vw,140px)}
+
+.band{background:var(--navy);color:#f4f8fc;border-top:4px solid var(--gold)}
+.band-in{max-width:1440px;margin:auto;display:grid;grid-template-columns:1.2fr 1fr;gap:clamp(24px,6vw,100px);padding:clamp(70px,9vw,130px) 5%;align-items:start}
+.band h2{font-size:clamp(40px,5.4vw,84px);line-height:1.04;letter-spacing:-.05em;margin:16px 0 0}
+.band p{color:#d3e3ee;font-size:clamp(16px,1.4vw,19px);margin:0 0 20px;max-width:56ch}
+.band .fecho{font-family:"Playfair Display",Georgia,serif;font-style:italic;font-size:clamp(22px,2.2vw,30px);color:#f4f8fc;line-height:1.3;margin-top:34px}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.btn{display:inline-block;padding:15px 22px;font-size:12px;letter-spacing:.08em;text-transform:uppercase;border:1px solid var(--gold);color:var(--navy);background:var(--gold);font-weight:700}
+.btn:hover{background:#f0d37a}
+.btn.alt{background:transparent;color:#f4f8fc;border-color:#8ab0c7}
+.btn.alt:hover{border-color:var(--gold);color:var(--gold)}
+.soon{font-size:13px;color:#8ab0c7;margin-top:18px}
+
+.apoio{background:#fff;border-top:1px solid var(--line);padding:34px 5%}
+.apoio p{max-width:1320px;margin:auto;font-size:13px;color:var(--muted)}
+.apoio strong{color:var(--ink)}
+footer{background:#071a2c;color:#f4f8fc;padding:46px 5%;display:flex;justify-content:space-between;gap:25px;flex-wrap:wrap;font-size:13px}
+footer small{color:#d3e3ee}
+
+.rv{opacity:0;transform:translateY(22px);transition:opacity .8s cubic-bezier(.2,.8,.2,1),transform .8s cubic-bezier(.2,.8,.2,1)}
+.rv.in{opacity:1;transform:none}
+@media(max-width:900px){
+ nav{width:100%;order:3;overflow-x:auto;white-space:nowrap;flex-wrap:nowrap;gap:22px;font-size:11px;padding-bottom:4px}
+ .top{flex-wrap:wrap;row-gap:8px}
+ .hero,.intro,.band-in{grid-template-columns:1fr}
+ .mv{grid-template-columns:1fr}
+ .mv article{border-right:0;border-bottom:1px solid #ffffff22}
+ .vlist li{grid-template-columns:52px 1fr}
+ .vlist li:nth-child(even){margin-left:0}
+ figure:before{inset:-8px 8px 8px -8px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<header><div class="top">
+<a class="brand" href="/"><img src="/WhatsApp%20Image%202026-11-27%20at%2020.11.05.jpeg" alt="Museu Digital Memórias de Meleiro"><span>Museu Digital<small>Memórias de Meleiro</small></span></a>
+<nav aria-label="Navegação principal"><a href="/#colecoes">Coleções</a><a href="/#historia">Nossa história</a><a href="/#tempo">Linha do tempo</a><a href="/historias.html">Histórias e Memórias</a><a href="/fontes.html">Fontes e Referências</a><a href="/sobre.html" aria-current="page">Sobre nós</a></nav>
+</div></header>
+
+<main>
+<section class="hero">
+<div>
+<span class="kicker">Museu Digital · Memórias de Meleiro</span>
+<h1>Sobre <span class="ouro">nós</span></h1>
+</div>
+<div class="hero-side">
+<p class="lead">Preservar o passado, valorizar o presente e inspirar as <span class="ouro">futuras gerações.</span></p>
+<figure>
+<img src="/assets/acervo/full/foto-077.webp" alt="Igreja de duas torres no alto de uma colina, com grande multidão em primeiro plano, em fotografia antiga." width="1600" height="1200">
+<figcaption>Do acervo: igreja de duas torres no alto de uma colina, com grande multidão em primeiro plano. Data, local e autoria em pesquisa.</figcaption>
+</figure>
+</div>
+</section>
+
+<section class="intro">
+<span class="kicker">O projeto</span>
+<div>
+<p class="rv"><strong>O Museu Digital Memórias de Meleiro</strong> é um projeto cultural desenvolvido por meio da Política Nacional Aldir Blanc de Fomento à Cultura (PNAB), com o propósito de preservar, valorizar e divulgar o patrimônio histórico e cultural de Meleiro, Santa Catarina.</p>
+<p class="rv">Idealizado por Karine Medeiros Pedro, o projeto une cultura, memória e tecnologia em uma plataforma digital de acesso gratuito, reunindo fotografias antigas, documentos, relatos, registros históricos e curiosidades que ajudam a contar a trajetória do nosso município.</p>
+<p class="rv">Acreditamos que cada fotografia guarda uma lembrança, cada documento revela uma parte do passado e cada história contribui para a construção da nossa identidade.</p>
+<p class="rv">Mais do que um acervo digital, o museu é um espaço de conhecimento, descobertas, reencontros e valorização das nossas raízes, contribuindo para a educação, a pesquisa e o turismo cultural.</p>
+</div>
+</section>
+
+<section class="dark" aria-label="Missão e visão">
+<div class="mv">
+<article class="rv">
+<div class="num" aria-hidden="true">01</div>
+<span class="kicker">Nossa</span>
+<h2>Missão</h2>
+<p>Preservar e democratizar o acesso à memória histórica e cultural de Meleiro, fortalecendo a identidade local e o sentimento de pertencimento da comunidade.</p>
+</article>
+<article class="rv">
+<div class="num" aria-hidden="true">02</div>
+<span class="kicker">Nossa</span>
+<h2>Visão</h2>
+<p>Ser uma referência na preservação e divulgação da história de Meleiro, conectando diferentes gerações por meio da cultura, da memória e da tecnologia.</p>
+</article>
+</div>
+</section>
+
+<section class="valores" aria-labelledby="vt">
+<span class="kicker">Nossos</span>
+<h2 id="vt"><span class="ouro">Valores</span> que guiam<br>o museu.</h2>
+<ol class="vlist">
+<li class="rv">Respeito à história e à memória coletiva</li>
+<li class="rv">Valorização da cultura e das tradições locais</li>
+<li class="rv">Acesso gratuito e democrático à cultura</li>
+<li class="rv">Responsabilidade na preservação do patrimônio histórico</li>
+<li class="rv">Participação e colaboração da comunidade</li>
+<li class="rv">Educação, inclusão e inovação</li>
+</ol>
+</section>
+
+<section class="band" aria-labelledby="ct">
+<div class="band-in">
+<div>
+<span class="kicker">Memória coletiva</span>
+<h2 id="ct">Uma história construída por <span class="ouro">todos.</span></h2>
+</div>
+<div>
+<p class="rv">O Museu Digital Memórias de Meleiro é um espaço de construção coletiva. Convidamos moradores, antigos moradores, famílias e todos aqueles que possuem fotografias, documentos, relatos ou lembranças do município a contribuírem com nosso acervo.</p>
+<p class="rv">Cada contribuição ajuda a preservar um capítulo da nossa história e a construir um legado para as próximas gerações.</p>
+<p class="fecho rv">Nossa história merece ser lembrada, compartilhada e preservada.</p>
+<div class="btns"><a class="btn" href="/acervo.html">Explorar o acervo</a><a class="btn alt" href="/historias.html">Ler as histórias</a></div>
+<p class="soon">Em breve: canal para envio de fotografias, documentos e relatos, com análise de procedência e autorização de uso.</p>
+</div>
+</div>
+</section>
+</main>
+
+<section class="apoio" aria-label="Fomento cultural"><p><strong>Fomento cultural:</strong> projeto desenvolvido por meio da Política Nacional Aldir Blanc de Fomento à Cultura (PNAB), com apoio institucional da Prefeitura Municipal de Meleiro.</p></section>
+<footer><div><strong>MUSEU DIGITAL DE MELEIRO</strong><p style="margin:6px 0 0"><small>Memórias que permanecem · Santa Catarina</small></p></div><small>Projeto em desenvolvimento · Acervo em curadoria</small></footer>
+
+<script>
+(function(){var els=document.querySelectorAll('.rv');if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion:reduce)').matches){els.forEach(function(e){e.classList.add('in')});return}
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.15});els.forEach(function(e){io.observe(e)})})();
+</script>
+</body>
+</html>
