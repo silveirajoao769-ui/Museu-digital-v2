@@ -75,7 +75,7 @@ nav a:hover,nav a[aria-current]{color:var(--blue);border-color:var(--gold)}
 .marcos{max-width:1440px;margin:auto;padding:0 5% clamp(70px,9vw,130px)}
 .marcos h2{font-size:clamp(34px,4.4vw,66px);letter-spacing:-.045em;line-height:1.05;margin:14px 0 40px}
 .mlist{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
-.mlist li{display:grid;grid-template-columns:170px 1fr;gap:24px;padding:24px 0;border-bottom:1px solid var(--line)}
+.mlist li{display:grid;grid-template-columns:minmax(150px,300px) 1fr;gap:24px;padding:24px 0;border-bottom:1px solid var(--line)}
 .mlist .d{font-family:"Playfair Display",Georgia,serif;font-size:clamp(24px,2.6vw,38px);color:var(--blue);letter-spacing:-.03em}
 .mlist p{margin:0 0 6px;font-size:clamp(16px,1.3vw,19px);color:#2d4a63;max-width:62ch}
 .mlist a{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--blue);border-bottom:1px solid var(--gold)}
@@ -152,8 +152,8 @@ footer small{color:#d3e3ee}
 <section class="aviso" aria-label="Sobre esta galeria">
 <span class="kicker">Sobre esta galeria</span>
 <div>
-<p><strong>Os retratos já estão aqui; as datas ainda não.</strong> Cada prefeito tem um código e uma ficha. Onde o período de mandato, o partido ou a biografia ainda não foi confirmado em fonte, a ficha mostra <strong>“Em pesquisa”</strong>, e nada foi preenchido por suposição.</p>
-<p>Por isso as placas não seguem, por enquanto, uma ordem cronológica. Assim que os períodos forem confirmados, a galeria será reordenada.</p>
+<p><strong>Retratos, nomes e mandatos.</strong> Os períodos vêm da lista oficial publicada pela Prefeitura de Meleiro e estão na ordem em que cada prefeito assumiu. Cada retrato tem um código e uma ficha de identificação.</p>
+<p>O que ainda não foi confirmado em fonte, como o partido de quase todos e a biografia, aparece como <strong>“Em pesquisa”</strong>. Nada foi preenchido por suposição.</p>
 </div>
 </section>
 
@@ -161,11 +161,11 @@ footer small{color:#d3e3ee}
 <div class="parede-in">
 <span class="kicker">Galeria</span>
 <h2 id="gt">Retratos dos <span class="ouro">prefeitos.</span></h2>
-<p class="sub">Selecione um retrato para abrir a ficha de identificação.</p>
+<p class="sub">Selecione um retrato para abrir a ficha. Sob cada nome, o período de mandato.</p>
 <ul class="wall" id="wall"></ul>
 <div class="bloco-rec">
 <h3>Gestões <span class="ouro">recentes</span></h3>
-<p>Três retratos recebidos sem identificação. Os nomes e os mandatos serão incluídos quando forem confirmados.</p>
+<p>Três retratos recebidos sem identificação. Os prefeitos mais recentes da lista oficial são Jonnei Zanette, Eder Mattos e Anderson Scardueli, mas quem aparece em cada retrato ainda precisa ser confirmado.</p>
 <ul class="wall rec" id="wallrec"></ul>
 </div>
 <noscript><p style="color:#d3e3ee">Ative o JavaScript para ver a galeria.</p></noscript>
@@ -181,7 +181,7 @@ footer small{color:#d3e3ee}
 <span class="kicker">Documento</span>
 <h2 id="dt">Um <span class="ouro">diploma</span> de prefeito.</h2>
 <p>Entre as fotografias do acervo há um Diploma de Prefeito expedido pela Justiça Eleitoral para o município de Meleiro, referente a eleição municipal realizada em 3 de outubro, em nome de candidato eleito pela União Democrática Nacional.</p>
-<p>O preenchimento é manuscrito e a reprodução é de baixa nitidez. O nome parece ser “Luiz Canella” e o ano parece ser 1958, mas essas leituras ainda precisam de conferência com o original.</p>
+<p>O preenchimento é manuscrito e a reprodução é de baixa nitidez. O nome parece ser “Luiz Canella”, o que combina com a Prefeitura, que o registra como primeiro prefeito eleito, com posse em 31/01/1959. A leitura do nome e do ano (que parece 1958) ainda precisa de conferência com o original.</p>
 <dl>
 <div><dt>Código</dt><dd>MDM-FOTO-099</dd></div>
 <div><dt>Nome no diploma</dt><dd>Parece “Luiz Canella” (leitura a conferir)</dd></div>
@@ -191,6 +191,13 @@ footer small{color:#d3e3ee}
 </dl>
 <a class="link-ac" href="/acervo.html">Ver no acervo</a>
 </div>
+</section>
+
+<section class="doc" style="display:block;padding-bottom:0" aria-labelledby="lt">
+<span class="kicker">Todos os mandatos</span>
+<h2 id="lt" style="margin-bottom:34px">Quem governou, <span class="ouro">e quando.</span></h2>
+<ol class="mlist" id="lista"></ol>
+<p style="font-size:13px;color:var(--muted);margin-top:18px">Fonte: <a href="https://meleiro.sc.gov.br/pagina-15060/" target="_blank" rel="noopener" style="color:var(--blue);border-bottom:1px solid var(--gold)">Prefeitos de Meleiro, Prefeitura de Meleiro</a>. O prefeito provisório consta na página sobre a emancipação do município.</p>
 </section>
 
 <section class="marcos" aria-labelledby="mt">
@@ -235,11 +242,12 @@ function abrir(i,btn){
  var p=window.PREFEITOS[i],dl=document.getElementById('dl');last=btn;dl.innerHTML='';
  document.getElementById('dn').textContent=nome(p);
  var im=document.getElementById('di');im.src='/assets/prefeitos/'+p.foto+'.webp';im.alt=p.alt;
- row(dl,'Cargo','Prefeito de Meleiro');
- row(dl,'Período de mandato',P,1);
- row(dl,'Partido',P,1);
+ row(dl,'Cargo',p.cargo||'Prefeito de Meleiro');
+ if(p.nomeCompleto)row(dl,'Nome completo na lista oficial',p.nomeCompleto);
+ row(dl,'Período de mandato',p.mandato||P,!p.mandato);
+ row(dl,'Partido',p.partido||P,!p.partido);
  row(dl,'Registro histórico',p.registro||P,!p.registro);
- if(p.fonteLink)row(dl,'Fonte do registro','<a href="'+p.fonteLink.u+'" target="_blank" rel="noopener">'+p.fonteLink.t+'</a>',0,1);
+ var fl=[p.fonteLink,p.fonteLink2].filter(Boolean).map(function(f){return '<a href="'+f.u+'" target="_blank" rel="noopener">'+f.t+'</a>'});if(fl.length)row(dl,'Fontes',fl.join('<br>'),0,1);
  row(dl,'Fonte da imagem',p.recente?'Imagem enviada ao museu; origem em conferência.':window.PREFEITOS_FONTE_FOTO);
  row(dl,'Créditos',P,1);
  row(dl,'Código',cod(i));
@@ -248,6 +256,8 @@ function abrir(i,btn){
 document.getElementById('fechar').addEventListener('click',function(){dlg.close()});
 dlg.addEventListener('click',function(e){if(e.target===dlg)dlg.close()});
 dlg.addEventListener('close',function(){if(last)last.focus()});
+var lt=document.getElementById('lista');
+window.PREFEITOS_LISTA.forEach(function(m){var li=el('li');li.innerHTML='<span class="d" style="font-size:clamp(15px,1.5vw,20px);font-family:DM Sans,sans-serif;letter-spacing:0">'+m.p+'</span><div><p style="font-family:Playfair Display,Georgia,serif;font-size:clamp(20px,2vw,28px);margin:0">'+m.n+'</p>'+(m.nota?'<span style="font-size:12px;color:var(--muted)">'+m.nota+'</span>':'')+'</div>';lt.appendChild(li)});
 var ml=document.getElementById('mlist');
 window.PREFEITOS_MARCOS.forEach(function(m){var li=el('li');li.innerHTML='<span class="d">'+m.d+'</span><div><p>'+m.t+'</p><a href="'+m.u+'" target="_blank" rel="noopener">'+m.f+'</a></div>';ml.appendChild(li)});
 })();
