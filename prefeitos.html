@@ -228,7 +228,7 @@ var P='Em pesquisa',pad=function(n){return String(n).padStart(3,'0')};
 var wall=document.getElementById('wall'),rec=document.getElementById('wallrec'),dlg=document.getElementById('dlg'),last=null;
 var cod=function(i){return 'MDM-PREF-'+pad(i+1)};
 function el(t,c,h){var e=document.createElement(t);if(c)e.className=c;if(h!=null)e.innerHTML=h;return e}
-function nome(p){return p.nome||'Nome em pesquisa'}
+function nome(p){return p.nome||'Prefeito recente (a confirmar)'}
 window.PREFEITOS.forEach(function(p,i){
  var li=el('li'),b=el('button','placa'+(p.nome?'':' sem'));b.type='button';
  b.setAttribute('aria-label','Abrir ficha: '+nome(p));
