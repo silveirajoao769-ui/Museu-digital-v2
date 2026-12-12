@@ -232,7 +232,7 @@ function nome(p){return p.nome||'Prefeito recente (a confirmar)'}
 window.PREFEITOS.forEach(function(p,i){
  var li=el('li'),b=el('button','placa'+(p.nome?'':' sem'));b.type='button';
  b.setAttribute('aria-label','Abrir ficha: '+nome(p));
- b.innerHTML='<span class="moldura"><span class="cod">'+cod(i).slice(9)+'</span><img src="/assets/prefeitos/'+p.foto+'.webp" alt="'+p.alt+'" width="560" height="700" loading="lazy"></span><span class="n">'+nome(p)+'</span><span class="m">Mandato em pesquisa</span>';
+ b.innerHTML='<span class="moldura"><span class="cod">'+cod(i).slice(9)+'</span><img src="/assets/prefeitos/'+p.foto+'.webp" alt="'+p.alt+'" width="560" height="700" loading="lazy"></span><span class="n">'+nome(p)+'</span><span class="m">'+(p.curto||'Mandato em pesquisa')+'</span>';
  b.addEventListener('click',function(){abrir(i,b)});
  li.appendChild(b);(p.recente?rec:wall).appendChild(li);
 });
