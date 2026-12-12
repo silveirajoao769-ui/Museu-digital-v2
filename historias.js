@@ -1,0 +1,365 @@
+/* Histórias e Memórias — textos fornecidos ao museu. "foto" é o número da fotografia no acervo; sem número, a imagem ainda não foi anexada. */
+window.HISTORIAS=[
+ {
+  "id": "ponte",
+  "foto": 64,
+  "periodo": "1923 e 1974",
+  "titulo": "Primeira ponte",
+  "texto": [
+   "A primeira ponte construída sobre o Rio Manoel Alves foi uma ponte pênsil, construída em 1923, localizada na Sede do Município, feita com recursos da própria Comunidade e sob a orientação do Senhor Bortot, que na época era a pessoa da Cidade que possuía os maiores conhecimentos na área da construção. Mais tarde, ao lado da mesma, construiu-se outra ponte de madeira, a qual permitia a travessia, além de pessoas, também de animais, carros de boi, carroças e dos primeiros veículos que aqui chegaram.",
+   "Somente em 1974, a ponte de madeira cedeu espaço para uma de alvenaria, a qual permanece até hoje, com o nome de Ponte Governador Colombo Machado Salles."
+  ],
+  "fonte": null
+ },
+ {
+  "id": "fotografo",
+  "foto": 61,
+  "periodo": "1935",
+  "titulo": "Primeiro fotógrafo",
+  "texto": [
+   "Conta-se que o primeiro fotógrafo a aparecer por aqui, foi o Senhor Aquiles Sgruzzi, que percorria a cavalo toda a região. No ano de 1935, chegou a Meleiro, o Senhor Julio Squizzato, que além de alfaiate era também fotógrafo e tinha o seu próprio laboratório fotográfico."
+  ],
+  "fonte": null
+ },
+ {
+  "id": "ros",
+  "foto": 62,
+  "periodo": "Famílias pioneiras",
+  "titulo": "Família de Antonio Ros",
+  "texto": [
+   "Antônio Ros integra o grupo de pioneiros da colonização italiana de Meleiro. Sua família é mencionada em registros históricos sobre a formação do povoado, ao lado de outras famílias que participaram do desenvolvimento da comunidade nas primeiras décadas do século XX. Seu nome faz parte da memória histórica do município, anterior à emancipação político-administrativa de 1961."
+  ],
+  "fonte": null
+ },
+ {
+  "id": "hotel",
+  "foto": 63,
+  "periodo": "Antes de 1928",
+  "titulo": "Primeiro hotel",
+  "texto": [
+   "O primeiro hotel da cidade foi construído antes de 1928 pelo casal Angelo Amboni e Angela Canela Amboni. Localizava-se no centro da cidade de Meleiro, entre o atual mercado Fraga e a Cooperativa Agrícola de Meleiro (Coapeme).",
+   "Por volta de 1928 Antonio Coral e Luíza Trevisol Coral compraram o estabelecimento, o qual administraram por alguns anos."
+  ],
+  "fonte": null
+ },
+ {
+  "id": "ferraria",
+  "foto": 65,
+  "periodo": "1919–1944",
+  "titulo": "Primeira ferraria",
+  "texto": [
+   "Em 1919 chegava em Meleiro o jovem João Ostetto, nascido em Tubarão/SC, em 19 de dezembro de 1892. Veio morar com seus pais em Nova Veneza. Veio para Meleiro, à convite dos irmãos Nápoli, onde trabalhou com eles, durante 3 anos, como “latoeiro”.",
+   "Em 1922, voltou para Nova Veneza, onde casou-se com Irene Romania Ostetto. Após seu casamento, voltou a Meleiro trabalhando então como ferreiro. Sendo que a primeira ferraria era uma casinha onde hoje encontra-se situada a casa de propriedade do Senhor Jairo Pelegrini. Após alguns anos adquiriu outro terreno localizado onde hoje é o Tupan Clube de Meleiro. Mais tarde adquiriu o terreno onde hoje vive seus familiares da primeira até a quarta geração.",
+   "Seu Joanim Ostetto, como era conhecido, atendia aos moradores de Meleiro, fazendo as ferramentas necessárias para os trabalhos da lavoura, como carpideiras, enxadas, arados, foices, entre outros. Também trabalhava com fundição, derretendo o bronze, cobre além de outros materiais.",
+   "Na época ainda não havia energia elétrica e seus maquinários eram braçais. Para aquecer o ferro e derreter os materiais usava o “fole”, que era uma espécie de sopro movido com o pé que encandecia o carvão, aquecendo também outros materiais.",
+   "No ano de 1944, também começou a funcionar junto com a ferraria uma oficina. Seus filhos, desde pequenos já o ajudavam e deram continuidade à sua profissão. O mais velho, Euclides Ostetto continuou com a oficina e seu irmão Antonio Ostetto com a ferraria. Hoje, Delonei Ostetto Carminati, neto de seu João, juntamente com seu filho Eduardo trabalham na oficina e os familiares do falecido João Francisco Ostetto, filho de Antônio Ostetto, estão dando continuidade à ferraria, chamada Metalúrgica Ostetto."
+  ],
+  "fonte": null
+ },
+ {
+  "id": "padaria",
+  "foto": 66,
+  "periodo": "1927",
+  "titulo": "Primeira padaria",
+  "texto": [
+   "A primeira padaria de Meleiro foi instalada em 1927. Seus proprietários, o casal Afonso Manfredini e Catarina de Césaro Manfredini.",
+   "O casal morava em Azambuja, naquela época pertencente a Urussanga, hoje pertence ao município de Pedras Grandes. O casal teve dois filhos, Raul e Arlete.",
+   "Catarina era funcionária de uma padaria em Azambuja, vindo para Meleiro, montaram sua própria padaria, sendo assim D. Catarina a primeira padeira de Meleiro. A padaria era uma casa de madeira, onde hoje encontramos a loja de material de construção “O Ponto do Construtor”. Seus filhos, desde pequenos, ajudaram os pais na padaria.",
+   "Juventino Rossi Fermo, mais conhecido como “Seu Juvento”, ainda solteiro foi trabalhar em Porto Alegre. Permaneceu nesta cidade no período de 29 de janeiro de 1940 a 23 de agosto de 1941. Durante este período trabalhou em duas padarias: a “Confeitaria Cruzeiro” e “Padaria Brasil”, voltando para Meleiro, mais precisamente em Poço Verde, onde moravam seus pais, senhor Leandro Rossi Fermo e Rosa Rossi Fermo.",
+   "Juventino conheceu Arlete e em 1943 casaram-se. Após o casamento o casal foi morar na comunidade de Poço Verde, na casa dos pais de Juventino. Moraram com eles mais ou menos uns seis meses. Após esse período seu Afonso convidou o genro e a filha para trabalhar com eles na padaria, pois seu Juventino havia adquirido experiência nas padarias em Porto Alegre.",
+   "Juventino e Arlete tiveram dois filhos, Elcio, que é casado com Rosa Olivo e Juventino Idelfonso, casado com Salute Crepaldi. Elcio e Juventino desde pequenos trabalhavam com seus pais na padaria. Quando seus pais ficaram idosos Elcio e Juventino Idelfonso deram continuidade à padaria. Elcio trabalhou na padaria até 1983. Juventino deu continuidade e em 1987 dividiram a sociedade. Elcio ficou com o terreno e a casa e Juventino com as máquinas.",
+   "O casal Juventino e Salute, construíram uma nova padaria, que ainda hoje funciona no centro da cidade de Meleiro. Sua inauguração se deu em 1989. A Padaria Rossi, em 1993 abre uma filial no Balneário Arroio do Silva, onde atende seus fregueses e turistas durante o verão.",
+   "A família de Seu Raul Manfredini também trabalha com padaria no município de Turvo. É a primeira, segunda, terceira e quarta geração dando continuidade ao trabalho iniciado por Dona Catarina, primeira padeira de Meleiro."
+  ],
+  "fonte": null
+ },
+ {
+  "id": "veiculo",
+  "foto": 67,
+  "periodo": "Por volta de 1945",
+  "titulo": "Primeiro veículo",
+  "texto": [
+   "O primeiro meio de transporte usado pelos moradores de Meleiro, considerado veículo, foi a charrete. Sendo o meio mais fácil e cômodo de se viajar de uma cidade a outra.",
+   "Esta charrete que mostra a foto, era de propriedade do Sr. Valdomiro Almeida que foi o segundo escrivão de Meleiro, por volta de 1945. A chegada deste veículo foi admirada por todos."
+  ],
+  "fonte": null
+ },
+ {
+  "id": "medico",
+  "foto": 68,
+  "periodo": "1924 (aprox.)",
+  "titulo": "Primeiro médico",
+  "texto": [
+   "Contam os idosos entrevistados que o primeiro médico a atender a população de Meleiro foi o Dr. Carlos Gorini. Ele residia em Nova Veneza e percorria a região atendendo seus pacientes.",
+   "Sua primeira vinda a Meleiro se deu por volta de 1924. A princípio, atendia seus pacientes em suas próprias casas, mais tarde, quando “seu” Nicolau M. de Souza construiu sua farmácia, era lá que ele atendia.",
+   "Viajava sempre que possível na companhia de sua esposa, a Sra. Josepina Gorini, cada um em seu próprio cavalo."
+  ],
+  "fonte": null
+ },
+ {
+  "id": "escola",
+  "foto": 69,
+  "periodo": "1925 (aprox.)",
+  "titulo": "Primeira escola",
+  "texto": [
+   "Os mais antigos contavam que os primeiros alunos tiveram suas aulas na igrejinha de Meleiro.",
+   "Por volta de 1925 a comunidade já desenvolvida, foi construída a primeira escola, chamada Escola Pública de Meleiro. A primeira professora foi Maria Inês Nápoli."
+  ],
+  "fonte": "Página 57 do material enviado."
+ },
+ {
+  "id": "usina",
+  "foto": 71,
+  "periodo": "1938",
+  "titulo": "Antiga Usina Hidrelétrica de Meleiro",
+  "texto": [
+   "A antiga Usina Hidrelétrica de Meleiro, também conhecida como Estação da Luz, representa um importante marco na história do desenvolvimento econômico e da eletrificação do extremo sul catarinense.",
+   "Instalada em 1938, por José Firmino Leitão, às margens do Rio Manoel Alves, a usina possuía potência de 74 kW e fornecia energia elétrica tanto para Meleiro, na época distrito de Araranguá, quanto para o centro de Araranguá.",
+   "Em 29 de janeiro de 1942, o Governo Federal oficializou a concessão para o aproveitamento da energia hidráulica do rio, por meio do Decreto nº 8.639.",
+   "Os primeiros registros de geração de energia no município estão também relacionados à família Ross. Antônio Ross e sua esposa, Ernesta Ross, estabeleceram-se na localidade em 1912, construindo, nos anos seguintes, estabelecimentos comerciais, serrarias, tafonas e um gerador de energia elétrica."
+  ],
+  "fonte": null
+ },
+ {
+  "id": "futebol",
+  "foto": 75,
+  "periodo": "1967",
+  "titulo": "Time de futebol de Boca do Pique",
+  "texto": [
+   "Fato importante aconteceu em Boca do Pique, em 1967. Os dois irmãos, João e Berílio, reuniram seus filhos, pois todos jogavam futebol.",
+   "João e Custódia tiveram 6 filhos homens e 3 mulheres. Berílio e Ana tiveram 5 filhos homens e 3 mulheres.",
+   "Nesta partida de futebol, João foi o juiz, Berílio o bandeirinha e os 11 filhos disputaram uma partida com um time adversário."
+  ],
+  "fonte": null
+ },
+ {
+  "id": "h03",
+  "foto": null,
+  "periodo": "1925",
+  "titulo": "Primeira farmácia",
+  "texto": [
+   "Nicolau Machado de Souza chegou em 1925 e instalou a farmácia em uma sala do hotel do casal Amboni. Posteriormente construiu casa e farmácia próprias. Sua filha Angelina Machado Soprano, Dona Nica, deu continuidade ao atendimento. Em 1955 Heitor Ferrari Hablich instalou a segunda farmácia. Em 1967 Manoel Mattos abriu oficialmente sua farmácia."
+  ],
+  "fonte": null
+ },
+ {
+  "id": "h04",
+  "foto": null,
+  "periodo": "1915–1938",
+  "titulo": "Primeira igreja",
+  "texto": [
+   "A primeira capela de madeira foi construída em 1915 na encosta do Morro de Meleiro. A capela de alvenaria começou em 1926 e foi concluída em 1930. A Paróquia de Meleiro foi fundada em 31 de maio de 1938, tendo Nossa Senhora da Glória como padroeira."
+  ],
+  "fonte": null
+ },
+ {
+  "id": "h08",
+  "foto": null,
+  "periodo": "28/07/1955",
+  "titulo": "Hospital São Judas Tadeu",
+  "texto": [
+   "A Campanha dos Duzentos mobilizou a população para construir o hospital. A comissão era composta por Henrique Manfredini, Alberto Búrigo, Dr. José Antunes Pinto, Leandro Coral, Luiz Canela, João K. Campos e Edvar Pelegrini. Em 3 de setembro de 1958 a administração foi entregue à Congregação das Irmãs do Imaculado Coração de Maria."
+  ],
+  "fonte": "páginas 55 e 56 do material enviado."
+ },
+ {
+  "id": "h10",
+  "foto": null,
+  "periodo": "1945",
+  "titulo": "Primeiro posto de gasolina",
+  "texto": [
+   "Fundado pela firma H Coral Irmãos, composta por Hugo, Hildebrando, Antonio, José e Luís Coral. Tinha apenas uma bomba de gasolina. Em 1969 foi inaugurado o Auto Posto Atlantic, conhecido como Posto do Bepo."
+  ],
+  "fonte": null
+ },
+ {
+  "id": "h11",
+  "foto": null,
+  "periodo": "17/08/1947",
+  "titulo": "Santo e Carmela",
+  "texto": [
+   "O jornal O Apóstolo registrou o noivado de Santo, filho de Pascoal Milanez e Prudencia, e Carmela, filha de Carlos Macarini e Lúcia de Lucas."
+  ],
+  "fonte": null
+ },
+ {
+  "id": "h12",
+  "foto": null,
+  "periodo": "1961",
+  "titulo": "Emancipação",
+  "texto": [
+   "A Lei nº 773 oficializou o desmembramento de Turvo. A instalação do município ocorreu em 20 de dezembro de 1961."
+  ],
+  "fonte": "Diário da Assembleia."
+ },
+ {
+  "id": "h13",
+  "foto": null,
+  "periodo": "1963–1964",
+  "titulo": "Distrito de Sapiranga",
+  "texto": [
+   "A Câmara Municipal aprovou a criação em 14 de dezembro de 1963. A Lei Estadual nº 962, de 15 de maio de 1964, confirmou a decisão."
+  ],
+  "fonte": null
+ },
+ {
+  "id": "h14",
+  "foto": null,
+  "periodo": "1930–1940 (aprox.)",
+  "titulo": "Meleiro vista do alto",
+  "texto": [
+   "Quando esta fotografia foi feita, Meleiro ainda era distrito de Araranguá. Vista de um ponto alto, a povoação aparece entre árvores, com casas térreas de madeira e alvenaria e telhados de barro. Uma bananeira ocupa o primeiro plano. O registro preserva um dos cenários que os moradores daquele tempo reconheciam como seu lugar."
+  ],
+  "fonte": "Instituto Histórico e Geográfico de Santa Catarina, IHG-FOT-0045."
+ },
+ {
+  "id": "h15",
+  "foto": null,
+  "periodo": "14/01/2014",
+  "titulo": "Uma casa antiga de Sanga Grande",
+  "texto": [
+   "Em 14 de janeiro de 2014, Josias Brina fotografou esta casa em Sanga Grande. Ao guardar a imagem de uma residência da comunidade, ele preservou uma parte da história que se passa dentro das casas e que poucas vezes aparece nos documentos oficiais. O ano de 2014 corresponde à fotografia. A data de construção da casa ainda é desconhecida."
+  ],
+  "fonte": "Foto de Josias Brina."
+ },
+ {
+  "id": "h16",
+  "foto": null,
+  "periodo": "13/09/2016",
+  "titulo": "Sanga Grande vista de cima",
+  "texto": [
+   "Esta vista aérea guarda a imagem de Sanga Grande em setembro de 2016. Para quem mora ou já morou ali, a fotografia convida a um exercício de memória: reconhecer onde ficava sua casa, refazer um caminho conhecido e perceber o que mudou na comunidade desde então."
+  ],
+  "fonte": "Perfil Sanga Grande."
+ },
+ {
+  "id": "h17",
+  "foto": null,
+  "periodo": "Janeiro de 2014",
+  "titulo": "O cemitério de Sanga Grande e a memória das famílias",
+  "texto": [
+   "Fotografado em janeiro de 2014, o cemitério de Sanga Grande é um dos lugares onde a comunidade preserva a memória de seus moradores. Para as famílias, os nomes inscritos nas sepulturas remetem a pais, avós e vizinhos. Reunidos em um mesmo lugar, esses nomes também fazem parte da história coletiva de Meleiro."
+  ],
+  "fonte": null
+ },
+ {
+  "id": "h18",
+  "foto": null,
+  "periodo": "20/12/2010",
+  "titulo": "A loja agropecuária que virou referência para a cooperativa",
+  "texto": [
+   "Em 20 de dezembro de 2010, a Coopersulca inaugurou a ampliação da loja agropecuária que atendia os associados de Meleiro e Morro Grande. Segundo o livro dos 50 anos da cooperativa, as instalações anteriores eram modestas. Depois da ampliação, a unidade de Meleiro passou a servir de modelo para outras lojas da entidade."
+  ],
+  "fonte": "Livro comemorativo da Coopersulca, legenda Inaugurada Unidade de Meleiro."
+ },
+ {
+  "id": "h19",
+  "foto": null,
+  "periodo": "Data não indicada",
+  "titulo": "Os arrozais e a paisagem de Meleiro",
+  "texto": [
+   "Na fotografia, as lavouras de arroz aparecem diante dos morros baixos de Meleiro, com a Serra Geral ao fundo. O arroz, uma das principais culturas do município, deixou sua marca no próprio desenho da paisagem. O registro mostra, numa mesma vista, a terra trabalhada pelas famílias agricultoras e o relevo que cerca suas propriedades."
+  ],
+  "fonte": "Plano Municipal de Saneamento Básico, foto 2, página 28."
+ },
+ {
+  "id": "h20",
+  "foto": null,
+  "periodo": "17/05/2026",
+  "titulo": "O dia em que 1.390 tratores desfilaram em Meleiro",
+  "texto": [
+   "Em 17 de maio de 2026, os tratores saíram das propriedades e tomaram as ruas de Meleiro. O desfile da Agrimeleiro reuniu 1.390 tratores e contou também com carros de boi. Naquele domingo, instrumentos de trabalho de diferentes gerações fizeram parte de uma homenagem às famílias que construíram a história agrícola do município."
+  ],
+  "fonte": "Crédito fotográfico: Jonatã Rocha/Secom do Governo de Santa Catarina."
+ },
+ {
+  "id": "h21",
+  "foto": null,
+  "periodo": "2026",
+  "titulo": "As soberanas que levaram a Agrimeleiro à Assembleia",
+  "texto": [
+   "Em 2026, a rainha Sofia Scarpari e as princesas Lara Pandini e Ritieli Costa representaram Meleiro na Assembleia Legislativa de Santa Catarina. Elas apresentaram a programação da Agrimeleiro e convidaram o público a conhecer a festa. A visita registra o papel das soberanas como porta-vozes de uma celebração ligada à vida no campo."
+  ],
+  "fonte": "Bruno Collaço/Agência Alesc."
+ },
+ {
+  "id": "h22",
+  "foto": null,
+  "periodo": "2019",
+  "titulo": "Quando Meleiro virou samba-enredo",
+  "texto": [
+   "No Carnaval de 2019, a história de Meleiro ganhou a avenida em Balneário Arroio do Silva. A escola de samba Unidos do Arroio abriu o desfile com o enredo Orgulho de Meleirense. Foram 12 alas, três carros alegóricos e mais de 450 participantes. Na bateria, 90 ritmistas marcaram o passo da homenagem."
+  ],
+  "fonte": "Reportagem com fotografia creditada a Gabriela Silva."
+ },
+ {
+  "id": "h23",
+  "foto": null,
+  "periodo": "Junho de 2011 (publicação)",
+  "titulo": "A festa à fantasia do Clube Floresta",
+  "texto": [
+   "Em Rio Jundiá, o Clube Floresta guardou registros de seus encontros e festas. Entre eles está a imagem identificada como Festa à Fantasia, publicada originalmente em junho de 2011. Ela preserva uma lembrança da vida social da comunidade e daqueles eventos que os moradores costumam recordar por uma roupa, uma música ou uma companhia."
+  ],
+  "fonte": "Arquivo do Clube Floresta."
+ },
+ {
+  "id": "h24",
+  "foto": null,
+  "periodo": "Fevereiro de 2011 (publicação)",
+  "titulo": "Rock em Rio Jundiá",
+  "texto": [
+   "O nome Rock in Floresta ficou preservado em uma imagem divulgada pelo Clube Floresta, de Rio Jundiá, em fevereiro de 2011. O registro documenta a presença do rock na programação cultural do interior de Meleiro e guarda o nome pelo qual o público conhecia o evento."
+  ],
+  "fonte": "Clube Floresta."
+ },
+ {
+  "id": "h25",
+  "foto": null,
+  "periodo": "06/07/1989",
+  "titulo": "A fundação do Meleiro Esporte Clube",
+  "texto": [
+   "O Meleiro Esporte Clube foi fundado em 6 de julho de 1989. Seu estatuto previa futebol de campo, futebol de salão, recreação e reuniões sociais. Um detalhe liga o clube à história da comunidade: o documento previa que, caso a entidade encerrasse suas atividades, o patrimônio seria destinado ao Jardim de Infância de Meleiro."
+  ],
+  "fonte": "Diário Oficial de Santa Catarina, 8 de agosto de 1991."
+ },
+ {
+  "id": "h26",
+  "foto": null,
+  "periodo": "1974",
+  "titulo": "UCRES de Sapiranga",
+  "texto": [
+   "Em 1974, Sapiranga já tinha uma associação dedicada ao esporte: o União Clube Recreativo e Esportivo de Sapiranga, conhecido pela sigla UCRES. Em 1º de agosto daquele ano, o Diário Oficial de Santa Catarina publicou um resumo do estatuto do clube. O documento identifica Sapiranga como sua sede e registra que a entidade tinha por finalidade a prática de esportes."
+  ],
+  "fonte": "Diário Oficial de Santa Catarina, 1º de agosto de 1974."
+ },
+ {
+  "id": "h27",
+  "foto": null,
+  "periodo": "Junho de 2016",
+  "titulo": "A camisa do Avaí em homenagem a Meleiro",
+  "texto": [
+   "Em junho de 2016, ano em que Meleiro completou 55 anos, o Avaí apresentou uma camisa de goleiro em homenagem ao município. A peça foi preparada para o confronto com o Goiás, no estádio Serra Dourada, em Goiânia. O clube também divulgou a imagem de uma camisa destinada ao próprio município."
+  ],
+  "fonte": "Material enviado; publicação original a conferir."
+ },
+ {
+  "id": "h28",
+  "foto": null,
+  "periodo": "1974",
+  "titulo": "A enchente que levou uma ponte ainda em construção",
+  "texto": [
+   "Em 1974, o jornal O Estado registrou que uma enchente em Meleiro levou uma ponte de concreto armado antes mesmo que a construção terminasse. As águas também atingiram as lavouras. Ao descrever os estragos no Sul catarinense, a reportagem apontou a perda da ponte como o principal prejuízo daquele episódio em Meleiro."
+  ],
+  "fonte": "Jornal O Estado."
+ },
+ {
+  "id": "h29",
+  "foto": null,
+  "periodo": "20/02/1993",
+  "titulo": "A Assembleia de Deus em Meleiro",
+  "texto": [
+   "Em 20 de fevereiro de 1993, foi fundada a Igreja Evangélica Assembleia de Deus de Meleiro. Na época, sua sede ficava na Rua Padre Aníbal Maria de Francia, nº 96. O estatuto registrava entre as atividades da igreja a pregação do evangelho, o trabalho missionário e a assistência espiritual, social e educacional."
+  ],
+  "fonte": "Diário Oficial de Santa Catarina, março de 1993."
+ }
+];
