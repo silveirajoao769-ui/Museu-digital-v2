@@ -14,9 +14,9 @@ window.PREFEITOS=[
 {id:"edgar-schneider",nome:"Edgar Schneider",foto:"edgar-schneider",curto:"1997–2000",mandato:"01/01/1997 a 31/12/2000",registro:"Decisão do Tribunal de Contas de SC o identifica como prefeito nos exercícios de 1997 a 2000.",fonteLink:LISTA,fonteLink2:{t:"Decisão do TCE-SC",u:"https://consulta.tce.sc.gov.br/RelatoriosDecisao/Decisao/203501551_3101089.htm"},alt:"Retrato em preto e branco de Edgar Schneider, de cabelos grisalhos, paletó escuro e gravata listrada."},
 {id:"vitor-hugo-coral",nome:"Vitor Hugo Coral",foto:"vitor-hugo-coral",curto:"2001–2008",partido:"PP (na eleição de 2004, segundo o TRE-SC)",mandato:"01/01/2001 a 31/12/2004 e 01/01/2005 a 31/12/2008 (dois mandatos)",registro:"Eleito em 2004 pelo PP, com Claudio José Tomazi (PFL) como vice, segundo o TRE-SC.",fonteLink:LISTA,fonteLink2:{t:"TRE-SC: eleitos em 2004",u:"https://apps.tre-sc.jus.br/site/fileadmin/arquivos/eleicoes/histeleiweb/2004/PrefViceEleitosM20041.htm"},alt:"Retrato colorido de Vitor Hugo Coral, de paletó escuro e gravata azul."},
 {id:"leandro-coral",nome:"Leandro Coral",foto:"leandro-coral",alt:"Retrato em preto e branco de Leandro Coral, de bigode, paletó escuro e gravata.",registro:"O nome não aparece na lista oficial da Prefeitura consultada; período e função em pesquisa."},
-{id:"recente-a",nome:null,curto:"2009 – atual",foto:"prefeito-recente-a",registro:"Um dos três prefeitos mais recentes da lista oficial da Prefeitura: Jonnei Zanette (2009–2016), Eder Mattos (2017–2024) ou Anderson Scardueli (desde 2025). O retrato chegou sem legenda; a associação ao nome depende de confirmação por quem conhece o retratado.",fonteLink:LISTA,alt:"Retrato colorido de homem de cabelos grisalhos e camisa polo verde, sentado a uma mesa.",recente:true},
-{id:"recente-b",nome:null,curto:"2009 – atual",foto:"prefeito-recente-b",registro:"Um dos três prefeitos mais recentes da lista oficial da Prefeitura: Jonnei Zanette (2009–2016), Eder Mattos (2017–2024) ou Anderson Scardueli (desde 2025). O retrato chegou sem legenda; a associação ao nome depende de confirmação por quem conhece o retratado.",fonteLink:LISTA,alt:"Retrato colorido de homem de cabelos grisalhos e camisa azul-clara, sobre fundo branco.",recente:true},
-{id:"recente-c",nome:null,curto:"2009 – atual",foto:"prefeito-recente-c",registro:"Um dos três prefeitos mais recentes da lista oficial da Prefeitura: Jonnei Zanette (2009–2016), Eder Mattos (2017–2024) ou Anderson Scardueli (desde 2025). O retrato chegou sem legenda; a associação ao nome depende de confirmação por quem conhece o retratado.",fonteLink:LISTA,alt:"Retrato colorido de homem calvo de camisa azul, diante de um fundo verde e dourado.",recente:true}
+{id:"recente-a",nome:"Jonnei Zanette",curto:"2009–2016",mandato:"01/01/2009 a 31/12/2016",foto:"prefeito-recente-a",registro:"Identificação do retrato confirmada na revisão do museu.",fonteLink:LISTA,alt:"Retrato colorido de homem de cabelos grisalhos e camisa polo verde, sentado a uma mesa.",recente:true},
+{id:"recente-b",nome:"Eder Mattos",curto:"2017–2024",mandato:"01/01/2017 a 31/12/2024",foto:"prefeito-recente-b",registro:"Identificação do retrato confirmada na revisão do museu.",fonteLink:LISTA,alt:"Retrato colorido de homem de cabelos grisalhos e camisa azul-clara, sobre fundo branco.",recente:true},
+{id:"recente-c",nome:"Anderson Scardueli",curto:"2025–atual",mandato:"A partir de 01/01/2025",foto:"prefeito-recente-c",registro:"Identificação do retrato confirmada na revisão do museu.",fonteLink:LISTA,alt:"Retrato colorido de homem calvo de camisa azul, diante de um fundo verde e dourado.",recente:true}
 ];
 /* Lista oficial completa de mandatos. ref = id do retrato nesta pagina (se houver). */
 window.PREFEITOS_LISTA=[
@@ -33,11 +33,11 @@ window.PREFEITOS_LISTA=[
 {p:"01/01/1997 a 31/12/2000",n:"Edgar Schneider",ref:"edgar-schneider"},
 {p:"01/01/2001 a 31/12/2004",n:"Vitor Hugo Coral",ref:"vitor-hugo-coral"},
 {p:"01/01/2005 a 31/12/2008",n:"Vitor Hugo Coral",ref:"vitor-hugo-coral"},
-{p:"01/01/2009 a 31/12/2012",n:"Jonnei Zanette",nota:"retrato em pesquisa"},
-{p:"01/01/2013 a 31/12/2016",n:"Jonnei Zanette",nota:"retrato em pesquisa"},
-{p:"01/01/2017 a 31/12/2020",n:"Eder Mattos",nota:"retrato em pesquisa"},
-{p:"01/01/2021 a 31/12/2024",n:"Eder Mattos",nota:"retrato em pesquisa"},
-{p:"A partir de 01/01/2025",n:"Anderson Scardueli",nota:"prefeito atual, retrato em pesquisa"}
+{p:"01/01/2009 a 31/12/2012",n:"Jonnei Zanette",nota:"retrato identificado"},
+{p:"01/01/2013 a 31/12/2016",n:"Jonnei Zanette",nota:"retrato identificado"},
+{p:"01/01/2017 a 31/12/2020",n:"Eder Mattos",nota:"retrato identificado"},
+{p:"01/01/2021 a 31/12/2024",n:"Eder Mattos",nota:"retrato identificado"},
+{p:"A partir de 01/01/2025",n:"Anderson Scardueli",nota:"prefeito atual"}
 ];
 window.PREFEITOS_MARCOS=[
 {d:"1958",t:"Lei nº 348/1958 inclui Meleiro entre os municípios desmembrados de Turvo.",f:"ALESC",u:"https://leis.alesc.sc.gov.br/ato-normativo/2247"},
