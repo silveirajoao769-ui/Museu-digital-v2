@@ -1,8 +1,11 @@
-/* Histórias e Memórias — textos fornecidos ao museu. "foto" é o número da fotografia no acervo; sem número, a imagem ainda não foi anexada. */
+/* Histórias e Memórias — textos fornecidos ao museu. "fotos" lista os números das fotografias do acervo (a primeira é a principal); sem fotos, a imagem ainda não foi anexada. */
 window.HISTORIAS=[
  {
   "id": "ponte",
   "foto": 64,
+  "fotos": [
+   64
+  ],
   "periodo": "1923 e 1974",
   "titulo": "Primeira ponte",
   "texto": [
@@ -14,6 +17,9 @@ window.HISTORIAS=[
  {
   "id": "fotografo",
   "foto": 61,
+  "fotos": [
+   61
+  ],
   "periodo": "1935",
   "titulo": "Primeiro fotógrafo",
   "texto": [
@@ -24,6 +30,10 @@ window.HISTORIAS=[
  {
   "id": "ros",
   "foto": 62,
+  "fotos": [
+   62,
+   104
+  ],
   "periodo": "Famílias pioneiras",
   "titulo": "Família de Antonio Ros",
   "texto": [
@@ -34,6 +44,9 @@ window.HISTORIAS=[
  {
   "id": "hotel",
   "foto": 63,
+  "fotos": [
+   63
+  ],
   "periodo": "Antes de 1928",
   "titulo": "Primeiro hotel",
   "texto": [
@@ -45,6 +58,9 @@ window.HISTORIAS=[
  {
   "id": "ferraria",
   "foto": 65,
+  "fotos": [
+   65
+  ],
   "periodo": "1919–1944",
   "titulo": "Primeira ferraria",
   "texto": [
@@ -59,6 +75,9 @@ window.HISTORIAS=[
  {
   "id": "padaria",
   "foto": 66,
+  "fotos": [
+   66
+  ],
   "periodo": "1927",
   "titulo": "Primeira padaria",
   "texto": [
@@ -76,6 +95,9 @@ window.HISTORIAS=[
  {
   "id": "veiculo",
   "foto": 67,
+  "fotos": [
+   67
+  ],
   "periodo": "Por volta de 1945",
   "titulo": "Primeiro veículo",
   "texto": [
@@ -87,6 +109,9 @@ window.HISTORIAS=[
  {
   "id": "medico",
   "foto": 68,
+  "fotos": [
+   68
+  ],
   "periodo": "1924 (aprox.)",
   "titulo": "Primeiro médico",
   "texto": [
@@ -99,6 +124,9 @@ window.HISTORIAS=[
  {
   "id": "escola",
   "foto": 69,
+  "fotos": [
+   69
+  ],
   "periodo": "1925 (aprox.)",
   "titulo": "Primeira escola",
   "texto": [
@@ -110,6 +138,10 @@ window.HISTORIAS=[
  {
   "id": "usina",
   "foto": 71,
+  "fotos": [
+   71,
+   117
+  ],
   "periodo": "1938",
   "titulo": "Antiga Usina Hidrelétrica de Meleiro",
   "texto": [
@@ -123,6 +155,9 @@ window.HISTORIAS=[
  {
   "id": "futebol",
   "foto": 75,
+  "fotos": [
+   75
+  ],
   "periodo": "1967",
   "titulo": "Time de futebol de Boca do Pique",
   "texto": [
@@ -134,7 +169,10 @@ window.HISTORIAS=[
  },
  {
   "id": "h03",
-  "foto": null,
+  "foto": 118,
+  "fotos": [
+   118
+  ],
   "periodo": "1925",
   "titulo": "Primeira farmácia",
   "texto": [
@@ -144,7 +182,15 @@ window.HISTORIAS=[
  },
  {
   "id": "h04",
-  "foto": null,
+  "foto": 116,
+  "fotos": [
+   116,
+   104,
+   106,
+   122,
+   76,
+   124
+  ],
   "periodo": "1915–1938",
   "titulo": "Primeira igreja",
   "texto": [
@@ -154,7 +200,10 @@ window.HISTORIAS=[
  },
  {
   "id": "h08",
-  "foto": null,
+  "foto": 123,
+  "fotos": [
+   123
+  ],
   "periodo": "28/07/1955",
   "titulo": "Hospital São Judas Tadeu",
   "texto": [
@@ -164,7 +213,6 @@ window.HISTORIAS=[
  },
  {
   "id": "h10",
-  "foto": null,
   "periodo": "1945",
   "titulo": "Primeiro posto de gasolina",
   "texto": [
@@ -173,38 +221,76 @@ window.HISTORIAS=[
   "fonte": null
  },
  {
-  "id": "h11",
-  "foto": null,
-  "periodo": "17/08/1947",
-  "titulo": "Santo e Carmela",
-  "texto": [
-   "O jornal O Apóstolo registrou o noivado de Santo, filho de Pascoal Milanez e Prudencia, e Carmela, filha de Carlos Macarini e Lúcia de Lucas."
+  "id": "frei-peregrino-1942",
+  "foto": 119,
+  "fotos": [
+   119
   ],
-  "fonte": null
+  "periodo": "1942",
+  "titulo": "A Semana Santa em que Meleiro pediu um padre permanente",
+  "texto": [
+   "Na Quaresma de 1942, Meleiro recebeu a visita de Frei Peregrino, religioso cearense da Ordem dos Servos de Maria que vivia no Acre. Na Quinta-feira Santa, tantos moradores procuraram o confessionário que o frei não conseguiu atender a todos. O episódio chegou às páginas do jornal O Apóstolo. No relato enviado de Meleiro, apareceu um pedido da comunidade: “Aqui nos falta um bom sacerdote permanente”. A redação respondeu na mesma edição, reconhecendo que Meleiro já era paróquia e informando que um vigário seria nomeado assim que possível."
+  ],
+  "fonte": "Jornal O Apóstolo, 1942."
+ },
+ {
+  "id": "apostolo-1946",
+  "foto": 120,
+  "fotos": [
+   120
+  ],
+  "periodo": "1946",
+  "titulo": "Duas mensagens de Meleiro nas páginas de O Apóstolo",
+  "texto": [
+   "Em 1946, duas pequenas notas identificadas com o nome de Meleiro apareceram lado a lado na sequência de agradecimentos do jornal O Apóstolo. Manoel Pedro Pereira agradeceu ao Sagrado Coração de Jesus por uma graça que atribuiu à sua devoção, em favor da família. Amábile Sartor Bil publicou seu agradecimento a Nossa Senhora do Parto. Décadas depois, essas poucas linhas preservam os nomes e as palavras de duas pessoas da comunidade."
+  ],
+  "fonte": "Jornal O Apóstolo, 1946."
+ },
+ {
+  "id": "h11",
+  "foto": 121,
+  "fotos": [
+   121
+  ],
+  "periodo": "17/08/1947",
+  "titulo": "Santo e Carmela: o noivado de Meleiro que saiu no jornal",
+  "texto": [
+   "Em 1947, os leitores do jornal O Apóstolo encontraram na coluna “Participações” um anúncio de Meleiro: Santo e Carmela estavam noivos. A nota traz a data de 17 de agosto de 1947 e identifica os pais do casal. Santo era filho de Pascoal Milanez e Prudencia; Carmela, de Carlos Macarini e Lúcia de Lucas. Em poucas linhas, o jornal guardou um momento da vida de duas famílias de Meleiro."
+  ],
+  "fonte": "Jornal O Apóstolo, coluna “Participações” (nota datada de 17 de agosto de 1947)."
  },
  {
   "id": "h12",
-  "foto": null,
+  "foto": 125,
+  "fotos": [
+   125
+  ],
   "periodo": "1961",
-  "titulo": "Emancipação",
+  "titulo": "De distrito de Turvo a município: a emancipação de Meleiro em 1961",
   "texto": [
-   "A Lei nº 773 oficializou o desmembramento de Turvo. A instalação do município ocorreu em 20 de dezembro de 1961."
+   "Em 1961, Meleiro deixou de ser distrito de Turvo e conquistou a emancipação política. No recorte original do Diário da Assembleia, uma frase marca esse momento: “Cria o município de Meleiro.” A Lei nº 773 oficializou o desmembramento de Turvo, e a instalação do novo município aconteceu em 20 de dezembro daquele ano."
   ],
   "fonte": "Diário da Assembleia."
  },
  {
   "id": "h13",
-  "foto": null,
-  "periodo": "1963–1964",
-  "titulo": "Distrito de Sapiranga",
-  "texto": [
-   "A Câmara Municipal aprovou a criação em 14 de dezembro de 1963. A Lei Estadual nº 962, de 15 de maio de 1964, confirmou a decisão."
+  "foto": 126,
+  "fotos": [
+   126
   ],
-  "fonte": null
+  "periodo": "1963–1964",
+  "titulo": "Quando Sapiranga se tornou distrito de Meleiro",
+  "texto": [
+   "Em 14 de dezembro de 1963, a Câmara Municipal de Meleiro aprovou a criação do distrito de Sapiranga. A decisão foi confirmada pela Lei Estadual nº 962, de 15 de maio de 1964, que estabeleceu a própria localidade de Sapiranga como sede do distrito. Para descrever seus limites, a lei usou referências conhecidas pelos moradores, como a ponte de ferro na estrada entre Meleiro e Turvo, a capela de Sanga Grande, o oratório de Limeira e o rio Manoel Alves."
+  ],
+  "fonte": "Diário da Assembleia do Estado de Santa Catarina; Lei Estadual nº 962, de 15 de maio de 1964."
  },
  {
   "id": "h14",
-  "foto": null,
+  "foto": 114,
+  "fotos": [
+   114
+  ],
   "periodo": "1930–1940 (aprox.)",
   "titulo": "Meleiro vista do alto",
   "texto": [
@@ -213,8 +299,24 @@ window.HISTORIAS=[
   "fonte": "Instituto Histórico e Geográfico de Santa Catarina, IHG-FOT-0045."
  },
  {
+  "id": "banha",
+  "foto": 115,
+  "fotos": [
+   115
+  ],
+  "periodo": "1930–1940 (aprox.)",
+  "titulo": "A fábrica de banha dos Irmãos Pellegrini",
+  "texto": [
+   "Quando Meleiro ainda era distrito de Araranguá, uma fotografia registrou a fábrica de banha dos Irmãos Pellegrini. O nome da família aparece em letras grandes na fachada, acima da porta e da janela. A construção era térrea, de alvenaria, com um detalhe de madeira recortada no beiral. O Instituto Histórico e Geográfico de Santa Catarina situa a fotografia aproximadamente entre 1930 e 1940."
+  ],
+  "fonte": "Instituto Histórico e Geográfico de Santa Catarina (data aproximada da fotografia)."
+ },
+ {
   "id": "h15",
-  "foto": null,
+  "foto": 132,
+  "fotos": [
+   132
+  ],
   "periodo": "14/01/2014",
   "titulo": "Uma casa antiga de Sanga Grande",
   "texto": [
@@ -224,7 +326,6 @@ window.HISTORIAS=[
  },
  {
   "id": "h16",
-  "foto": null,
   "periodo": "13/09/2016",
   "titulo": "Sanga Grande vista de cima",
   "texto": [
@@ -234,7 +335,6 @@ window.HISTORIAS=[
  },
  {
   "id": "h17",
-  "foto": null,
   "periodo": "Janeiro de 2014",
   "titulo": "O cemitério de Sanga Grande e a memória das famílias",
   "texto": [
@@ -244,7 +344,6 @@ window.HISTORIAS=[
  },
  {
   "id": "h18",
-  "foto": null,
   "periodo": "20/12/2010",
   "titulo": "A loja agropecuária que virou referência para a cooperativa",
   "texto": [
@@ -254,7 +353,10 @@ window.HISTORIAS=[
  },
  {
   "id": "h19",
-  "foto": null,
+  "foto": 135,
+  "fotos": [
+   135
+  ],
   "periodo": "Data não indicada",
   "titulo": "Os arrozais e a paisagem de Meleiro",
   "texto": [
@@ -264,7 +366,10 @@ window.HISTORIAS=[
  },
  {
   "id": "h20",
-  "foto": null,
+  "foto": 137,
+  "fotos": [
+   137
+  ],
   "periodo": "17/05/2026",
   "titulo": "O dia em que 1.390 tratores desfilaram em Meleiro",
   "texto": [
@@ -274,7 +379,10 @@ window.HISTORIAS=[
  },
  {
   "id": "h21",
-  "foto": null,
+  "foto": 136,
+  "fotos": [
+   136
+  ],
   "periodo": "2026",
   "titulo": "As soberanas que levaram a Agrimeleiro à Assembleia",
   "texto": [
@@ -284,7 +392,10 @@ window.HISTORIAS=[
  },
  {
   "id": "h22",
-  "foto": null,
+  "foto": 134,
+  "fotos": [
+   134
+  ],
   "periodo": "2019",
   "titulo": "Quando Meleiro virou samba-enredo",
   "texto": [
@@ -294,7 +405,6 @@ window.HISTORIAS=[
  },
  {
   "id": "h23",
-  "foto": null,
   "periodo": "Junho de 2011 (publicação)",
   "titulo": "A festa à fantasia do Clube Floresta",
   "texto": [
@@ -304,7 +414,6 @@ window.HISTORIAS=[
  },
  {
   "id": "h24",
-  "foto": null,
   "periodo": "Fevereiro de 2011 (publicação)",
   "titulo": "Rock em Rio Jundiá",
   "texto": [
@@ -314,7 +423,10 @@ window.HISTORIAS=[
  },
  {
   "id": "h25",
-  "foto": null,
+  "foto": 129,
+  "fotos": [
+   129
+  ],
   "periodo": "06/07/1989",
   "titulo": "A fundação do Meleiro Esporte Clube",
   "texto": [
@@ -324,17 +436,23 @@ window.HISTORIAS=[
  },
  {
   "id": "h26",
-  "foto": null,
+  "foto": 128,
+  "fotos": [
+   128
+  ],
   "periodo": "1974",
   "titulo": "UCRES de Sapiranga",
   "texto": [
-   "Em 1974, Sapiranga já tinha uma associação dedicada ao esporte: o União Clube Recreativo e Esportivo de Sapiranga, conhecido pela sigla UCRES. Em 1º de agosto daquele ano, o Diário Oficial de Santa Catarina publicou um resumo do estatuto do clube. O documento identifica Sapiranga como sua sede e registra que a entidade tinha por finalidade a prática de esportes."
+   "Em 1974, Sapiranga já tinha uma associação dedicada ao esporte: o União Clube Recreativo e Esportivo de Sapiranga, conhecido pela sigla UCRES. Em 1º de agosto daquele ano, o Diário Oficial de Santa Catarina publicou um resumo do estatuto do clube. O documento identifica Sapiranga como sua sede e registra que a entidade tinha por finalidade a prática de esportes. É um registro de como a própria comunidade se organizava em torno do esporte há mais de cinquenta anos."
   ],
   "fonte": "Diário Oficial de Santa Catarina, 1º de agosto de 1974."
  },
  {
   "id": "h27",
-  "foto": null,
+  "foto": 133,
+  "fotos": [
+   133
+  ],
   "periodo": "Junho de 2016",
   "titulo": "A camisa do Avaí em homenagem a Meleiro",
   "texto": [
@@ -344,7 +462,10 @@ window.HISTORIAS=[
  },
  {
   "id": "h28",
-  "foto": null,
+  "foto": 127,
+  "fotos": [
+   127
+  ],
   "periodo": "1974",
   "titulo": "A enchente que levou uma ponte ainda em construção",
   "texto": [
@@ -354,11 +475,15 @@ window.HISTORIAS=[
  },
  {
   "id": "h29",
-  "foto": null,
+  "foto": 131,
+  "fotos": [
+   131,
+   130
+  ],
   "periodo": "20/02/1993",
   "titulo": "A Assembleia de Deus em Meleiro",
   "texto": [
-   "Em 20 de fevereiro de 1993, foi fundada a Igreja Evangélica Assembleia de Deus de Meleiro. Na época, sua sede ficava na Rua Padre Aníbal Maria de Francia, nº 96. O estatuto registrava entre as atividades da igreja a pregação do evangelho, o trabalho missionário e a assistência espiritual, social e educacional."
+   "Em 20 de fevereiro de 1993, foi fundada a Igreja Evangélica Assembleia de Deus de Meleiro. Na época, sua sede ficava na Rua Padre Aníbal Maria de Francia, nº 96. O estatuto registrava entre as atividades da igreja a pregação do evangelho, o trabalho missionário e a assistência espiritual, social e educacional. Esses detalhes ficaram preservados no Diário Oficial de Santa Catarina, que publicou o extrato do documento no mês seguinte."
   ],
   "fonte": "Diário Oficial de Santa Catarina, março de 1993."
  }
