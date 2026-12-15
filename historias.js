@@ -125,7 +125,8 @@ window.HISTORIAS=[
   "id": "escola",
   "foto": 69,
   "fotos": [
-   69
+   69,
+   151
   ],
   "periodo": "1925 (aprox.)",
   "titulo": "Primeira escola",
@@ -202,12 +203,25 @@ window.HISTORIAS=[
   "id": "h08",
   "foto": 123,
   "fotos": [
-   123
+   123,
+   150
   ],
   "periodo": "28/07/1955",
   "titulo": "Hospital São Judas Tadeu",
   "texto": [
-   "A Campanha dos Duzentos mobilizou a população para construir o hospital. A comissão era composta por Henrique Manfredini, Alberto Búrigo, Dr. José Antunes Pinto, Leandro Coral, Luiz Canela, João K. Campos e Edvar Pelegrini. Em 3 de setembro de 1958 a administração foi entregue à Congregação das Irmãs do Imaculado Coração de Maria."
+   "A comunidade meleirense organizou-se e constituiu uma comissão em prol da construção de um hospital local. Realizou a campanha junto à comunidade, que colaborou através de doação de dinheiro, materiais e mão-de-obra voluntária e em 28 de julho de 1955 foi inaugurado o Hospital São Judas Tadeu. O primeiro médico e diretor do hospital foi Dr. José Antunes Pinto.",
+   "A Campanha dos Duzentos mobilizou a população para construir o hospital. A comissão era composta por Henrique Manfredini, Alberto Búrigo, Dr. José Antunes Pinto, Leandro Coral, Luiz Canela, João K. Campos e Edvar Pelegrini. Em 3 de setembro de 1958 a administração foi entregue à Congregação das Irmãs do Imaculado Coração de Maria.",
+   "No ano de 1958 o hospital foi repassado para a congregação religiosa das Irmãs do Imaculado Coração de Maria (Porto Alegre - RS), que tinha como diretora a Madre Maria Renilda de Santo Inácio.",
+   "Com o passar dos anos, a população aumentou, e também o número de atendimentos hospitalares. Em 1970, a comunidade mobilizou-se novamente para a construção da nova ala do hospital, inaugurada no ano de 1975, com a vinda de novos profissionais médicos. Em 1977 foi instalada a maternidade, o berçário e o bloco cirúrgico. Em 1995 é inaugurado o serviço de radiologia.",
+   "No ano de 1997, o hospital passa por uma séria crise, motivada pelo desacerto ocorrido entre os médicos e o poder público municipal, prejudicando seriamente a população de Meleiro e região.",
+   "No dia 1º de outubro de 1997, foi fundada a Associação Comunitária São Judas Tadeu de Meleiro. A partir da fundação, com total apoio da diretoria do hospital, das comunidades meleirense e morrograndense e a contribuição da Cooperativa de Eletrificação Rural Sul Catarinense – CERSUL, seu trabalho foi direcionado à contratação de novos médicos para atuarem no Pronto Atendimento 24 Horas do Hospital São Judas Tadeu.",
+   "A parceria da associação com o hospital, através de auxílio financeiro para a manutenção do pronto atendimento, prosperou e viabilizou a vinda de outros médicos para atuarem no município.",
+   "No ano de 2000, o hospital comemorou 45 anos de fundação e inaugurou o serviço de eletrocardiograma. Em 2001 foi construída a rampa coberta de acesso à entrada principal.",
+   "Em 2005, com uma parceria consolidada com a Associação Comunitária São Judas Tadeu de Meleiro, que já contava com mais de 3000 associados colaborando de forma espontânea para a manutenção do Pronto Atendimento 24 Horas, comemoraram-se 50 anos do Hospital São Judas Tadeu e 8 anos da associação.",
+   "Após três anos decorridos na reunião e análise de documentação, a Associação conseguiu junto ao Conselho Nacional de Assistência Social – CNAS o título de Entidade Filantrópica, no dia 25/10/2005.",
+   "Em abril de 2006 o hospital deixa de ser mantido pela Congregação das Irmãs do Imaculado Coração de Maria e passa a ser mantido pela Associação Comunitária São Judas Tadeu de Meleiro. Apesar da mudança da mantenedora, as irmãs continuam prestando serviços no hospital através de convênio entre as instituições.",
+   "O Hospital São Judas Tadeu, único hospital do município de Meleiro, atende também pacientes oriundos dos municípios de Morro Grande, Forquilhinha, Turvo, Araranguá, Maracajá e Arroio do Silva. Possui atualmente 44 leitos, dos quais 30 são destinados ao atendimento do SUS.",
+   "O Serviço de Pronto Atendimento 24 horas é o único serviço de saúde 24 horas disponível para a população de Meleiro, Morro Grande e outros municípios vizinhos. Atende em média 1500 pacientes por mês e é mantido pela comunidade através da doação espontânea."
   ],
   "fonte": "páginas 55 e 56 do material enviado."
  },
@@ -302,7 +316,8 @@ window.HISTORIAS=[
   "id": "banha",
   "foto": 115,
   "fotos": [
-   115
+   115,
+   169
   ],
   "periodo": "1930–1940 (aprox.)",
   "titulo": "A fábrica de banha dos Irmãos Pellegrini",
@@ -326,6 +341,10 @@ window.HISTORIAS=[
  },
  {
   "id": "h16",
+  "foto": 138,
+  "fotos": [
+   138
+  ],
   "periodo": "13/09/2016",
   "titulo": "Sanga Grande vista de cima",
   "texto": [
@@ -335,6 +354,10 @@ window.HISTORIAS=[
  },
  {
   "id": "h17",
+  "foto": 139,
+  "fotos": [
+   139
+  ],
   "periodo": "Janeiro de 2014",
   "titulo": "O cemitério de Sanga Grande e a memória das famílias",
   "texto": [
@@ -344,6 +367,10 @@ window.HISTORIAS=[
  },
  {
   "id": "h18",
+  "foto": 140,
+  "fotos": [
+   140
+  ],
   "periodo": "20/12/2010",
   "titulo": "A loja agropecuária que virou referência para a cooperativa",
   "texto": [
@@ -405,6 +432,10 @@ window.HISTORIAS=[
  },
  {
   "id": "h23",
+  "foto": 141,
+  "fotos": [
+   141
+  ],
   "periodo": "Junho de 2011 (publicação)",
   "titulo": "A festa à fantasia do Clube Floresta",
   "texto": [
@@ -414,6 +445,10 @@ window.HISTORIAS=[
  },
  {
   "id": "h24",
+  "foto": 142,
+  "fotos": [
+   142
+  ],
   "periodo": "Fevereiro de 2011 (publicação)",
   "titulo": "Rock em Rio Jundiá",
   "texto": [
@@ -486,5 +521,129 @@ window.HISTORIAS=[
    "Em 20 de fevereiro de 1993, foi fundada a Igreja Evangélica Assembleia de Deus de Meleiro. Na época, sua sede ficava na Rua Padre Aníbal Maria de Francia, nº 96. O estatuto registrava entre as atividades da igreja a pregação do evangelho, o trabalho missionário e a assistência espiritual, social e educacional. Esses detalhes ficaram preservados no Diário Oficial de Santa Catarina, que publicou o extrato do documento no mês seguinte."
   ],
   "fonte": "Diário Oficial de Santa Catarina, março de 1993."
+ },
+ {
+  "id": "mezzari",
+  "foto": 144,
+  "fotos": [
+   144
+  ],
+  "periodo": "Famílias pioneiras",
+  "titulo": "A família Mezzari",
+  "texto": [
+   "As províncias de Verona e Vicenza foram o berço da família Mezzari. Serafino Mezzari e sua esposa Catterina Morin Mezzari casaram-se em Comune de San Bonifácio - Província di Verona, no dia 28 de agosto de 1879. Tiveram 10 filhos, sendo quatro nascidos na Itália e seis no Brasil. Nasceram em Soave, província de Verona: Maria, Ângelo, Giuseppe (José Mezzari) e Francesco. Nasceram no Brasil: Amábile, Rosa, Antônio, João, Aneta e Angelina.",
+   "Fragilizadas e empobrecidas pelo sistema sócio-econômico que esmagava a sociedade camponesa italiana, as famílias de Serafino Mezzari e de seu irmão Giuseppe tomaram a decisão de emigrar para o Brasil, com o sonho de poder reconstruir a própria sociedade em terras virgens e desabitadas, sem nobres nem patrões.",
+   "Em 20 de setembro de 1890 saíram da Itália; depois de 28 dias desembarcaram no Brasil, trazendo na bagagem poucos pertences e muita esperança de uma vida melhor. José Mezzari, o pequeno Bepi, como era chamado pela família, chegou ao Brasil com três anos e três meses de idade, em 1890.",
+   "José casou-se com Ana Giassi, no dia 9 de fevereiro de 1911, em São Martim. Seus primeiros filhos foram Benjamim, Tereza, Izidoro e Mário. Em 1912 a família foi residir em Jordão, permanecendo ali até 1917. Em 1913, José Mezzari foi nomeado Juiz de Paz de Siderópolis, sendo o primeiro a exercer o cargo naquele distrito. José foi também professor, aos 15 anos, em uma escola municipal, onde se ensinava português e italiano.",
+   "Em 1917, conheceu um lugar totalmente despovoado, situado às margens de um rio, distante um dia de viagem de sua casa. Encantou-se pelo local e suas terras férteis e tratou de nele adquirir um lote, de José Cabral, que residia em Tubarão."
+  ],
+  "fonte": null
+ },
+ {
+  "id": "municipio",
+  "foto": 145,
+  "fotos": [
+   145
+  ],
+  "periodo": "1925–1962",
+  "titulo": "Da povoação ao município: a trajetória política de Meleiro",
+  "texto": [
+   "Meleiro pertencia ao município de Campinas do Sul, atualmente município de Araranguá. Com o crescimento da comunidade, transformou-se em distrito de Campinas do Sul, pela Lei nº 237 de 10 de janeiro de 1925. A instalação solene do distrito ocorreu em 1º de janeiro de 1926.",
+   "Em 31 de março de 1938, através da Lei nº 86, o distrito de Meleiro foi elevado à categoria de vila. Rodolfo Manfredini foi o primeiro Intendente Distrital da Vila de Meleiro e exercia, também, o cargo de Delegado Distrital.",
+   "Em 1958, sendo Jorge Lacerda Governador, era notória a safra de emancipações por todo Estado, patrocinadas pelos deputados estaduais que buscavam desenvolvimento de suas regiões. Existiam, é claro, leis que disciplinavam a criação de municípios, e em conformidade com elas foram dezenas de municípios criados nessa época. Com a morte de Jorge Lacerda, Heriberto Hülse assume o governo e homologa o projeto de emancipação de Meleiro, através da Lei nº 348 de 23 de julho de 1958. A vila de Meleiro conquistou, então, sua autonomia política e se tornou o município de Meleiro.",
+   "Em 28 de julho de 1958 houve a instalação do município, em uma sessão pouco animada, pois todos sabiam que dificilmente teria condições de se manter como tal, conforme exigências das leis vigentes. Foi nomeado prefeito provisório o Sr. José Coral, que governou por sete meses, até a posse de Luis Canella, que venceu as eleições municipais e foi o primeiro prefeito eleito do novo município.",
+   "Devido a problemas políticos e judiciais, o novo município perde sua autonomia e passa a pertencer ao município de Turvo. Em 1960 acontecem as eleições para Governo Federal e Estadual, sendo eleito para o governo de Santa Catarina o senhor Celso Ramos. Foi revista, então, pela Assembléia Legislativa a lei que disciplinava a criação de novos municípios. Desta forma, mais de 40 municípios deveriam ser criados em todo o Estado.",
+   "Em 27 de novembro de 1961, com a publicação da Lei nº 773, Meleiro conquistou, definitivamente, sua emancipação, sendo que a instalação solene do novo município ocorreu em 20 de dezembro de 1961. O Governador Celso Ramos nomeou Edevar de Pelegrini para exercer, provisoriamente, o cargo de Prefeito Municipal.",
+   "Edevar de Pelegrini governou o novo município por apenas sete meses, pois renunciou ao cargo para candidatar-se a vereador. Em razão da renúncia, Leandro Coral assumiu o cargo de prefeito provisório até a realização das eleições.",
+   "No dia 7 de outubro de 1962 foram realizadas as eleições municipais, sendo que Luis de Pelegrini as venceu e foi empossado como o primeiro prefeito eleito após a criação definitiva do município de Meleiro. Nessa época não havia o cargo de Vice-Prefeito. Pelegrini foi eleito para um mandato de quatro anos. Entretanto, o mandato foi prorrogado por mais dois anos para que as eleições municipais e estaduais fossem realizadas no mesmo dia."
+  ],
+  "fonte": null
+ },
+ {
+  "id": "enchentes-1974",
+  "foto": 148,
+  "fotos": [
+   148
+  ],
+  "periodo": "1974",
+  "titulo": "As enchentes de 1974",
+  "texto": [
+   "Em 1974, aconteceu uma das piores tragédias já sofridas pela população de Meleiro: a enchente. As águas começam a subir no dia 23 de março. A sede e o interior do município foram tomados pelas águas no dia 24. Nessa data, foram interrompidas as comunicações telefônicas e terrestres com outros municípios e mesmo com o interior.",
+   "Várias pontes foram destruídas e outras tantas danificadas pela força das águas. Diversas famílias ficaram desabrigadas, muitas ficaram alojadas na Igreja Matriz e no Hospital São Judas Tadeu, que se localizam em locais mais altos.",
+   "No dia 26 de março, o Prefeito Municipal Venício Zanette decreta estado de calamidade pública em todo o município. As águas começaram a baixar em 29 de março; os prejuízos foram incalculáveis, mas a força, a coragem e o trabalho do povo ajudaram a reconstruir a cidade."
+  ],
+  "fonte": null
+ },
+ {
+  "id": "casa-comercial",
+  "foto": 118,
+  "fotos": [
+   118
+  ],
+  "periodo": "1928",
+  "titulo": "Primeira casa comercial de vulto",
+  "texto": [
+   "A primeira casa comercial de vulto foi construída e instalada em Meleiro no ano de 1928, pelos irmãos Nápoli. Atualmente, no mesmo prédio funciona a loja de propriedade do Sr. João Pelegrini."
+  ],
+  "fonte": null
+ },
+ {
+  "id": "agrimeleiro",
+  "foto": 153,
+  "fotos": [
+   153
+  ],
+  "periodo": "2026",
+  "titulo": "Soberanas da Agrimeleiro 2026",
+  "texto": [
+   "A Agrimeleiro é uma das principais festividades de Meleiro, no extremo sul de Santa Catarina. Realizada em conjunto com a Mostra do Agronegócio e a tradicional Festa do Colono, tem como objetivo valorizar os agricultores, a produção rural, a cultura e as potencialidades econômicas do município.",
+   "A festividade possui uma forte ligação com a rizicultura, atividade que desempenha um importante papel na história e no desenvolvimento econômico de Meleiro.",
+   "A Festa do Colono é anterior à criação da Agrimeleiro. Com a incorporação da feira do agronegócio, o evento passou a reunir também exposições comerciais, máquinas agrícolas, tecnologias e oportunidades de negócios."
+  ],
+  "fonte": null
+ },
+ {
+  "id": "danca",
+  "foto": 154,
+  "fotos": [
+   154
+  ],
+  "periodo": "2026 (33ª edição)",
+  "titulo": "Festival de Dança Mário de Andrade – Gerações de arte e cultura",
+  "texto": [
+   "O Festival de Dança Mário de Andrade integra a história cultural e educacional de Meleiro, reunindo gerações de estudantes, professores, artistas e famílias.",
+   "Ao longo de mais de três décadas, o evento tornou-se uma tradição no município, proporcionando espaço para a expressão artística, a criatividade e a valorização dos talentos locais.",
+   "Com diferentes temáticas e coreografias, as apresentações envolvem escolas, entidades e grupos de dança, fortalecendo os vínculos entre educação, cultura e comunidade.",
+   "Em 2026, o festival chegou à sua 33ª edição, reafirmando sua presença na memória cultural dos meleirenses."
+  ],
+  "fonte": null
+ },
+ {
+  "id": "bengala",
+  "foto": 164,
+  "fotos": [
+   164
+  ],
+  "periodo": "Memória oral",
+  "titulo": "O Velho da Bengala",
+  "texto": [
+   "Dizem que ele colecionava histórias. Uma delas cabia numa frase que os adultos usavam para assustar as crianças de Meleiro: “Cuidado, que o Velho da Bengala te leva no saco.”",
+   "Para uma criança, o mais assustador talvez fosse a naturalidade do aviso. Vinha da boca de gente conhecida, gente em quem ela confiava. Depois de ouvir aquilo, com que olhos olharia para um homem que passasse de bengala, com um saco ao ombro?",
+   "O homem por trás do apelido se chamava Abílio. Vivia numa casa de barro e pedra. Sobre aquela casa, corria outra história: dizia-se que havia armadilhas escondidas por lá. Para quem cresceu ouvindo essa versão, o mistério começava antes mesmo da porta."
+  ],
+  "fonte": null
+ },
+ {
+  "id": "rodoviaria",
+  "foto": 168,
+  "fotos": [
+   168
+  ],
+  "periodo": "1974–1993",
+  "titulo": "Rodoviária de Meleiro",
+  "texto": [
+   "Este terreno foi comprado pela paróquia em 1974 pelo saudoso padre Arcangelo Spricigo para construir a rodoviária. Como havia um contrato aprovado para Câmara com concessão em outro lugar para 30 anos não foi possível naquele momento. Em 1993 Eder Mattos pediu uma Moção de apelo para realização do sonho do padre. Como Vereador conseguiu 50% da obra junto ao DETER. 30% conseguiu com 2 bingos cujos prêmios que foram buscar no Paraguai, uma rifa e um baile. E os outros 20% foram de contrapartida da prefeitura."
+  ],
+  "fonte": null
  }
 ];
