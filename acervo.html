@@ -28,4 +28,4 @@ document.addEventListener('keydown',e=>{if(!viewer.open)return;if(e.key==='Arrow
 large.addEventListener('touchstart',e=>startX=e.touches[0].clientX,{passive:true});large.addEventListener('touchend',e=>{const d=e.changedTouches[0].clientX-startX;if(Math.abs(d)>45)show(current+(d<0?1:-1))},{passive:true});
 function fromHash(){const m=location.hash.match(/^#foto-(\d+)$/);if(!m)return;const i=photos.findIndex(p=>p.n===+m[1]);if(i>=0)open_(i,photos[i].btn)}
 fromHash();addEventListener('hashchange',()=>{if(!viewer.open)fromHash()});
-</script></body></html>
+</script><script src="/interacoes.js"></script></body></html>

@@ -1,0 +1,26 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Moderação · Museu Digital Memórias de Meleiro</title>
+<style>body{font-family:system-ui,sans-serif;margin:0;background:#0d2b46;color:#fff}main{max-width:760px;margin:0 auto;padding:20px 16px 60px}h1{font-size:1.3rem}button,input{font:inherit}button{min-height:44px;padding:8px 16px;border-radius:999px;border:1px solid #fff;background:transparent;color:#fff;cursor:pointer}button.pri{background:#fff;color:#0d2b46}input{padding:10px 12px;border-radius:8px;border:1px solid #fff8;background:#fff2;color:#fff;min-height:44px;box-sizing:border-box}.abas{display:flex;gap:8px;margin:16px 0}.abas button[aria-pressed=true]{background:#fff;color:#0d2b46}.item{background:#ffffff14;border-radius:12px;padding:14px;margin:12px 0}.item p{white-space:pre-wrap;overflow-wrap:anywhere;margin:8px 0}.item img{width:96px;height:auto;border-radius:6px;float:right;margin:0 0 8px 12px}.acoes{display:flex;gap:8px;flex-wrap:wrap;clear:both}.tag{font-size:.75rem;border:1px solid #fff9;border-radius:999px;padding:1px 8px;margin-left:6px}.den{color:#ffb4a8}#msg{min-height:1.3em}</style></head><body><main>
+<h1>Moderação de comentários</h1><p>Área restrita da equipe do museu.</p>
+<form id="login"><label>Senha de moderação<br><input type="password" id="senha" autocomplete="current-password" required></label> <button class="pri" type="submit">Entrar</button></form>
+<div id="painel" hidden><div class="abas"><button type="button" id="b-pend" aria-pressed="true">Aguardando aprovação</button><button type="button" id="b-apr" aria-pressed="false">Publicados</button></div><div id="msg" role="status"></div><div id="lista"></div></div>
+<script>
+(function(){var senha='',st='pendente';var L=document.getElementById('lista'),M=document.getElementById('msg');
+function api(p,o){o=o||{};o.headers=Object.assign({'x-admin-senha':senha,'Content-Type':'application/json'},o.headers||{});return fetch(p,o).then(function(r){return r.json().catch(function(){return {}}).then(function(j){return {s:r.status,b:j}})})}
+function el(t,x,c){var e=document.createElement(t);if(x!=null)e.textContent=x;if(c)e.className=c;return e}
+function carregar(){M.textContent='Carregando…';api('/api/admin?status='+st).then(function(r){
+ if(r.s===401){M.textContent='Senha incorreta.';document.getElementById('painel').hidden=true;document.getElementById('login').hidden=false;return}
+ if(r.s!==200){M.textContent='Moderação indisponível no momento.';return}
+ var it=r.b.itens||[];M.textContent=it.length?it.length+' comentário(s).':'Nenhum comentário aqui.';L.textContent='';
+ it.forEach(function(c){var d=el('div',null,'item');var im=document.createElement('img');im.src='/assets/acervo/thumb/foto-'+String(c.foto).padStart(3,'0')+'.webp';im.alt='Foto '+c.foto;d.appendChild(im);
+  var h=el('b',c.nome);if(c.tipo==='informacao')h.appendChild(el('span','Informação','tag'));if(c.denunciado)h.appendChild(el('span','Denunciado','tag den'));d.appendChild(h);
+  d.appendChild(el('div','Foto '+c.foto+' · '+new Date(c.criado).toLocaleString('pt-BR')));d.appendChild(el('p',c.texto));
+  var a=el('div',null,'acoes');
+  if(st==='pendente'){var ok=el('button','Aprovar','pri');ok.type='button';ok.onclick=function(){agir(c.id,'aprovar')};a.appendChild(ok)}
+  var ap=el('button','Apagar');ap.type='button';ap.onclick=function(){if(confirm('Apagar este comentário?'))agir(c.id,'apagar')};a.appendChild(ap);
+  d.appendChild(a);L.appendChild(d)})})}
+function agir(id,acao){api('/api/admin',{method:'POST',body:JSON.stringify({id:id,acao:acao})}).then(carregar)}
+document.getElementById('login').onsubmit=function(e){e.preventDefault();senha=document.getElementById('senha').value;document.getElementById('login').hidden=true;document.getElementById('painel').hidden=false;carregar()};
+document.getElementById('b-pend').onclick=function(){st='pendente';this.setAttribute('aria-pressed','true');document.getElementById('b-apr').setAttribute('aria-pressed','false');carregar()};
+document.getElementById('b-apr').onclick=function(){st='aprovado';this.setAttribute('aria-pressed','true');document.getElementById('b-pend').setAttribute('aria-pressed','false');carregar()};
+})();
+</script></main></body></html>
