@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /moderacao.html
+Disallow: /api/
+Disallow: /originais/
+
+Sitemap: https://museu-meleiro-nova-versao.vercel.app/sitemap.xml

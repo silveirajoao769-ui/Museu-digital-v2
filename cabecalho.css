@@ -11,3 +11,7 @@
 .site-head a:focus-visible{outline:3px solid #17629c;outline-offset:3px}
 @media(max-width:1000px){.site-head .sh-in{flex-wrap:wrap}.site-head .sh-links{width:100%;justify-content:flex-start;flex-wrap:nowrap;overflow-x:auto;gap:2px 20px;padding-bottom:2px;scrollbar-width:thin}.site-head .sh-links a{white-space:nowrap}}
 @media(max-width:560px){.site-head .sh-brand img{width:44px;height:44px}.site-head .sh-brand{font-size:11px}}
+
+/* Alvos de toque com pelo menos 44px */
+.site-head .sh-links a{display:inline-flex;align-items:center;min-height:44px}main article>a,main #com a[href^="/acervo.html"],main a.link-ac{display:inline-flex;align-items:center;min-height:44px}
+main details>summary{padding:11px 0;min-height:44px;box-sizing:border-box}main figcaption a{display:inline-flex!important;align-items:center;min-height:44px!important}
