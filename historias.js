@@ -513,7 +513,8 @@ window.HISTORIAS=[
   "foto": 131,
   "fotos": [
    131,
-   130
+   130,
+   176
   ],
   "periodo": "20/02/1993",
   "titulo": "A Assembleia de Deus em Meleiro",
@@ -645,5 +646,81 @@ window.HISTORIAS=[
    "Este terreno foi comprado pela paróquia em 1974 pelo saudoso padre Arcangelo Spricigo para construir a rodoviária. Como havia um contrato aprovado para Câmara com concessão em outro lugar para 30 anos não foi possível naquele momento. Em 1993 Eder Mattos pediu uma Moção de apelo para realização do sonho do padre. Como Vereador conseguiu 50% da obra junto ao DETER. 30% conseguiu com 2 bingos cujos prêmios que foram buscar no Paraguai, uma rifa e um baile. E os outros 20% foram de contrapartida da prefeitura."
   ],
   "fonte": null
- }
+ },
+ {
+   "id": "bandeira",
+   "foto": 172,
+   "fotos": [
+    172
+   ],
+   "periodo": "10/11/1977",
+   "titulo": "A bandeira de Meleiro",
+   "texto": [
+    "A bandeira de Meleiro (SC) foi criada em 10 de novembro de 1977, junto com o brasão municipal, pelas Leis nº 183 e nº 184."
+   ],
+   "fonte": null
+  },
+  {
+   "id": "banda-marcial-sapiranga",
+   "foto": 173,
+   "fotos": [
+    173
+   ],
+   "periodo": "Comunidade de Sapiranga",
+   "titulo": "Banda Marcial Sapiranga",
+   "texto": [
+    "A Banda Marcial Sapiranga é o grupo musical ligado à comunidade de Sapiranga, em Meleiro (SC), formado por alunos e ex-alunos da Escola Prefeito Luiz de Pelegrini (EEBM Luiz de Pelegrini). Foi uma iniciativa do professor João Silveira."
+   ],
+   "fonte": null
+  },
+  {
+   "id": "agrimeleiro",
+   "foto": 177,
+   "fotos": [
+    177
+   ],
+   "periodo": "Festividade tradicional",
+   "titulo": "Agrimeleiro",
+   "texto": [
+    "A Agrimeleiro é um dos principais eventos festivos de Meleiro, em Santa Catarina, valorizando a agricultura, a cultura, a economia e as tradições do município.",
+    "Realizada no Parque do Arroz, a festa destaca a importância da rizicultura para o desenvolvimento econômico e social de Meleiro, atividade que faz parte da identidade e da história de inúmeras famílias meleirenses.",
+    "A programação reúne exposições agrícolas e comerciais, apresentações culturais, shows musicais, gastronomia e atividades de integração comunitária, além da participação das soberanas da festa, que representam o município e suas tradições.",
+    "Ao longo de suas edições, a Agrimeleiro tornou-se um importante espaço de encontro entre moradores e visitantes, fortalecendo o comércio local, valorizando os produtores rurais e preservando as raízes culturais do município.",
+    "Mais do que uma festividade, a Agrimeleiro representa a valorização do trabalho, da história e da identidade do povo meleirense."
+   ],
+   "fonte": null
+  },
+  {
+   "id": "rio-manoel-alves",
+   "foto": 178,
+   "fotos": [
+    178
+   ],
+   "periodo": "Patrimônio natural",
+   "titulo": "Rio Manoel Alves",
+   "texto": [
+    "O Rio Manoel Alves é um importante recurso natural de Meleiro, no extremo sul de Santa Catarina, integrando a bacia hidrográfica do Rio Araranguá.",
+    "Ao longo da história do município, suas águas estiveram diretamente relacionadas ao desenvolvimento das atividades agrícolas, especialmente ao cultivo do arroz, uma das principais bases da economia meleirense.",
+    "O rio também faz parte da paisagem e da memória das comunidades locais, acompanhando as transformações do território e o desenvolvimento das propriedades rurais. Em períodos de chuvas intensas, suas cheias evidenciam a importância do planejamento territorial e da preservação ambiental.",
+    "A conservação de suas águas e matas ciliares é fundamental para a manutenção da biodiversidade e dos recursos hídricos da região.",
+    "Além de sua importância econômica e ambiental, o Rio Manoel Alves constitui parte do patrimônio natural e histórico de Meleiro, mantendo uma estreita ligação com a identidade e o cotidiano da população."
+   ],
+   "fonte": null
+  },
+  {
+   "id": "casa-da-cultura",
+   "foto": 179,
+   "fotos": [
+    179
+   ],
+   "periodo": "05/09/2013",
+   "titulo": "Casa da Cultura de Meleiro",
+   "texto": [
+    "Inaugurada em 5 de setembro de 2013, a Casa da Cultura de Meleiro é um importante espaço dedicado à valorização da história, da memória e das manifestações culturais do município.",
+    "O local contribui para a preservação do patrimônio histórico e cultural, reunindo registros, documentos, fotografias e materiais que ajudam a compreender a trajetória de Meleiro e de sua população.",
+    "Além da preservação da memória, a Casa da Cultura desempenha um papel importante no incentivo às atividades artísticas e culturais, promovendo a aproximação da comunidade com suas raízes e tradições.",
+    "O espaço representa um importante ponto de referência para pesquisas históricas e iniciativas voltadas à valorização da identidade meleirense, contribuindo para que as histórias e os conhecimentos das gerações anteriores sejam transmitidos às futuras gerações."
+   ],
+   "fonte": null
+  }
 ];
