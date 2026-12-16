@@ -2,10 +2,8 @@
 window.HISTORIAS=[
  {
   "id": "ponte",
-  "foto": 64,
-  "fotos": [
-   64
-  ],
+  "foto": 33,
+  "fotos": [33],
   "periodo": "1923 e 1974",
   "titulo": "Primeira ponte",
   "texto": [
@@ -16,10 +14,8 @@ window.HISTORIAS=[
  },
  {
   "id": "fotografo",
-  "foto": 61,
-  "fotos": [
-   61
-  ],
+  "foto": 30,
+  "fotos": [30],
   "periodo": "1935",
   "titulo": "Primeiro fotógrafo",
   "texto": [
@@ -29,11 +25,8 @@ window.HISTORIAS=[
  },
  {
   "id": "ros",
-  "foto": 62,
-  "fotos": [
-   62,
-   104
-  ],
+  "foto": 31,
+  "fotos": [31,70],
   "periodo": "Famílias pioneiras",
   "titulo": "Família de Antonio Ros",
   "texto": [
@@ -43,10 +36,8 @@ window.HISTORIAS=[
  },
  {
   "id": "hotel",
-  "foto": 63,
-  "fotos": [
-   63
-  ],
+  "foto": 32,
+  "fotos": [32],
   "periodo": "Antes de 1928",
   "titulo": "Primeiro hotel",
   "texto": [
@@ -57,10 +48,8 @@ window.HISTORIAS=[
  },
  {
   "id": "ferraria",
-  "foto": 65,
-  "fotos": [
-   65
-  ],
+  "foto": 34,
+  "fotos": [34],
   "periodo": "1919–1944",
   "titulo": "Primeira ferraria",
   "texto": [
@@ -74,10 +63,8 @@ window.HISTORIAS=[
  },
  {
   "id": "padaria",
-  "foto": 66,
-  "fotos": [
-   66
-  ],
+  "foto": 35,
+  "fotos": [35],
   "periodo": "1927",
   "titulo": "Primeira padaria",
   "texto": [
@@ -94,10 +81,8 @@ window.HISTORIAS=[
  },
  {
   "id": "veiculo",
-  "foto": 67,
-  "fotos": [
-   67
-  ],
+  "foto": 36,
+  "fotos": [36],
   "periodo": "Por volta de 1945",
   "titulo": "Primeiro veículo",
   "texto": [
@@ -108,10 +93,8 @@ window.HISTORIAS=[
  },
  {
   "id": "medico",
-  "foto": 68,
-  "fotos": [
-   68
-  ],
+  "foto": 37,
+  "fotos": [37],
   "periodo": "1924 (aprox.)",
   "titulo": "Primeiro médico",
   "texto": [
@@ -123,11 +106,8 @@ window.HISTORIAS=[
  },
  {
   "id": "escola",
-  "foto": 69,
-  "fotos": [
-   69,
-   151
-  ],
+  "foto": 38,
+  "fotos": [38,116],
   "periodo": "1925 (aprox.)",
   "titulo": "Primeira escola",
   "texto": [
@@ -138,11 +118,8 @@ window.HISTORIAS=[
  },
  {
   "id": "usina",
-  "foto": 71,
-  "fotos": [
-   71,
-   117
-  ],
+  "foto": 40,
+  "fotos": [40,82],
   "periodo": "1938",
   "titulo": "Antiga Usina Hidrelétrica de Meleiro",
   "texto": [
@@ -155,10 +132,8 @@ window.HISTORIAS=[
  },
  {
   "id": "futebol",
-  "foto": 75,
-  "fotos": [
-   75
-  ],
+  "foto": 44,
+  "fotos": [44],
   "periodo": "1967",
   "titulo": "Time de futebol de Boca do Pique",
   "texto": [
@@ -170,10 +145,8 @@ window.HISTORIAS=[
  },
  {
   "id": "h03",
-  "foto": 118,
-  "fotos": [
-   118
-  ],
+  "foto": 83,
+  "fotos": [83],
   "periodo": "1925",
   "titulo": "Primeira farmácia",
   "texto": [
@@ -183,15 +156,8 @@ window.HISTORIAS=[
  },
  {
   "id": "h04",
-  "foto": 116,
-  "fotos": [
-   116,
-   104,
-   106,
-   122,
-   76,
-   124
-  ],
+  "foto": 81,
+  "fotos": [81,70,72,87,45,89],
   "periodo": "1915–1938",
   "titulo": "Primeira igreja",
   "texto": [
@@ -201,11 +167,8 @@ window.HISTORIAS=[
  },
  {
   "id": "h08",
-  "foto": 123,
-  "fotos": [
-   123,
-   150
-  ],
+  "foto": 88,
+  "fotos": [88,115],
   "periodo": "28/07/1955",
   "titulo": "Hospital São Judas Tadeu",
   "texto": [
@@ -236,10 +199,8 @@ window.HISTORIAS=[
  },
  {
   "id": "frei-peregrino-1942",
-  "foto": 119,
-  "fotos": [
-   119
-  ],
+  "foto": 84,
+  "fotos": [84],
   "periodo": "1942",
   "titulo": "A Semana Santa em que Meleiro pediu um padre permanente",
   "texto": [
@@ -249,10 +210,8 @@ window.HISTORIAS=[
  },
  {
   "id": "apostolo-1946",
-  "foto": 120,
-  "fotos": [
-   120
-  ],
+  "foto": 85,
+  "fotos": [85],
   "periodo": "1946",
   "titulo": "Duas mensagens de Meleiro nas páginas de O Apóstolo",
   "texto": [
@@ -262,10 +221,8 @@ window.HISTORIAS=[
  },
  {
   "id": "h11",
-  "foto": 121,
-  "fotos": [
-   121
-  ],
+  "foto": 86,
+  "fotos": [86],
   "periodo": "17/08/1947",
   "titulo": "Santo e Carmela: o noivado de Meleiro que saiu no jornal",
   "texto": [
@@ -275,10 +232,8 @@ window.HISTORIAS=[
  },
  {
   "id": "h12",
-  "foto": 125,
-  "fotos": [
-   125
-  ],
+  "foto": 90,
+  "fotos": [90],
   "periodo": "1961",
   "titulo": "De distrito de Turvo a município: a emancipação de Meleiro em 1961",
   "texto": [
@@ -288,10 +243,8 @@ window.HISTORIAS=[
  },
  {
   "id": "h13",
-  "foto": 126,
-  "fotos": [
-   126
-  ],
+  "foto": 91,
+  "fotos": [91],
   "periodo": "1963–1964",
   "titulo": "Quando Sapiranga se tornou distrito de Meleiro",
   "texto": [
@@ -301,10 +254,8 @@ window.HISTORIAS=[
  },
  {
   "id": "h14",
-  "foto": 114,
-  "fotos": [
-   114
-  ],
+  "foto": 79,
+  "fotos": [79],
   "periodo": "1930–1940 (aprox.)",
   "titulo": "Meleiro vista do alto",
   "texto": [
@@ -314,11 +265,8 @@ window.HISTORIAS=[
  },
  {
   "id": "banha",
-  "foto": 115,
-  "fotos": [
-   115,
-   169
-  ],
+  "foto": 80,
+  "fotos": [80,134],
   "periodo": "1930–1940 (aprox.)",
   "titulo": "A fábrica de banha dos Irmãos Pellegrini",
   "texto": [
@@ -328,10 +276,8 @@ window.HISTORIAS=[
  },
  {
   "id": "h15",
-  "foto": 132,
-  "fotos": [
-   132
-  ],
+  "foto": 97,
+  "fotos": [97],
   "periodo": "14/01/2014",
   "titulo": "Uma casa antiga de Sanga Grande",
   "texto": [
@@ -341,10 +287,8 @@ window.HISTORIAS=[
  },
  {
   "id": "h16",
-  "foto": 138,
-  "fotos": [
-   138
-  ],
+  "foto": 103,
+  "fotos": [103],
   "periodo": "13/09/2016",
   "titulo": "Sanga Grande vista de cima",
   "texto": [
@@ -354,10 +298,8 @@ window.HISTORIAS=[
  },
  {
   "id": "h17",
-  "foto": 139,
-  "fotos": [
-   139
-  ],
+  "foto": 104,
+  "fotos": [104],
   "periodo": "Janeiro de 2014",
   "titulo": "O cemitério de Sanga Grande e a memória das famílias",
   "texto": [
@@ -367,10 +309,8 @@ window.HISTORIAS=[
  },
  {
   "id": "h18",
-  "foto": 140,
-  "fotos": [
-   140
-  ],
+  "foto": 105,
+  "fotos": [105],
   "periodo": "20/12/2010",
   "titulo": "A loja agropecuária que virou referência para a cooperativa",
   "texto": [
@@ -380,10 +320,8 @@ window.HISTORIAS=[
  },
  {
   "id": "h19",
-  "foto": 135,
-  "fotos": [
-   135
-  ],
+  "foto": 100,
+  "fotos": [100],
   "periodo": "Data não indicada",
   "titulo": "Os arrozais e a paisagem de Meleiro",
   "texto": [
@@ -393,10 +331,8 @@ window.HISTORIAS=[
  },
  {
   "id": "h20",
-  "foto": 137,
-  "fotos": [
-   137
-  ],
+  "foto": 102,
+  "fotos": [102],
   "periodo": "17/05/2026",
   "titulo": "O dia em que 1.390 tratores desfilaram em Meleiro",
   "texto": [
@@ -406,10 +342,8 @@ window.HISTORIAS=[
  },
  {
   "id": "h21",
-  "foto": 136,
-  "fotos": [
-   136
-  ],
+  "foto": 101,
+  "fotos": [101],
   "periodo": "2026",
   "titulo": "As soberanas que levaram a Agrimeleiro à Assembleia",
   "texto": [
@@ -419,10 +353,8 @@ window.HISTORIAS=[
  },
  {
   "id": "h22",
-  "foto": 134,
-  "fotos": [
-   134
-  ],
+  "foto": 99,
+  "fotos": [99],
   "periodo": "2019",
   "titulo": "Quando Meleiro virou samba-enredo",
   "texto": [
@@ -432,10 +364,8 @@ window.HISTORIAS=[
  },
  {
   "id": "h23",
-  "foto": 141,
-  "fotos": [
-   141
-  ],
+  "foto": 106,
+  "fotos": [106],
   "periodo": "Junho de 2011 (publicação)",
   "titulo": "A festa à fantasia do Clube Floresta",
   "texto": [
@@ -445,10 +375,8 @@ window.HISTORIAS=[
  },
  {
   "id": "h24",
-  "foto": 142,
-  "fotos": [
-   142
-  ],
+  "foto": 107,
+  "fotos": [107],
   "periodo": "Fevereiro de 2011 (publicação)",
   "titulo": "Rock em Rio Jundiá",
   "texto": [
@@ -458,10 +386,8 @@ window.HISTORIAS=[
  },
  {
   "id": "h25",
-  "foto": 129,
-  "fotos": [
-   129
-  ],
+  "foto": 94,
+  "fotos": [94],
   "periodo": "06/07/1989",
   "titulo": "A fundação do Meleiro Esporte Clube",
   "texto": [
@@ -471,10 +397,8 @@ window.HISTORIAS=[
  },
  {
   "id": "h26",
-  "foto": 128,
-  "fotos": [
-   128
-  ],
+  "foto": 93,
+  "fotos": [93],
   "periodo": "1974",
   "titulo": "UCRES de Sapiranga",
   "texto": [
@@ -484,10 +408,8 @@ window.HISTORIAS=[
  },
  {
   "id": "h27",
-  "foto": 133,
-  "fotos": [
-   133
-  ],
+  "foto": 98,
+  "fotos": [98],
   "periodo": "Junho de 2016",
   "titulo": "A camisa do Avaí em homenagem a Meleiro",
   "texto": [
@@ -497,10 +419,8 @@ window.HISTORIAS=[
  },
  {
   "id": "h28",
-  "foto": 127,
-  "fotos": [
-   127
-  ],
+  "foto": 92,
+  "fotos": [92],
   "periodo": "1974",
   "titulo": "A enchente que levou uma ponte ainda em construção",
   "texto": [
@@ -510,12 +430,8 @@ window.HISTORIAS=[
  },
  {
   "id": "h29",
-  "foto": 131,
-  "fotos": [
-   131,
-   130,
-   176
-  ],
+  "foto": 96,
+  "fotos": [96,95,141],
   "periodo": "20/02/1993",
   "titulo": "A Assembleia de Deus em Meleiro",
   "texto": [
@@ -525,10 +441,8 @@ window.HISTORIAS=[
  },
  {
   "id": "mezzari",
-  "foto": 144,
-  "fotos": [
-   144
-  ],
+  "foto": 109,
+  "fotos": [109],
   "periodo": "Famílias pioneiras",
   "titulo": "A família Mezzari",
   "texto": [
@@ -542,10 +456,8 @@ window.HISTORIAS=[
  },
  {
   "id": "municipio",
-  "foto": 145,
-  "fotos": [
-   145
-  ],
+  "foto": 110,
+  "fotos": [110],
   "periodo": "1925–1962",
   "titulo": "Da povoação ao município: a trajetória política de Meleiro",
   "texto": [
@@ -562,10 +474,8 @@ window.HISTORIAS=[
  },
  {
   "id": "enchentes-1974",
-  "foto": 148,
-  "fotos": [
-   148
-  ],
+  "foto": 113,
+  "fotos": [113],
   "periodo": "1974",
   "titulo": "As enchentes de 1974",
   "texto": [
@@ -577,10 +487,8 @@ window.HISTORIAS=[
  },
  {
   "id": "casa-comercial",
-  "foto": 118,
-  "fotos": [
-   118
-  ],
+  "foto": 83,
+  "fotos": [83],
   "periodo": "1928",
   "titulo": "Primeira casa comercial de vulto",
   "texto": [
@@ -590,10 +498,8 @@ window.HISTORIAS=[
  },
  {
   "id": "agrimeleiro",
-  "foto": 153,
-  "fotos": [
-   153
-  ],
+  "foto": 118,
+  "fotos": [118],
   "periodo": "2026",
   "titulo": "Soberanas da Agrimeleiro 2026",
   "texto": [
@@ -605,10 +511,8 @@ window.HISTORIAS=[
  },
  {
   "id": "danca",
-  "foto": 154,
-  "fotos": [
-   154
-  ],
+  "foto": 119,
+  "fotos": [119],
   "periodo": "2026 (33ª edição)",
   "titulo": "Festival de Dança Mário de Andrade – Gerações de arte e cultura",
   "texto": [
@@ -621,10 +525,8 @@ window.HISTORIAS=[
  },
  {
   "id": "bengala",
-  "foto": 164,
-  "fotos": [
-   164
-  ],
+  "foto": 129,
+  "fotos": [129],
   "periodo": "Memória oral",
   "titulo": "O Velho da Bengala",
   "texto": [
@@ -636,10 +538,8 @@ window.HISTORIAS=[
  },
  {
   "id": "rodoviaria",
-  "foto": 168,
-  "fotos": [
-   168
-  ],
+  "foto": 133,
+  "fotos": [133],
   "periodo": "1974–1993",
   "titulo": "Rodoviária de Meleiro",
   "texto": [
@@ -649,10 +549,8 @@ window.HISTORIAS=[
  },
  {
    "id": "bandeira",
-   "foto": 172,
-   "fotos": [
-    172
-   ],
+   "foto": 137,
+   "fotos": [137],
    "periodo": "10/11/1977",
    "titulo": "A bandeira de Meleiro",
    "texto": [
@@ -662,10 +560,8 @@ window.HISTORIAS=[
   },
   {
    "id": "banda-marcial-sapiranga",
-   "foto": 173,
-   "fotos": [
-    173
-   ],
+   "foto": 138,
+   "fotos": [138],
    "periodo": "Comunidade de Sapiranga",
    "titulo": "Banda Marcial Sapiranga",
    "texto": [
@@ -675,10 +571,8 @@ window.HISTORIAS=[
   },
   {
    "id": "agrimeleiro",
-   "foto": 177,
-   "fotos": [
-    177
-   ],
+   "foto": 142,
+   "fotos": [142],
    "periodo": "Festividade tradicional",
    "titulo": "Agrimeleiro",
    "texto": [
@@ -692,10 +586,8 @@ window.HISTORIAS=[
   },
   {
    "id": "rio-manoel-alves",
-   "foto": 178,
-   "fotos": [
-    178
-   ],
+   "foto": 143,
+   "fotos": [143],
    "periodo": "Patrimônio natural",
    "titulo": "Rio Manoel Alves",
    "texto": [
@@ -709,10 +601,8 @@ window.HISTORIAS=[
   },
   {
    "id": "casa-da-cultura",
-   "foto": 179,
-   "fotos": [
-    179
-   ],
+   "foto": 144,
+   "fotos": [144],
    "periodo": "05/09/2013",
    "titulo": "Casa da Cultura de Meleiro",
    "texto": [
