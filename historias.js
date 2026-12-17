@@ -505,7 +505,8 @@ window.HISTORIAS=[
   "texto": [
    "A Agrimeleiro é uma das principais festividades de Meleiro, no extremo sul de Santa Catarina. Realizada em conjunto com a Mostra do Agronegócio e a tradicional Festa do Colono, tem como objetivo valorizar os agricultores, a produção rural, a cultura e as potencialidades econômicas do município.",
    "A festividade possui uma forte ligação com a rizicultura, atividade que desempenha um importante papel na história e no desenvolvimento econômico de Meleiro.",
-   "A Festa do Colono é anterior à criação da Agrimeleiro. Com a incorporação da feira do agronegócio, o evento passou a reunir também exposições comerciais, máquinas agrícolas, tecnologias e oportunidades de negócios."
+   "A Festa do Colono é anterior à criação da Agrimeleiro. Com a incorporação da feira do agronegócio, o evento passou a reunir também exposições comerciais, máquinas agrícolas, tecnologias e oportunidades de negócios.",
+   "Soberanas da 8ª AgriMeleiro, 2026. Rainha: Lara Gava Buzanello. 1ª princesa: Sofia Alexandre Scarpari. 2ª princesa: Ritiele Casemiro Costa."
   ],
   "fonte": null
  },
@@ -612,5 +613,111 @@ window.HISTORIAS=[
     "O espaço representa um importante ponto de referência para pesquisas históricas e iniciativas voltadas à valorização da identidade meleirense, contribuindo para que as histórias e os conhecimentos das gerações anteriores sejam transmitidos às futuras gerações."
    ],
    "fonte": null
-  }
+  },
+ {
+  "id": "furacao-catarina",
+  "foto": 165,
+  "fotos": [
+   165,
+   164,
+   166
+  ],
+  "periodo": "Março de 2004",
+  "titulo": "Furacão Catarina, 2004",
+  "texto": [
+   "Na noite de 27 para 28 de março de 2004, Meleiro foi atingido pelo Furacão Catarina, considerado o primeiro furacão documentado no Atlântico Sul. O fenômeno provocou grandes estragos no município, com destelhamentos, destruição de residências e estabelecimentos comerciais, queda de árvores e prejuízos à agricultura, especialmente durante o período de colheita do arroz.",
+   "Segundo levantamento da Defesa Civil, cerca de 1.200 residências foram danificadas e 4 mil pessoas ficaram desalojadas. O acontecimento marcou a história de Meleiro, exigindo a mobilização da comunidade e do poder público para a reconstrução do município."
+  ],
+  "fonte": null
+ },
+{
+  "id": "quadrangular",
+  "foto": 175,
+  "fotos": [
+   175
+  ],
+  "periodo": "Igreja em Meleiro",
+  "titulo": "Igreja do Evangelho Quadrangular de Meleiro",
+  "texto": [
+   "A Igreja do Evangelho Quadrangular integra a história religiosa de Meleiro, contribuindo para a diversidade de manifestações de fé e para o fortalecimento dos vínculos comunitários no município.",
+   "Fundada em 1923, nos Estados Unidos, a denominação chegou ao Brasil em 1951 e a Santa Catarina em 1956, iniciando sua trajetória no estado pelo município de Joinville.",
+   "Em Meleiro, a igreja desenvolve atividades religiosas, celebrações, cultos e ações de evangelização, fazendo parte da identidade religiosa da comunidade local."
+  ],
+  "fonte": null
+ },
+{
+  "id": "cemiterio-municipal",
+  "foto": 180,
+  "fotos": [
+   180
+  ],
+  "periodo": "2018 e 2022",
+  "titulo": "Cemitério Municipal Vitor Hugo Saccon",
+  "texto": [
+   "Seus túmulos, capelas e monumentos guardam registros de diferentes gerações que contribuíram para a formação e o desenvolvimento do município.",
+   "Em 2018, o cemitério recebeu um portal em estilo europeu e obras de arte sacra produzidas pelo artista plástico Vilmar Lopes. Em 2022, passou por melhorias na infraestrutura, incluindo ampliação, pavimentação e construção de estacionamento.",
+   "Além de sua função religiosa e funerária, o local possui valor histórico e cultural, constituindo uma importante fonte de pesquisa sobre a memória e a genealogia das famílias de Meleiro."
+  ],
+  "fonte": null
+ },
+{
+  "id": "via-sacra",
+  "foto": 181,
+  "fotos": [
+   181
+  ],
+  "periodo": "2024",
+  "titulo": "Via-Sacra de Meleiro",
+  "texto": [
+   "A Via-Sacra de Meleiro representa uma expressão da fé cristã e da tradição religiosa do município, retratando os momentos da Paixão, Morte e Ressurreição de Jesus Cristo.",
+   "Em novembro de 2024, a administração municipal realizou a contratação do artista plástico Vilmar Lopes de Medeiros para a confecção de esculturas em alto-relevo no muro do Cemitério Municipal. O projeto contemplou 13 estações da Via-Sacra e uma representação da Ressurreição de Cristo.",
+   "A iniciativa une arte sacra, religiosidade e cultura, valorizando a identidade religiosa da comunidade meleirense."
+  ],
+  "fonte": null
+ },
+{
+  "id": "dona-emilia",
+  "foto": 182,
+  "fotos": [
+   182
+  ],
+  "periodo": "1952",
+  "titulo": "Monumento em homenagem a Dona Emília do Nascimento Machado",
+  "texto": [
+   "Localizado na entrada do Cemitério Municipal de Meleiro, o monumento homenageia Dona Emília do Nascimento Machado, reconhecida como a mãe que gerou o maior número de filhos na história do município, segundo a publicação da Administração Municipal.",
+   "Dona Emília foi mãe de 17 filhos biológicos e criou outros sete filhos adotivos, dedicando sua vida à família e à religiosidade. Faleceu em 3 de novembro de 1952, aos 70 anos, deixando 52 netos, 16 bisnetos e 140 afilhados.",
+   "Casada com Nicolau Machado, teve sua história registrada em um jornal de Florianópolis, em 1952, que destacou seu exemplo de dedicação à família e à fé cristã.",
+   "A escultura foi confeccionada pelo artista plástico Vilmar Lopes de Medeiros, por iniciativa da Administração Municipal, durante a gestão do prefeito Eder Mattos."
+  ],
+  "fonte": null
+ },
+{
+  "id": "soberanas-agrimeleiro",
+  "foto": 183,
+  "fotos": [
+   183,
+   184,
+   185,
+   186,
+   187,
+   188,
+   189,
+   118,
+   190
+  ],
+  "periodo": "2010 a 2026",
+  "titulo": "As soberanas da Agrimeleiro, edição por edição",
+  "texto": [
+   "1ª AgriMeleiro, 2010. Rainha: Suéle Vicentin. 1ª princesa: Suéli Peruchi. 2ª princesa: Morgana de Almeida Figueiredo.",
+   "2ª AgriMeleiro, 2012. Rainha: Ranielli Zilli Souza. 1ª princesa: Larissa Marcelino Bristot. 2ª princesa: Ana Maria Alexandre.",
+   "3ª AgriMeleiro, 2014. Rainha: Juliane Pagnan Bristot. 1ª princesa: Kely Tomazi. 2ª princesa: Tatiane Sartori.",
+   "4ª AgriMeleiro, 2016. Rainha: Francieli Mateus Fabris. 1ª princesa: Bruna Anselmo. 2ª princesa: Heloiza Pagnan Vicentin.",
+   "5ª AgriMeleiro, 2018. Rainha: Bruna Felisberto. 1ª princesa: Gabrieli Lavezzo. 2ª princesa: Carolini Machado Leopoldo.",
+   "6ª AgriMeleiro, 2022. Rainha: Danielli Bordignon da Silva. 1ª princesa: Ághata Benedet Nicolete. 2ª princesa: Larissa Marcelino Bristot.",
+   "7ª AgriMeleiro, 2024. Rainha: Izadora Tomazi. 1ª princesa: Jéssica Lavezzo. 2ª princesa: Sabrina Toreti.",
+   "8ª AgriMeleiro, 2026. Rainha: Lara Gava Buzanello. 1ª princesa: Sofia Alexandre Scarpari. 2ª princesa: Ritiele Casemiro Costa.",
+   "Soberanas da Terceira Idade, Agrimeleiro 2024. Rainha: Ivanir Izé Fabris. 1ª princesa: Maria de Lourdes Macarini Izé. 2ª princesa: Margarida Vieira da Silva."
+  ],
+  "fonte": null
+ }
 ];
