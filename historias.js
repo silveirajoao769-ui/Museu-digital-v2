@@ -442,7 +442,7 @@ window.HISTORIAS=[
  {
   "id": "mezzari",
   "foto": 109,
-  "fotos": [109],
+  "fotos": [109, 194],
   "periodo": "Famílias pioneiras",
   "titulo": "A família Mezzari",
   "texto": [
@@ -719,5 +719,359 @@ window.HISTORIAS=[
    "Soberanas da Terceira Idade, Agrimeleiro 2024. Rainha: Ivanir Izé Fabris. 1ª princesa: Maria de Lourdes Macarini Izé. 2ª princesa: Margarida Vieira da Silva."
   ],
   "fonte": null
- }
+ },
+{
+ "id": "comunidade-tranqueiras",
+ "foto": 195,
+ "fotos": [
+  195
+ ],
+ "periodo": "Comunidade",
+ "titulo": "Tranqueiras",
+ "texto": [
+  "O nome foi dado à comunidade devido a uma tranqueira que se formou no rio por causa de uma enchente. A madeira que era cortada à beira do rio vinha descendo por ele, e acabou se acumulando num local, obstruindo a passagem, a ponto de as pessoas andarem por cima delas.",
+  "Atualmente tem diminuído o número de moradores desta localidade. Tranqueiras foi fundada em 1916, sendo que as primeiras famílias que ali se instalaram foram Casagrande, Pingüelo e Zanaripe. Estas sobreviviam da criação de gado e da agricultura de subsistência: feijão, milho e mandioca. Surgiram, então, algumas atividades industriais: atafona de milho, casa de abelhas e o engenho de farinha de mandioca que pertencia a Luís Valnier.",
+  "A primeira escola foi construída por volta dos anos de 1960 a 1963, em madeira, e ali também eram realizadas missas. Em 1975 uma nova escola, em alvenaria, foi construída, a Escola Isolada Tranqueiras, que foi fechada em 1999, devido à falta de alunos. Hoje o prédio é utilizado para o funcionamento do Clube de Mães. Atualmente, a localidade de Tranqueiras resume-se a poucos moradores, que sobrevivem do cultivo do fumo e do arroz."
+ ],
+ "fonte": null
+},
+{
+ "id": "comunidade-vila-uniao",
+ "foto": 196,
+ "fotos": [
+  196
+ ],
+ "periodo": "Comunidade",
+ "titulo": "Vila União",
+ "texto": [
+  "Antigamente, nesta comunidade, havia poucas casas, e por ela passava uma sanga, razão por que lhe deram o nome de Sanga do Leitão.",
+  "Em 1961, os moradores sentiram necessidade de construir uma escola, com recursos da própria comunidade. A escola foi construída, e teve como primeira professora a Sra. Marlene Januário. A partir dessa iniciativa, a comunidade passou a ser chamada de Vila União.",
+  "A escolinha também serviu por vários anos como igreja. Tempos depois foi construída uma nova escola com recursos da prefeitura.",
+  "As primeiras famílias da comunidade foram: Januário, Anselmo, Albano, Paulino e Rabelo.",
+  "Hoje a comunidade conta com um centro comunitário, que lhe é de muita utilidade.",
+  "A atividade predominante é a agricultura, com o plantio de fumo e arroz."
+ ],
+ "fonte": null
+},
+{
+ "id": "comunidade-sapiranga",
+ "foto": 197,
+ "fotos": [
+  197
+ ],
+ "periodo": "Comunidade",
+ "titulo": "Sapiranga",
+ "texto": [
+  "O nome surgiu de uma brincadeira de Otto Gritman, um dos primeiros moradores, quando ouviu o coaxar insistente de rãs e sapos em uma lagoa, e disse que o local deveria ser chamado de Sapiranga, “sapos e rãs na sanga”.",
+  "O Distrito de Sapiranga foi criado no ano de 1963 e em seguida o Cartório do Distrito.",
+  "Sapiranga foi colonizada por imigrantes alemães, e 15 anos depois chegaram os primeiros italianos. Os primeiros moradores foram Maria Kruger e seu filho Adolfo, Adelina Zenche e Sr. Brun. Desmatavam os terrenos e faziam pequenas plantações, quando verificaram que o calcário do solo era propício à fabricação de tijolos, surgindo assim a primeira olaria, de Adolfo Kruger, e depois outras, sendo oito no total.",
+  "Max Becker, filho do imigrante alemão Hermann Becker, foi um morador influente na história da comunidade de Sapiranga. Max doou a quadra da Igreja, da qual também foi construtor, mesmo sendo de outra igreja conservadora alemã. Foi proprietário da grande casa de comércio de Sapiranga e influenciou a abertura da estrada até a rocinha.",
+  "A primeira atafona (moinho manual ou movido por animais) foi de Otto Gritman e Zuli, e hoje pertence à família Presa. O primeiro engenho de farinha de mandioca foi de Santos Valnier, e hoje encontra-se desativado. Olavo Rossi Fermo possuía uma serraria e marcenaria, que foram destruídas por um incêndio. Para seu sustento, Olavo Rossi construiu então um grande engenho de farinha.",
+  "Além da lavoura de fumo, os agricultores também plantavam mandioca, milho, cana-de-açúcar, feijão e arroz, tudo em pequena escala. Com o aparecimento de novas técnicas para o cultivo de arroz irrigado, essa cultura se expandiu e é hoje a maior das culturas da comunidade.",
+  "A primeira escola teve como sede provisória o salão de bailes, tendo como professora a Sra. Marcolina Giasssi Fermo. Com o aumento de alunos, um prédio escolar foi construído em 1963. O número de alunos continuou aumentando e o prédio foi ampliado. Em 1974, foi transformado na Escola Básica Prefeito Luiz de Pelegrini."
+ ],
+ "fonte": null
+},
+{
+ "id": "comunidade-sanga-grande",
+ "foto": 198,
+ "fotos": [
+  198
+ ],
+ "periodo": "Comunidade",
+ "titulo": "Sanga Grande",
+ "texto": [
+  "Possui este nome, devido a uma grande sanga que nascia na localidade de Poço Verde, passando por esta comunidade e desembocando no rio Manoel Alves.",
+  "Os primeiros moradores de Sanga Grande foram: Francisco Nazário, Manoel Bento, Pedro Souza, Antonio Berlanda e Jovelino Marcolino (senhor “Salgado”). Os primeiros colonizadores derrubaram árvores para iniciar o plantio de feijão, mandioca e cana-de-açúcar e a fim de obter madeira para a construção de seus ranchos. Hoje a agricultura se resume no cultivo de arroz e fumo.",
+  "A casa mais antiga da comunidade é de Gregório Pereira Filho (Passinho), construída em 1944. Atualmente a moradora da casa é Glória Pirola Pereira (sua neta).",
+  "O primeiro comerciante foi Francisco Nazário, mas na localidade já existiam vários engenhos de farinha de mandioca e de cana-de-açúcar. Também havia um descascador de arroz e um açougue, de propriedade de Gregório Pereira Filho. Sanga Grande era conhecida como a localidade das “bodegas”, pois houve época em que, entre bares e armazéns, havia oito. Atualmente, existem apenas três comércios em Sanga Grande: um mercado, um salão de beleza e uma barbearia.",
+  "A primeira escola foi criada em 1939 e atendia da 1ª à 4ª série do primeiro grau. Passou por uma série de mudanças de nome e hoje denomina-se Escola de Educação Básica Municipal Jerônimo Paulino Neto, em homenagem à família doadora do terreno. Pertenceu ao Estado desde seu início até final do ano de 2001, e hoje é uma escola municipal.",
+  "A primeira capela foi construída em madeira e o santo padroeiro escolhido foi São Pedro, que é homenageado todos os anos no dia 29 de junho.",
+  "As pessoas da comunidade apreciam muito o esporte, sendo que o futebol suíço é seu preferido. Já os mais idosos sempre deram preferência a um bom jogo de bocha."
+ ],
+ "fonte": null
+},
+{
+ "id": "comunidade-sanga-da-areia",
+ "foto": null,
+ "fotos": [],
+ "periodo": "Comunidade",
+ "titulo": "Sanga da Areia",
+ "texto": [
+  "Esta pequena comunidade por volta de 1940 teve seus primeiros moradores: as famílias Souza, Silva, Perom e Acordi."
+ ],
+ "fonte": null
+},
+{
+ "id": "comunidade-rio-morto",
+ "foto": 199,
+ "fotos": [
+  199
+ ],
+ "periodo": "Comunidade",
+ "titulo": "Rio Morto",
+ "texto": [
+  "Recebeu esse nome porque os imigrantes italianos que aqui chegaram encontraram um pequeno rio com águas calmas. Um dos primeiros moradores foi Santos Buzzanello, que chegou juntamente com outros imigrantes italianos, por volta de 1922. Aqui derrubaram árvores e construíram suas casas de pau a pique, cobertas com palha. João Ortolan foi o primeiro professor da escola, construída em madeira e também coberta com palha. A localidade de Rio Morto pertencia a Araranguá, depois a Criciúma, mais tarde a Nova Veneza. Em 1995, passou a pertencer definitivamente ao município de Meleiro, em decisão dos moradores, através da realização de um processo de anexação."
+ ],
+ "fonte": null
+},
+{
+ "id": "comunidade-poco-verde",
+ "foto": 200,
+ "fotos": [
+  200
+ ],
+ "periodo": "Comunidade",
+ "titulo": "Poço Verde",
+ "texto": [
+  "Conta-se que os primeiros colonizadores encontraram uma lagoa na beira do rio e nesta havia um poço de grande profundidade, cujas águas tinham aparência verde, daí o nome Poço Verde. Os primeiros moradores foram Vitório Círico, Rodolfo Manfredini e Afonso Manfredini, que chegaram por volta de 1920. O primeiro comerciante foi João Farias. Poço Verde tinha na época um engenho de arroz e uma grande loja, com diversidade de produtos, onde moradores de outras comunidades e até de outras cidades vinham fazer suas compras. Sua igreja foi construída em madeira, no ano de 1915; em 1934 foi derrubada para dar lugar à igreja em alvenaria, inaugurada em 1936. Em 1990 iniciou-se a construção da igreja atual, inaugurada em 1993. A primeira escola, também em madeira, teve como professora Ambrosina Maria Gomes. No início da colonização, a principal fonte de renda era a engorda de suínos. Os esportes preferidos pelos moradores sempre foram a bocha e a moura, trazidos pelos imigrantes italianos."
+ ],
+ "fonte": null
+},
+{
+ "id": "comunidade-pique-do-meio",
+ "foto": 201,
+ "fotos": [
+  201,
+  202
+ ],
+ "periodo": "Comunidade",
+ "titulo": "Pique do Meio",
+ "texto": [
+  "No início do século 20, os moradores dos arredores desta comunidade passaram a chamá-la de Colônia Brusca, pois não havia ali nenhuma família fixa, apenas lavouras e mata escura. Mais tarde passou a chamar-se Pique do Meio, pelo fato de estar no meio de uma grande picada feita pelos tropeiros, e também devido a sua localização, entre Boca do Pique e Pique do Rio do Cedro.",
+  "Os primeiros ocupantes instalaram-se ali por volta de 1916. Entre eles destacam-se as famílias: Patrício, Bordignon, Isé, Alexandrino, Fabiano, Macedo, Vieira, Martins, Justino, Mateus, Albano, Freitas, Tomazi, Mafiolete, Mota, Carpi, Fabris, Bonfante e Melo.",
+  "A economia gira em torno da agricultura, que prevalece desde os primeiros colonizadores.",
+  "A primeira escola foi construída em madeira pelos moradores da comunidade, e aos domingos todos se reuniam para fazer orações no local. Anos mais tarde foi construída uma nova escola, que recebeu o nome de Afonso Bento Costa e funcionou até a nucleação das escolas. A primeira igreja em alvenaria foi construída em 1963, pelos agricultores da localidade, tendo como padroeiros São Carlos e Nossa Senhora de Fátima.",
+  "Atualmente, as etnias predominantes na localidade são a italiana, alemã e açoriana. Muitas tradições ainda são cultivadas, como as festas juninas, julinas, religiosas e os almoços típicos."
+ ],
+ "fonte": null
+},
+{
+ "id": "comunidade-morro-do-bodoque",
+ "foto": 203,
+ "fotos": [
+  203
+ ],
+ "periodo": "Comunidade",
+ "titulo": "Morro do Bodoque",
+ "texto": [
+  "O nome da comunidade foi dado devido a um morro que se parecia com um bodoque (instrumento de caça dos índios). Esta comunidade pertencia ao município de Forquilhinha, e ali criou-se um pequeno núcleo alemão com as famílias Herdert, Scheneider e Langer. A comunidade é pequena, com poucas famílias, mas destaca-se pela grande quantidade de morros e pela produção de grandes quantidades de arroz e fumo."
+ ],
+ "fonte": null
+},
+{
+ "id": "comunidade-linha-sao-jose",
+ "foto": 204,
+ "fotos": [
+  204
+ ],
+ "periodo": "Comunidade",
+ "titulo": "Linha São José",
+ "texto": [
+  "Por volta de 1960, passavam por este local dois caçadores, João Clarinda e Domingos Zeferino. Encontrando uma sanga (pequeno córrego escavado pela natureza), com extensão de mil metros, deram à localidade o nome de Sanga Perdida. O número de moradores foi aumentando e a comunidade ficou conhecida por esse nome. Mais tarde os senhores Manoel João Martins, Francisco Silveira, Sílvio Casagrande e Francelino Bernadino reuniram-se e decidiram mudar o nome da vila. A Prefeitura concordou com a idéia e assim Sanga Perdida passou a ser chamada Linha São José. Em 1971, o prefeito da época, Sr. Afonso Bento Costa, construiu uma escolinha, tendo como primeira professora a Sra. Anélia Casagrande. Dona Luiza Casagrande, moradora próxima desta comunidade, muito devota de São José, levou uma imagem de santo para a escola; com isso, a escola passou a funcionar também como igreja até a construção do centro comunitário. Por volta de 1997 a escola foi desativada e ali permaneceu somente a igreja."
+ ],
+ "fonte": null
+},
+{
+ "id": "comunidade-limeira",
+ "foto": 205,
+ "fotos": [
+  205
+ ],
+ "periodo": "Comunidade",
+ "titulo": "Limeira",
+ "texto": [
+  "Teve seu início por volta do ano de 1900 com a família Bitencurt e Marques. A família Bitencurt era possuidora de grande área de terras e amiga do Coronel e Prefeito Apolinário Pereira. Mais tarde as famílias Dal Pont, De Lucca, Carboni, Bosa e Scarpari também contribuíram para a formação da comunidade de Limeira. No início era chamada de Morro Cortado. Como havia um pé de lima na beira da estrada que dava acesso a Sanga Grande, os passageiros de ônibus que vinham de Araranguá pediam para parar no pé de lima do Morro Cortado. Daí surgiu o nome Limeira. Em 1961 foi construído um oratório na comunidade, e em 1985 foi iniciada a construção da atual capela. A primeira escola era de madeira, e tinha como professora a Sra. Nair Marques. Mais tarde foi construída uma nova escola em alvenaria, a Escola Santa Rosa de Lima, que ali funcionou por mais de 20 anos e foi desativada em 1998, com a nucleação. Atualmente todos os alunos estudam em Sanga Grande ou Meleiro, até o ensino médio."
+ ],
+ "fonte": null
+},
+{
+ "id": "comunidade-jacare",
+ "foto": 206,
+ "fotos": [
+  206,
+  207
+ ],
+ "periodo": "Comunidade",
+ "titulo": "Jacaré",
+ "texto": [
+  "A comunidade de Jacaré se localiza às margens do rio Manoel Alves e nem sempre foi chamada por este nome. Segundo Ana Roldão Machado, moradora mais idosa da comunidade, com 87 anos, em meados do ano 1930 a comunidade se chamava “Barra do Rio Manoel Alves”. Anos mais tarde, por volta de 1958, a comunidade recebeu outro nome; passaria a se chamar “Jacaré Canga”, mas o povo não se agradou e só a chamavam de “Jacaré”. Segundo ela, porque, na época, foi encontrado um filhote de jacaré em uma lagoa nas terras de Jorge Carneiro.",
+  "O primeiro morador foi Pedro Felisberto de Oliveira, o qual construiu um engenho de cana que produzia cachaça, melado e açúcar mascavo.",
+  "A primeira professora foi Enedina de Souza. O primeiro comerciante foi Prezalino de Souza, que fornecia mantimentos para os moradores.",
+  "A primeira igreja foi construída de madeira, com o auxílio da comunidade. O padre Antonio rezava anteriormente a missa uma vez por mês na escola e depois passou a rezá-la na igreja. Todos os anos a comunidade comemora a festa em honra a Nossa Senhora Aparecida, no dia 12 de outubro.",
+  "ECONOMIA: como o acesso às comunidades vizinhas, de Araranguá e Meleiro, era difícil, os meios de subsistência eram produzidos manualmente, não havia mecanização. Produzia-se açúcar mascavo, farinha de mandioca, melado, aguardente, charque, farinha de milho, colorau; criavam-se animais para o abate. Assim, seus moradores tinham a banha, o couro, a lã de carneiro para fiar, bem como as leguminosas e as verduras e frutas que eram abundantes na época.",
+  "Mais tarde iniciaram-se as culturas destinadas ao comércio, como milho, mandioca, fumo e arroz. Nas décadas de 70 e 80 destacou-se a grande produção de fumo na comunidade. Hoje, o que se observa ao passar pelas estradas é a monocultura do arroz irrigado. Por este motivo muitas famílias migraram para cidades maiores à procura de melhores condições de trabalho, aumentando o êxodo rural na comunidade. Também houve migração de alguns colonos à procura de áreas maiores de terra para expandir a produção do arroz que hoje é realizada em grande escala."
+ ],
+ "fonte": null
+},
+{
+ "id": "comunidade-boca-do-pique",
+ "foto": 208,
+ "fotos": [
+  208,
+  209
+ ],
+ "periodo": "Comunidade",
+ "titulo": "Boca do Pique",
+ "texto": [
+  "Em 1919, os alunos começaram a estudar nas dependências de um engenho de mandioca que pertencia à família Alexandre, sendo o primeiro professor o Sr. Celso Timóteo. A primeira escola foi construída na pracinha de Boca do Pique, e anos mais tarde foi construída outra no mesmo local.",
+  "Em 1938, passou a chamar-se Escola Isolada Mista Estadual de Boca do Pique; todos os alunos estudavam na mesma turma, de 1ª a 4ª série. Em 1961 passou a chamar-se Escola Reunida de Boca do Pique.",
+  "Em 1965, foi adquirido outro terreno onde atualmente está a escola, e construídas duas salas separadas, que também receberam o nome de Escola Reunida de Boca do Pique. Em 25 de abril de 1975, depois de várias reuniões com os pais, a escola passou a chamar-se Escola Reunida Alexandre Rocha.",
+  "No ano de 2001, ocorreu a nucleação e a transferência de gestão da rede estadual para a rede municipal (municipalização), passando a denominar-se Escola de Educação Básica Municipal Alexandre Rocha, que no ano de 2002 passou por reforma geral e ampliação do prédio escolar.",
+  "Hoje a escola atende as comunidades de Boca do Pique, Rio Cedro Baixo, Jacaré, Barra do Cedro, com uma média de 150 alunos matriculados.",
+  "Nos últimos anos, a E.E.B.M. Alexandre Rocha vem desenvolvendo vários projetos especiais, que melhoram a formação geral e interdisciplinar dos alunos. São eles: Embarque Nessa: que visa conhecer o município para desenvolver o turismo; Mata Ciliar: objetivando desenvolver a conscientização da preservação das beiras dos rios e replantio de mudas de árvores; Reciclagem; Inclusão dos portadores de necessidades especiais no Ensino Regular; Prevenção e saúde; Boi de mamão; Família.",
+  "Agricultura, indústria e comércio",
+  "A família de Sílvio Jorge Zanette se estabeleceu na comunidade de Boca do Pique em dezembro de 1959 e adquiriu o canal de irrigação do rio Manoel Alves, para que levasse água para os produtores de arroz. Receberia por isto uma porcentagem do produto colhido.",
+  "Com o passar dos anos, em 1983, esse canal foi transformado em Cooperativa de Irrigação de Meleiro (COOIMEL), com aproximadamente 30 sócios. Hoje são 176 sócios e sua sede está no Bairro Jardim América.",
+  "No ano de 1968, Sílvio Zanette e seus filhos fundaram o primeiro engenho de arroz na comunidade de Boca do Pique. A produção de arroz do município de Meleiro na época era pequena, a maior parte do arroz vinha do estado do Rio Grande do Sul e dos municípios de São Gabriel e Uruguaiana. A produção do engenho inicialmente era de 1.500 sacas por semana, e era vendida em São Paulo, Curitiba e Rio de Janeiro.",
+  "Sílvio vendeu o engenho para a família Matias, a qual mais tarde passou para Narciso Costa, e finalmente, em 1991 o engenho foi adquirido por Valdemar Luís Possamai Della e Valmiré Possamai Della (pai e filho): nascia a DELLARROZ.",
+  "Atualmente a capacidade mensal da empresa é de aproximadamente 80.000 fardos/mês de arroz, ou seja, 2.400 toneladas, que são vendidos para Santa Catarina (5%), Paraná (70%), São Paulo (10%) e Mato Grosso do Sul (10%).",
+  "Os primeiros comerciantes desta comunidade foram Manoel Ambrósio, Joaquim Pereira e Hildebrando Coral. A loja do senhor Hildebrando Coral, uma casa comercial que vendia uma grande variedade de produtos, mais tarde passou para Hercílio Pelegrini e também servia de parada para os “tropeiros”.",
+  "Esporte e lazer",
+  "O esporte sempre se destacou em Boca do Pique, no início com as brigas de galo, depois as corridas de cavalo na raia. Com a chegada dos imigrantes italianos veio a moura, a bocha na grama e na cancha, baralho e, em especial, o futebol de campo.",
+  "Em 1970, formaram a sede de Esporte Clube Santos, construindo um campo de futebol e outro de futebol suíço. Em 1993 o time de Boca do Pique venceu o campeonato municipal de futebol em Meleiro."
+ ],
+ "fonte": null
+},
+{
+ "id": "comunidade-boa-vista",
+ "foto": 211,
+ "fotos": [
+  211
+ ],
+ "periodo": "Comunidade",
+ "titulo": "Boa Vista",
+ "texto": [
+  "O nome da comunidade originou-se do fato de que o morro localizado próximo a ela se chamava Boa Vista. Os primeiros moradores foram Luis Guazel, José Machado e Domingos Vitorino. José Machado construiu um bar, que todos chamavam “bodega”. A construção era grande e havia um extenso salão de festas, onde se realizaram por muito tempo os bailes e domingueiras.",
+  "A primeira igreja era pequena, feita de madeira, e localizava-se em frente da atual. Foi construída com a ajuda dos moradores da comunidade e arredores. O primeiro padre foi Antonio Luiz Dias, que vinha de Araranguá e percorria todos os municípios vizinhos, passando uma vez por ano em cada comunidade; como não havia meios de transporte os percursos eram feitos a cavalo.",
+  "A primeira escola era de madeira, também construída pelo povo e ficava ao lado da igreja. O primeiro professor foi pago pelos pais dos alunos e residia em Araranguá. Geralmente vinha dar aulas nas segundas-feiras e retornava a Araranguá somente no sábado, fazendo o percurso a cavalo.",
+  "Os primeiros moradores plantavam milho, mandioca, aipim, cana-de-açúcar, batata doce, fumo, arroz, feijão e trigo. A maior atividade era a de fabricação de farinha de mandioca. A maioria dos agricultores possuía engenho próprio, sendo que a farinha produzida era vendida em Araranguá ou para os serranos, que a levavam nas mulas tropeiras. O milho e a batata doce eram usados para alimentar os porcos, que após a engorda eram vendidos em Maracajá. Mais tarde começaram a comercializá-los no matadouro da família Pelegrini, no centro de Meleiro. Da cana-de-açúcar fabricava-se o açúcar mascavo. O fumo e o feijão eram plantados apenas para o consumo próprio.",
+  "Na parte esportiva e recreativa destacavam-se os bailes e as domingueiras; depois surgiu o jogo de bocha na grama, e mais tarde as canchas de bocha. O futebol também tinha seu espaço garantido entre os jovens, sendo que até hoje ainda preservam a tradição.",
+  "As famílias que iniciaram a comunidade de Boa Vista foram: Fioravante Mota, Alécio Ronsani, Ricardo Zilli, José Della Vechia (seu Bepi), João Montovani, entre outros."
+ ],
+ "fonte": null
+},
+{
+ "id": "comunidade-alto-rio-jundia",
+ "foto": 212,
+ "fotos": [
+  212
+ ],
+ "periodo": "Comunidade",
+ "titulo": "Alto Rio Jundiá",
+ "texto": [
+  "O nome foi inspirado em um peixe de água doce chamado jundiá, que existia em abundância no rio, que por isso passou a ser chamado rio Jundiá. A palavra Alto é explicada pelo fato de que havia uma elevação no relevo onde foi construída a primeira igreja, daí o nome Alto Rio Jundiá.",
+  "Os registros dos primeiros moradores datam de 1905. Nesta data residiam ali mais de 15 famílias vindas com a abertura da estrada que ligaria o litoral à Serra da Rocinha. O primeiro comerciante foi Joaquim Costa, que construiu seu estabelecimento comercial no mesmo local onde hoje é a igreja. O Senhor José Antea, conhecido por “Seu Bepi”, veio da Itália e foi o segundo comerciante a instalar-se aqui. Existiam também os comércios de milho e trigo, descascador de arroz, serraria (movida à água), atafona e o curtume.",
+  "As famílias que formaram a comunidade são: Costa, Casagrande, Antea, Correia, Sasso, Benetin, Della, Abati, Zilli, De Luca, Vicentin, Trichês, Steckert, Possamai, Moura, Bristot, Zanaripp, Zeferino, Rocha, Consenso, Biz, Martins, Dalcem, entre outras. Hoje, muitos dos descendentes dessas famílias moram aqui.",
+  "A economia é baseada na agricultura e engenhos. Planta-se: arroz, fumo, feijão, milho, aipim, cana-de-açúcar, entre outros. Hoje há apenas uma casa comercial e dois alambiques que produzem cachaça e melado.",
+  "A primeira capela foi construída em 1944, e está de pé até os dias de hoje. De lá pra cá, muita coisa mudou.",
+  "A primeira escola foi construída por volta do ano de 1914, era de madeira e coberta com palha. Aos domingos as famílias se reuniam na escola para rezar o terço, na maioria das vezes em italiano. O primeiro professor foi Bepi José Atea.",
+  "A casa mais antiga da localidade é a casa que pertenceu a Pedro Tezza, construída em 1938. Hoje o morador da casa é Fiovo Tezza.",
+  "Como surgiu a gruta",
+  "Ana Zanette estava viajando com as irmãs da Ordem Beneditina, da qual fazia parte, quando a balsa na qual estavam começou a afundar. Ana Zanette, desesperada, fez uma promessa para Nossa Senhora de Lourdes: se todas se salvassem iria construir uma gruta de orações. Após ter feito o pedido, algumas pessoas avistaram a balsa afundando e as socorreram; felizmente todas se salvaram. Alguns dias depois, Ana Zanette teve um sonho com um lugar, o lugar em que construiu e se acha ainda hoje a gruta de Alto Rio Jundiá."
+ ],
+ "fonte": null
+},
+{
+ "id": "gruta-clube-floresta",
+ "foto": 215,
+ "fotos": [
+  215,
+  214
+ ],
+ "periodo": "Rio Jundiá, desde a década de 1980",
+ "titulo": "Gruta do Rio Jundiá e Clube Floresta",
+ "texto": [
+  "Localizada na comunidade de Rio Jundiá, em Meleiro, a Gruta reúne elementos da religiosidade, da cultura e da história social do município. A presença da imagem da santa representa a fé e a devoção religiosa da comunidade.",
+  "O local também se tornou conhecido pelo Clube Floresta Rio Jundiá, popularmente chamado de Gruta. Desde a década de 1980, o espaço ganhou reconhecimento regional pela realização de bailes, festas populares e apresentações musicais, atraindo frequentadores de diversos municípios do Extremo Sul catarinense.",
+  "Cercado pela natureza e próximo ao rio Jundiá, o local marcou gerações, sendo palco de encontros, amizades, romances e confraternizações. A Gruta integra a memória cultural, religiosa e afetiva de Meleiro, além de ser reconhecida como um atrativo turístico do município."
+ ],
+ "fonte": null
+},
+{
+ "id": "gruta-lourdes-rio-jundia",
+ "foto": 216,
+ "fotos": [
+  216
+ ],
+ "periodo": "1950 e 1951",
+ "titulo": "Gruta Nossa Senhora de Lourdes e Clube Floresta Rio Jundiá",
+ "texto": [
+  "A história da Gruta Nossa Senhora de Lourdes, em Rio Jundiá, Meleiro, teve início em dezembro de 1950, a partir de uma promessa feita pela irmã Ana, que teria sobrevivido a um afogamento durante a travessia de um rio por meio de uma balsa.",
+  "Em agradecimento, a religiosa prometeu construir uma gruta em homenagem a Nossa Senhora de Lourdes. Segundo relatos de Inês Sasso Scarabelot, que acompanhou a construção, a irmã Ana encontrou o local após sonhar com o espaço onde deveria cumprir sua promessa.",
+  "A notícia mobilizou moradores de toda a região, que auxiliaram na construção. Em apenas três meses, os trabalhos foram concluídos, e a primeira celebração religiosa, acompanhada de uma festa, aconteceu em março de 1951.",
+  "Por estar situada entre Meleiro e Turvo, as festividades reuniam comunidades dos dois municípios, e os recursos arrecadados eram divididos entre as paróquias.",
+  "A localidade também ficou conhecida pelo Clube Floresta Rio Jundiá, popularmente chamado de Gruta, que marcou gerações com seus tradicionais bailes, festas e encontros sociais.",
+  "A Gruta representa um importante patrimônio religioso, histórico e cultural de Meleiro, reunindo histórias de fé, devoção, lazer e convivência comunitária."
+ ],
+ "fonte": null
+},
+{
+ "id": "comunidade-barra-do-jundia",
+ "foto": 170,
+ "fotos": [
+  170,
+  213
+ ],
+ "periodo": "Comunidade",
+ "titulo": "Barra do Jundiá",
+ "texto": [
+  "Recebeu esse nome devido ao rio Jundiá, que desemboca no rio Araranguá. Os pioneiros da localidade eram imigrantes alemães que chegaram por volta de 1875. Entre os primeiros moradores estavam: Inácio Florêncio, Roberto Pietsch, Guilherme Hann, Francisco Arnoldo e também as famílias Nagel, Gritmam, Schwabe, Duarte, Mota, Meister, Silva, Polla e outros. Essas famílias foram bem sucedidas e assim construíram fábricas, comércio e olarias.",
+  "A agricultura e a criação de animais eram trabalho das mulheres, que fabricavam queijo e vendiam leite. Nas terras onde hoje é a propriedade do senhor Valmor Amboni existia o Clube Sociedade, o maior da época na região, construído pelas famílias alemãs.",
+  "A primeira escola construída na época, nas terras do senhor Luiz Schwabe, hoje propriedade do senhor Odécio Pietsch, chamava-se Escola Mista Barra do Jundiá e funcionava em sua própria residência. As crianças que frequentavam a escola tinham que atravessar o rio de balsa ou de canoa.",
+  "Em 1956 foi construída a nova escola, pelo prefeito José Marcom, num terreno comprado pela prefeitura de Turvo. A escola passou a chamar-se Escola Estadual Barra do Jundiá. A Igreja Episcopal foi construída pelos alemães."
+ ],
+ "fonte": null
+},
+{
+ "id": "comunidade-barra-do-cedro",
+ "foto": 217,
+ "fotos": [
+  217
+ ],
+ "periodo": "Comunidade",
+ "titulo": "Barra do Cedro",
+ "texto": [
+  "O nome Barra do Cedro teve origem devido ao encontro da barra do rio Cedro com o rio Mãe Luzia, bem próximo à comunidade. Barra do Cedro começou a se formar no ano de 1958. Os primeiros moradores foram Manoel Ezidio Motta, Bento Ezidio Motta, Angelino Duarte, Manoel Roldão Machado. As primeiras famílias trabalhavam na lavoura, com plantações de milho, feijão e fumo.",
+  "A principal característica desta localidade são suas terras argilosas, propícias à fabricação de tijolos, telhas, entre outros, propiciando assim a instalação de cinco olarias, que empregam muitas famílias e fazem da comunidade de Barra do Cedro uma fornecedora de tijolos para várias cidades de Santa Catarina e do Rio Grande do Sul.",
+  "A primeira escola era de madeira, tendo como primeiro professor Angelino Boteon. Mais tarde foi construído um novo prédio em alvenaria, onde hoje funciona o pré-escolar da comunidade, já que os alunos desta comunidade frequentam a Escola de Educação Básica Municipal Alexandre Rocha, em Boca do Pique, em virtude da nucleação das escolas.",
+  "A localidade possui quatro olarias (cerâmicas de tijolos). A maioria de sua produção vai para o Rio Grande do Sul e gera a maior fonte de emprego para a comunidade. Na comunidade há um mercado, dois bares, duas lojas e um salão de beleza.",
+  "A igreja funcionava na escola até que foi construído seu prédio em alvenaria, existente até os dias atuais. O santo padroeiro é São José, e todo ano, no mês de maio, realiza-se sua tradicional festa. Em 2006, aconteceram as Santas Missões populares, fato que uniu e movimentou a comunidade."
+ ],
+ "fonte": null
+},
+{
+ "id": "comunidade-pique-do-rio-cedro-baixo",
+ "foto": 218,
+ "fotos": [
+  218,
+  210
+ ],
+ "periodo": "Comunidade",
+ "titulo": "Pique do Rio Cedro Baixo",
+ "texto": [
+  "17/12/2026 11:33 - Karine Medeiros: Conhecida popularmente como Pique do Rio Cedro Baixo, a comunidade recebeu esse nome porque os primeiros colonizadores fizeram um “pique” (abertura na mata) para a construção de uma estrada de ferro. A proximidade com o Rio Cedro, assim denominado pela grande quantidade de cedros existentes na região, deu origem ao nome da localidade.",
+  "Em 1918, chegaram os primeiros moradores: Camilo, Pedro e Antonio Medeiros, todos agricultores. Antonio Medeiros instalou um engenho de cana e um engenho de farinha.",
+  "Com a chegada de outros agricultores, entre eles José Inácio, Esperandino F. Medeiros, Luiz Medeiros, Tomás Medeiros, Manoel Cândido, José Fernandes e Davidi Tomazi, iniciaram-se as primeiras derrubadas de árvores e plantações.",
+  "Em 1942, a primeira escola foi construída pelos próprios moradores, tendo como primeira professora Otília Delci Canella. A professora Octavina Zanette Gava atuou na comunidade entre 1961 e 1984, ensinando a segunda geração das famílias ali residentes.",
+  "Em janeiro de 2001, com o processo de nucleação e municipalização do ensino, a escola foi desativada e os alunos passaram a estudar na Escola de Educação Básica Municipal Alexandre Rocha, na comunidade vizinha de Boca do Pique. Segundo o registro histórico, o espaço passou a receber encontros do clube de mães, novenas e outras atividades comunitárias.",
+  "As primeiras casas comerciais, conhecidas como “bodegas”, pertenciam a Gílio Carradore, Angelo Scarpari e Antonio Mafioletti. A comunidade também contava com duas serrarias, pertencentes à empresa João Casagrande S.A. e a Cláudio José Tomazi, além de uma ferraria de Getúlio Casagrande."
+ ],
+ "fonte": null
+},
+{
+ "id": "gruta-lourdes-berlanda",
+ "foto": 219,
+ "fotos": [
+  219
+ ],
+ "periodo": "1947 a 2002",
+ "titulo": "Gruta Nossa Senhora de Lourdes",
+ "texto": [
+  "Meleiro, para muitos, é um pequeno município de um povo conservador. Um povo católico, que tem em sua história memoráveis ações. Dentre elas destaca-se a história de Alice Ferraro Berlanda. O casal Francisco e Alice Berlanda chegou em Meleiro em 1947. Francisco era professor em Lages e Alice era dentista em Treviso. Conheceram-se em Criciúma e casaram-se em 1946. Com o domicílio fixo em Meleiro, o casal participava das ações da sociedade local.",
+  "Em 1957 Alice foi acometida de uma grave doença e apelou às graças de Nossa Senhora de Lourdes para a sua cura. Surpreendentemente, veio a ter grande melhora, considerando, assim, eliminada a doença. Então pediu permissão ao pároco para construir uma nova gruta, substituindo a pequena então existente no centro de Meleiro, de acordo com promessa que havia feito. Em 1958 foi realizada ali a primeira missa; para muitos era a inauguração e para Dona Alice era simplesmente a reabertura da gruta.",
+  "Infelizmente, Dona Alice teve retorno de sua doença, vindo a falecer em 28 de agosto de 1961, deixando uma obra que reflete sua religiosidade e devoção. Em 2002 a gruta foi restaurada pela família de Manoel Mattos."
+ ],
+ "fonte": null
+}
 ];
